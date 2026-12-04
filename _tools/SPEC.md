@@ -7,7 +7,7 @@ Everything else is public. Live URL of a preview: `https://huzaifali24.github.io
 
 1. Write `_specs/<slug>.json` (format below) using only information the business has made public
    (its directory listing, Google profile or social page): name, services, area, hours, address,
-   phone, email. Write the copy yourself, as a good copywriter would for that business. Never copy
+   phone, email. Write the copy yourself, as a good copywriter would for that business, following the content discipline of the frontend-design-anchors skill: plain standard UI copy, no filler labels, no twee lines. Never copy
    their logo, photos, reviews or long text from those pages. Never invent facts (years in business,
    awards, prices, ratings, staff names, testimonials). If you don't know it, leave it out.
 2. `python3 _tools/build.py _specs/<slug>.json` builds `<slug>/index.html`.
@@ -36,7 +36,7 @@ Everything else is public. Live URL of a preview: `https://huzaifali24.github.io
 ## Spec format (`_specs/<slug>.json`)
 
 Required:
-- `slug`, `lang` (`en`, `it`, `de`, `fr`, `fi`), `business_name`, `city` (town or area)
+- `anchor` (see above), `slug`, `lang` (`en`, `it`, `de`, `fr`, `fi`), `business_name`, `city` (town or area)
 - `niche`: plain words like `florist`, `dog grooming`, `bakery`, `barber`, `hair salon`, `music school`,
   `dance school`, `tutoring`, `tailor`, `dry cleaning`, `cleaning service`, `physiotherapy`, `optician`,
   `funeral`, `cafe`. It picks the photo set (see `assets/photos/library.json` for the keys).
@@ -45,15 +45,22 @@ Required:
 - `services`: 3-6 items of `{"title", "text"}` (`text` one sentence; optional `price` only if they publish it).
 - `about`: 2-4 sentences, warm and concrete, from what is publicly known.
 
+- `anchor`: the design direction, from the frontend-design-anchors skill. Pick ONE per business and
+  lean unexpected (a Swiss florist or an Industrial bakery is more memorable than the safe pairing).
+  Never mix two. Vary the anchor between leads so no two previews in a day look alike.
+  - `swiss`: white, Helvetica, one accent, visible hairline grid, giant service numerals.
+    `accent`: `red` | `orange` | `blue`.
+  - `industrial`: black, IBM Plex Mono, one signal colour, 1px borders, mono photos, rows invert on hover.
+    `accent`: `green` | `red` | `amber` | `lime`.
+  - `organic`: sand surface, Fraunces + Epilogue, earth accent, rounded, grain, breathing hero photo.
+    `accent`: `sage` | `clay` | `terracotta` | `ochre` | `moss`.
+  - `lofi`: paper-yellow, Times/Helvetica/Courier colliding, taped rotated photo collage, halftone,
+    riso-misregistered headlines. `accent`: `riso`.
+
 Optional:
-- `design`: `atelier` (editorial serif, arched photo; florists, bakeries, tailors, salons, cafes),
-  `studio` (bold full-photo hero; barbers, dance, music, cleaning, groomers),
-  `serene` (calm, airy; physio, opticians, tutoring, funeral). Default `atelier`.
-- `palette`: `rose`, `forest`, `ocean`, `charcoal`, `terracotta`, `plum`, `sage`, `midnight`.
-  Vary design and palette between leads so no two previews in a day look alike.
 - `eyebrow` (small label above the headline; default the city), `highlights` (up to 4 short chips),
   `about_title`, `about_points` (up to 4 short lines), `services_title`, `services_intro`,
-  `gallery_title`, `closing_title`, `closing_text`, `hero_alt`.
+  `closing_title`, `closing_text`.
 - `hours`: list of `[day(s), hours]`. `address`, `phone`, `email`, `whatsapp` (digits with country code),
   `map_query` (defaults to name + address).
 - `photos`: override automatic choice with library file names, e.g.
