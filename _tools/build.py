@@ -279,11 +279,9 @@ def build(spec):
 <section class="hero">
   <div class="gridlines" aria-hidden="true">{"<span></span>" * 12}</div>
   <div class="wrap hero-in">
-    <p class="loc">{loc}</p>
-    <h1>{esc(spec["tagline"])}</h1>
     <div class="hero-row">
-      <div class="hero-copy"><p class="lead">{esc(spec["intro"])}</p><div class="actions">{primary}{secondary}</div>{chips_html}</div>
-      <div class="hero-photo">{img(ph["hero"], "", "(max-width: 860px) 100vw, 55vw", True)}</div>
+      <div class="hero-copy">{copy}</div>
+      <div class="hero-photo">{img(ph["hero"], "", "(max-width: 860px) 100vw, 40vw", True)}</div>
     </div>
     {facts_html}
   </div>
@@ -493,11 +491,11 @@ body{background:#FFFFFF;color:#111;font:17px/1.55 "Helvetica Neue",Helvetica,Ari
 .gridlines span{border-left:1px solid #E6E6E8}.gridlines span:last-child{border-right:1px solid #E6E6E8}
 .hero-in{position:relative;padding-top:56px;padding-bottom:0}
 .loc{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:18px}
-.hero h1{font-size:clamp(48px,8.2vw,124px);line-height:.92;font-weight:700;letter-spacing:-.045em;max-width:11ch}
-.hero-row{display:grid;grid-template-columns:5fr 7fr;gap:32px;margin-top:48px;align-items:end}
-.lead{font-size:20px;line-height:1.45;margin-bottom:30px;max-width:26em}
+.hero h1{font-size:clamp(46px,6.6vw,100px);line-height:.92;font-weight:700;letter-spacing:-.045em}
+.hero-row{display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:stretch}
+.lead{font-size:20px;line-height:1.45;margin:28px 0 30px;max-width:26em}
 .chips li{font-size:14px;padding:6px 12px;border:1px solid #111;background:#fff}
-.hero-photo img,.hero-photo .ph{width:100%;aspect-ratio:3/2;object-fit:cover}
+.hero-photo img,.hero-photo .ph{width:100%;height:100%;min-height:420px;object-fit:cover}
 .facts{margin-top:48px;border-top:1px solid #111;border-bottom:1px solid #111;background:#fff}
 .fact{padding:20px 20px 22px 0}.fact+.fact{padding-left:20px;border-left:1px solid #111}
 .fact dt{font-size:13px;font-weight:700;color:var(--accent)}.fact dd{font-size:17px}
