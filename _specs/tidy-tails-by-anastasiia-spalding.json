@@ -1,0 +1,63 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "tidy-tails-by-anastasiia-spalding",
+  "lang": "en",
+  "business_name": "Tidy Tails by Anastasiia",
+  "city": "Spalding",
+  "niche": "dog grooming",
+  "eyebrow": "Dog & cat grooming · Spalding",
+  "tagline": "Dog and cat grooming in Spalding",
+  "intro": "Full grooms, wash and fluff, de-shedding and nail care for dogs and cats, with safety, hygiene and comfort first.",
+  "highlights": [
+    "Dogs & cats",
+    "Qualified groomer",
+    "WhatsApp booking",
+    "Spalding, Lincolnshire"
+  ],
+  "services_title": "Prices",
+  "services_intro": "Approximate prices. They vary with your pet's breed, size and coat.",
+  "services": [
+    {
+      "title": "Dog full groom",
+      "text": "Small breeds from £45, medium from £55, large from £65.",
+      "price": "From £45"
+    },
+    {
+      "title": "Wash & fluff",
+      "text": "Bath, dry and brush. Small breeds from £35, medium from £45.",
+      "price": "From £35"
+    },
+    {
+      "title": "Puppy groom",
+      "text": "A gentle introduction to grooming for young dogs.",
+      "price": "From £45"
+    },
+    {
+      "title": "Cat groom",
+      "text": "With bath from £65, without bath from £50. Lion cut and hygiene trims available.",
+      "price": "From £50"
+    },
+    {
+      "title": "Mat removal & brush out",
+      "text": "Careful de-matting for cats.",
+      "price": "From £55 per hour"
+    },
+    {
+      "title": "Nails, ears & teeth",
+      "text": "Nail clipping from £15, ear cleaning from £10, teeth cleaning £50."
+    }
+  ],
+  "about_title": "About Anastasiia",
+  "about": "I'm Anastasiia, a fully qualified groomer based in Spalding, Lincolnshire, with a background in veterinary medicine. I groom both cats and dogs, with a strong emphasis on safety, hygiene and each animal's comfort.",
+  "about_points": [
+    "Cats and dogs",
+    "Veterinary medicine background",
+    "Breed-specific styling"
+  ],
+  "closing_title": "Book by WhatsApp",
+  "closing_text": "Message on WhatsApp or email with your pet's breed and what they need.",
+  "phone": "+44 7449 798208",
+  "whatsapp": "447449798208",
+  "email": "tidytailsbyanastasiia@gmail.com"
+}

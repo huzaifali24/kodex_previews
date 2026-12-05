@@ -1,0 +1,62 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "sugar-rush-cake-company-cwmbran",
+  "lang": "en",
+  "business_name": "Sugar Rush Cake Company",
+  "city": "Cwmbran",
+  "niche": "bakery",
+  "eyebrow": "Home bakery · Cwmbran",
+  "tagline": "Custom cakes from a Cwmbran home bakery",
+  "intro": "Celebration, wedding and corporate cakes made to order, plus wholesale bakes for cafés. Collection only from Cwmbran.",
+  "highlights": [
+    "Made to order",
+    "Collection only",
+    "Wholesale for cafés",
+    "Gift cards"
+  ],
+  "services": [
+    {
+      "title": "Celebration cakes",
+      "text": "Custom cakes, cupcakes and mini treats for birthdays and parties."
+    },
+    {
+      "title": "Wedding & engagement",
+      "text": "Cakes designed around your day and your guest numbers."
+    },
+    {
+      "title": "Corporate orders",
+      "text": "Branded or themed cakes for launches, events and the office."
+    },
+    {
+      "title": "Wholesale",
+      "text": "Cakes, mini cakes, slices and cupcakes in boxes of 6 or 12 for cafés and businesses."
+    },
+    {
+      "title": "Gift cards",
+      "text": "Gift cards and certificates to spend on any order."
+    }
+  ],
+  "about_title": "How ordering works",
+  "about": "Every cake is made to order in a home bakery in Cwmbran and collected from there. For custom and celebration cakes, two to three weeks' notice is ideal, and last-minute requests are considered where possible.",
+  "about_points": [
+    "2–3 weeks' notice ideal",
+    "Deposit secures your date",
+    "Balance usually due a week before collection",
+    "Cash or bank transfer"
+  ],
+  "closing_title": "Start an order",
+  "closing_text": "Email or call with your date, size and design idea for a quote.",
+  "phone": "07456 847667",
+  "email": "sugarrushcakecompany.enquiries@gmail.com",
+  "photos": {
+    "hero": "bakery/1583338917451-face2751d8d5-1600.jpg",
+    "about": "bakery/1517686469429-8bdb88b9f907-1600.jpg",
+    "closing": "bakery/1534432182912-63863115e106-1600.jpg",
+    "gallery": [
+      "bakery/1534432182912-63863115e106-1600.jpg",
+      "bakery/1652283321082-72bb2b601abd-1600.jpg",
+      "bakery/1583338917451-face2751d8d5-1600.jpg"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "just-for-the-love-of-dogs-worcester",
+  "lang": "en",
+  "business_name": "Just For The Love Of Dogs",
+  "city": "Worcester",
+  "niche": "dog grooming",
+  "eyebrow": "Dog grooming · Barbourne Road, Worcester",
+  "tagline": "Dog grooming on Barbourne Road, Worcester",
+  "intro": "Full grooms, bath and brush, de-sheds and puppy packages at our salon near the city centre. Call or email to book.",
+  "highlights": [
+    "Full grooms",
+    "Puppy packages",
+    "De-sheds",
+    "Meet & greet"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Full groom",
+      "text": "Bath, dry, clip and finish, with add-ons available."
+    },
+    {
+      "title": "Bath, brush & dry",
+      "text": "A wash and tidy between full grooms, with add-ons available."
+    },
+    {
+      "title": "De-shed",
+      "text": "Loose undercoat lifted out to keep heavy shedders comfortable."
+    },
+    {
+      "title": "Puppy packages",
+      "text": "Short first visits so young dogs get used to the salon."
+    },
+    {
+      "title": "Nails & teeth",
+      "text": "Nail clipping and teeth cleaning, on their own or with a groom."
+    },
+    {
+      "title": "Meet & greet",
+      "text": "Bring your dog in to meet us before their first appointment."
+    }
+  ],
+  "about_title": "About the salon",
+  "about": "Just For The Love Of Dogs is a dog grooming salon at 7 Barbourne Road in Worcester. We use luxury products and offer a meet and greet for new dogs, so every visit starts calmly.",
+  "about_points": [
+    "7 Barbourne Rd, WR1 1RS",
+    "Luxury products",
+    "Meet & greet for new dogs"
+  ],
+  "closing_title": "Book a groom",
+  "closing_text": "Call 07717 407681 or email to arrange an appointment.",
+  "address": "7 Barbourne Rd, Worcester, WR1 1RS",
+  "phone": "07717 407681",
+  "email": "nichollstracy5@gmail.com"
+}

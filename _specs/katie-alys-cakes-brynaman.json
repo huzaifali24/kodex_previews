@@ -1,0 +1,66 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "katie-alys-cakes-brynaman",
+  "lang": "en",
+  "business_name": "Katie Alys Cakes",
+  "city": "Brynaman",
+  "niche": "bakery",
+  "eyebrow": "Home baking · Brynaman, South Wales",
+  "tagline": "Celebration cakes and bakes from Brynaman",
+  "intro": "Cakes, cupcakes, brownies and cookies baked to order in a home kitchen in Brynaman. Collection, with local delivery on request.",
+  "highlights": [
+    "Baked to order",
+    "Gluten-free on request",
+    "Dairy-free on request",
+    "Local delivery on request"
+  ],
+  "services": [
+    {
+      "title": "Celebration cakes",
+      "text": "6, 8 or 10 inch, one to three tiers, in your choice of design and flavour.",
+      "price": "From £55"
+    },
+    {
+      "title": "Cupcakes",
+      "text": "By the dozen, decorated to match your occasion.",
+      "price": "From £30 per dozen"
+    },
+    {
+      "title": "Brownies",
+      "text": "Boxes of six, with mixed boxes available.",
+      "price": "From £18 for 6"
+    },
+    {
+      "title": "Cookies",
+      "text": "Boxes of four, with mixed boxes available.",
+      "price": "From £14 for 4"
+    },
+    {
+      "title": "Custom & themed designs",
+      "text": "Bring an idea or a theme and it can be built into the bake."
+    }
+  ],
+  "about_title": "Ordering",
+  "about": "Everything is baked from a home kitchen in Brynaman. Send your date and idea, and you'll hear back within two to three working days with availability and a quote. Gluten-free and dairy-free bakes are available on request, with limited vegan options.",
+  "about_points": [
+    "At least 2 weeks' notice",
+    "50% deposit to book",
+    "Balance on collection or delivery",
+    "Kitchen handles allergens"
+  ],
+  "closing_title": "Ask about your date",
+  "closing_text": "Email or call to check availability and get a quote.",
+  "phone": "07599 296839",
+  "email": "katiehopkin4@gmail.com",
+  "photos": {
+    "hero": "bakery/1534432182912-63863115e106-1600.jpg",
+    "about": "bakery/1652283321082-72bb2b601abd-1600.jpg",
+    "closing": "bakery/1583338917451-face2751d8d5-1600.jpg",
+    "gallery": [
+      "bakery/1583338917451-face2751d8d5-1600.jpg",
+      "bakery/1517686469429-8bdb88b9f907-1600.jpg",
+      "bakery/1534432182912-63863115e106-1600.jpg"
+    ]
+  }
+}
