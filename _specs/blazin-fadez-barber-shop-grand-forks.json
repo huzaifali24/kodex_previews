@@ -1,0 +1,34 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "blazin-fadez-barber-shop-grand-forks",
+  "lang": "en",
+  "business_name": "Blazin Fadez Barber Shop",
+  "city": "Grand Forks, ND",
+  "niche": "barber",
+  "tagline": "Sharp fades on North Washington Street",
+  "intro": "A Grand Forks barber shop led by master barber Branden Guzman. Call to book your chair.",
+  "highlights": [
+    "Master barber",
+    "1013 N Washington St",
+    "Grand Forks, ND"
+  ],
+  "services": [
+    {
+      "title": "Fades",
+      "text": "Clean, blended fades, from low to high, cut by a master barber."
+    },
+    {
+      "title": "Haircuts",
+      "text": "Classic and modern cuts, shaped to suit how you wear your hair."
+    },
+    {
+      "title": "Booking",
+      "text": "Call (701) 610-0780 to book a time that works for you."
+    }
+  ],
+  "about": "Blazin Fadez is a barber shop at 1013 N Washington St in Grand Forks, run by master barber Branden Guzman. It is a member of The Chamber of Commerce Grand Forks/East Grand Forks.",
+  "address": "1013 N Washington St, Grand Forks, ND 58203",
+  "phone": "(701) 610-0780",
+  "email": "blazinfadez.gf@gmail.com"
+}

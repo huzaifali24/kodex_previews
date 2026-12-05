@@ -1,0 +1,44 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "bright-window-cleaning-auburn",
+  "lang": "en",
+  "business_name": "Bright Window Cleaning",
+  "city": "Auburn, NY",
+  "niche": "cleaning service",
+  "tagline": "Clear windows for Auburn homes and offices",
+  "intro": "Window cleaning, pressure washing and office cleaning from Marquis Bright. Call 315-282-7965 for a quote.",
+  "highlights": [
+    "Window cleaning",
+    "Pressure washing",
+    "Office cleaning"
+  ],
+  "services": [
+    {
+      "title": "Window cleaning",
+      "text": "Professional window cleaning, inside and out."
+    },
+    {
+      "title": "Pressure washing",
+      "text": "Pressure washing to lift built-up dirt from outdoor surfaces."
+    },
+    {
+      "title": "Office cleaning",
+      "text": "Office cleaning for local businesses in and around Auburn."
+    }
+  ],
+  "about": "Bright Window Cleaning is run by Marquis Bright from North Division Street in Auburn. The promise is honest, trustworthy service, with window cleaning, pressure washing, office cleaning and more.",
+  "address": "50 North Division Street, Auburn, NY 13021",
+  "phone": "315-282-7965",
+  "email": "brightswcs@gmail.com",
+  "photos": {
+    "hero": "generic/1528698827591-e19ccd7bc23d-1600.jpg",
+    "about": "generic/1552602990-ba760f06432e-1600.jpg",
+    "closing": "generic/1768180316485-2c7306ab38ff-1600.jpg",
+    "gallery": [
+      "generic/1786488219492-741dcdc78721-1600.jpg",
+      "generic/1775293144429-2553147092b0-1600.jpg",
+      "cleaning/1686178827149-6d55c72d81df-1600.jpg"
+    ]
+  }
+}

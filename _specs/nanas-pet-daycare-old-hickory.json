@@ -1,0 +1,42 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "nanas-pet-daycare-old-hickory",
+  "lang": "en",
+  "business_name": "Nana's Pet Daycare",
+  "city": "Old Hickory, TN",
+  "niche": "pet daycare",
+  "tagline": "Daytime pet care in Old Hickory",
+  "intro": "Leave your pet with Nana's for the day. Call Jamie at (615) 485-7955 to arrange a first visit.",
+  "highlights": [
+    "Pet daycare",
+    "Robinson Rd",
+    "Old Hickory, TN"
+  ],
+  "services": [
+    {
+      "title": "Pet daycare",
+      "text": "Daytime care for your pet while you are at work or away for the day."
+    },
+    {
+      "title": "First visit",
+      "text": "Call or email Jamie to talk through your pet's needs and set up a first day."
+    },
+    {
+      "title": "Follow along",
+      "text": "Find Nana's on Instagram and Facebook."
+    }
+  ],
+  "about": "Nana's Pet Daycare is at 1501 Robinson Rd in Old Hickory and is a member of the Old Hickory Chamber of Commerce. Jamie Baker is your contact for bookings and questions.",
+  "address": "1501 Robinson Rd, Old Hickory, TN",
+  "phone": "(615) 485-7955",
+  "email": "jamiebaker36@gmail.com",
+  "photos": {
+    "hero": "pet/1782022491533-267c13b410bf-1600.jpg",
+    "about": "pet/1588269845464-8993565cac3a-1600.jpg",
+    "closing": "pet/1709777571247-39ad71a2d86e-1600.jpg",
+    "gallery": [
+      "pet/1772437883387-8076cf660c65-1600.jpg"
+    ]
+  }
+}

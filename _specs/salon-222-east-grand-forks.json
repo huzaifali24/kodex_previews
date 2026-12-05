@@ -1,0 +1,44 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "salon-222-east-grand-forks",
+  "lang": "en",
+  "business_name": "Salon 222",
+  "city": "East Grand Forks, MN",
+  "niche": "hair salon",
+  "tagline": "Hair by Marquita at 222 4th Street",
+  "intro": "An owner-run hair salon in East Grand Forks. Call 218-773-0009 to book your appointment.",
+  "highlights": [
+    "Owner-operated",
+    "222 4th St NW",
+    "East Grand Forks"
+  ],
+  "services": [
+    {
+      "title": "Cuts",
+      "text": "Cuts for every length, shaped around how you wear your hair day to day."
+    },
+    {
+      "title": "Styling",
+      "text": "Styling for everyday wear or a special occasion."
+    },
+    {
+      "title": "Appointments",
+      "text": "Book with Marquita by phone or email."
+    }
+  ],
+  "about": "Salon 222 is owned and run by Marquita Pokrzywinski at 222 4th St NW in East Grand Forks. The salon has been a member of the local chamber of commerce since 2019.",
+  "address": "222 4th St NW, East Grand Forks, MN 56721",
+  "phone": "218-773-0009",
+  "email": "Salon222@icloud.com",
+  "photos": {
+    "hero": "salon/1633681926022-84c23e8cb2d6-1600.jpg",
+    "about": "salon/1781450090585-1a511b7066d9-1600.jpg",
+    "closing": "salon/1792735207154-5af8a6e4d1a9-1600.jpg",
+    "gallery": [
+      "salon/1633681926019-03bd9325ec20-1600.jpg",
+      "salon/1626379501846-0df4067b8bb9-1600.jpg",
+      "salon/1760862652442-e8ff7ebdd2f8-1600.jpg"
+    ]
+  }
+}
