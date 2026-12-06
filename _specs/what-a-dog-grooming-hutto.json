@@ -1,0 +1,42 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "what-a-dog-grooming-hutto",
+  "lang": "en",
+  "business_name": "What A Dog Grooming",
+  "city": "Hutto, TX",
+  "niche": "dog grooming",
+  "tagline": "Grooming and baths for Hutto dogs",
+  "intro": "Grooming and bathing for dogs of every breed and size, fitted to what your dog needs. Call or email to book a groom.",
+  "highlights": [
+    "Dog grooming",
+    "Bathing",
+    "All breeds and sizes",
+    "Farley St, Hutto"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Full groom",
+      "text": "A haircut styled to your dog's breed and coat, or to the look you ask for."
+    },
+    {
+      "title": "Bath and dry",
+      "text": "A thorough wash and dry for dogs with short, long or thick coats."
+    },
+    {
+      "title": "Fitted to your dog",
+      "text": "Tell us how you want your dog to look and we groom to match."
+    },
+    {
+      "title": "Booking",
+      "text": "Call or email to arrange a time for your dog's next groom."
+    }
+  ],
+  "about": "What A Dog Grooming is a dog grooming shop on Farley Street in Hutto and a member of the Hutto Area Chamber of Commerce. Every dog gets grooming and bathing matched to its breed, coat and needs.",
+  "closing_title": "Book your dog's next groom",
+  "closing_text": "Call (512) 846-4044 or email Whatadoggroom@gmail.com.",
+  "address": "312 Farley St, Hutto, TX 78634",
+  "phone": "(512) 846-4044",
+  "email": "Whatadoggroom@gmail.com"
+}
