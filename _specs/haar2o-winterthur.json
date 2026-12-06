@@ -1,0 +1,25 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "haar2o-winterthur",
+  "lang": "de",
+  "business_name": "Haar2O",
+  "city": "Winterthur",
+  "eyebrow": "Coiffeur in Winterthur",
+  "niche": "hair salon",
+  "tagline": "Ihr Coiffeur an der Tösstalstrasse 252",
+  "intro": "Coiffeurgeschäft in Winterthur, geöffnet Dienstag bis Freitag. Termine unter 052 233 13 11.",
+  "highlights": ["Di–Fr 10:00–18:30", "Samstag auf Anfrage", "Tösstalstrasse 252"],
+  "services": [
+    {"title": "Haarschnitt", "text": "Schneiden für Damen und Herren nach Termin."},
+    {"title": "Styling", "text": "Waschen, Föhnen und Frisieren."},
+    {"title": "Samstag auf Anfrage", "text": "Unter der Woche keine Zeit? Samstagstermine sind auf Anfrage möglich."}
+  ],
+  "about": "Haar2O ist ein Coiffeurgeschäft an der Tösstalstrasse 252 in Winterthur. Der Salon ist von Dienstag bis Freitag geöffnet, Termine werden telefonisch oder per E-Mail vereinbart.",
+  "closing_title": "Termin vereinbaren",
+  "closing_text": "Rufen Sie an oder schreiben Sie eine E-Mail für Ihren nächsten Termin.",
+  "hours": [["Montag", "geschlossen"], ["Dienstag–Freitag", "10:00–18:30"], ["Samstag", "nur auf Anfrage"], ["Sonntag", "geschlossen"]],
+  "address": "Tösstalstrasse 252, 8405 Winterthur",
+  "phone": "052 233 13 11",
+  "email": "coiffeurhaar2o@hotmail.com"
+}

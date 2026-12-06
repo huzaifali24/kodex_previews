@@ -1,0 +1,27 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "metin-barber-shop-lugano",
+  "lang": "it",
+  "business_name": "Metin barber shop",
+  "city": "Lugano",
+  "eyebrow": "Barbiere a Lugano",
+  "niche": "barber",
+  "tagline": "Taglio, rasatura e barba a Lugano",
+  "intro": "Barber shop in Viale Castagnola 21A, con il titolare Metin. Prenotare è consigliato per evitare l'attesa: 078 332 98 85.",
+  "highlights": ["Viale Castagnola 21A", "Mar–Ven 09:00–19:00", "Sab 09:00–18:00"],
+  "services": [
+    {"title": "Taglio uomo", "text": "Tagli maschili classici e moderni."},
+    {"title": "Rasatura con rasoio", "text": "La rasatura tradizionale con il rasoio a mano libera."},
+    {"title": "Cura della barba", "text": "Regolazione e cura della barba con prodotti di qualità, pensati per non irritare la pelle."},
+    {"title": "Igiene", "text": "Strumenti disinfettati a ogni cliente."}
+  ],
+  "about": "Metin barber shop è una barberia a Lugano, in Viale Castagnola. Il titolare Metin segue personalmente ogni cliente, dal taglio alla rasatura tradizionale con il rasoio.",
+  "about_points": ["Titolare: Metin", "Rasatura tradizionale", "Strumenti disinfettati"],
+  "closing_title": "Prenota il tuo turno",
+  "closing_text": "Chiama o scrivi per fissare un appuntamento ed evitare l'attesa.",
+  "hours": [["Lunedì", "chiuso"], ["Martedì–Venerdì", "09:00–19:00"], ["Sabato", "09:00–18:00"], ["Domenica", "chiuso"]],
+  "address": "Viale Castagnola 21A, 6900 Lugano",
+  "phone": "078 332 98 85",
+  "email": "metin.barbar@hotmail.com"
+}
