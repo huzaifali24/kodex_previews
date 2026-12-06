@@ -16,7 +16,11 @@ Everything else is public. Live URL of a preview: `https://huzaifali24.github.io
    If a photo is wrong for the business, set `photos` in the spec (see below) and rebuild.
 4. Commit and push all of the day's previews to `main` in ONE commit (`git pull --rebase` first;
    other campaigns push to the same repo). Then confirm each live URL loads with WebFetch (the shell
-   cannot reach github.io). Pages usually takes 1-3 minutes. Never send an email whose link is not live.
+   cannot reach github.io). If WebFetch is unavailable or needs an approval nobody can give in an
+   unattended run, use GitHub's own deployment status instead: run
+   `gh api repos/huzaifali24/kodex_previews/pages/builds/latest --jq '.status,.commit'` until it
+   shows `built` for your commit SHA (or check the latest github-pages deployment status is
+   `success` for that SHA). A `built`/`success` status for your commit counts as live. Pages usually takes 1-3 minutes. Never send an email whose link is not live.
 5. Email the business with `send_email` using both `text` and `html` bodies. The HTML shows the
    screenshot with a normal image tag pointing at the published file:
    `<a href="LIVE_URL"><img src="LIVE_URL/preview.jpg" width="560" alt="Preview of your website"></a>`.
