@@ -1,0 +1,30 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "kukka-ja-hautauspalvelu-kyyhkynen-kauhava",
+  "lang": "fi",
+  "business_name": "Kukka- ja Hautauspalvelu Kyyhkynen",
+  "city": "Kauhava",
+  "eyebrow": "Kukkakauppa ja hautauspalvelu Kauhavalla",
+  "niche": "florist",
+  "tagline": "Kukat juhliin ja muistotilaisuuksiin Kauhavalla",
+  "intro": "Kimput, asetelmat ja kukkalaitteet juhliin ja muistotilaisuuksiin. Löydät meidät K-Supermarketin kanssa samoista tiloista osoitteesta Kauppatie 82.",
+  "highlights": ["Ma–Pe 9–17", "La 9–13", "Kauppatie 82, Kauhava"],
+  "services_title": "Palvelumme",
+  "services": [
+    {"title": "Kimput ja asetelmat", "text": "Ammattitaidolla sidotut kimput ja asetelmat syntymäpäiville ja muihin merkkipäiviin."},
+    {"title": "Häät ja ristiäiset", "text": "Kukat ja kukkakoristelu häihin, ristiäisiin ja muihin juhliin."},
+    {"title": "Hautauspalvelu", "text": "Hienotunteinen hautauspalvelu omaisten toiveita kunnioittaen."},
+    {"title": "Surukukat ja adressit", "text": "Surusidonnat ja adressit muistotilaisuuteen."},
+    {"title": "Lahjat ja sisustus", "text": "Kynttilöitä, suojaruukkuja, kortteja ja sisustustuotteita kukkien rinnalle."}
+  ],
+  "about_title": "Lämminhenkistä palvelua",
+  "about": "Kukka- ja Hautauspalvelu Kyyhkynen palvelee Kauhavalla sekä juhlissa että surussa. Kukkakauppamme toimii K-Supermarketin kanssa samoissa tiloissa, joten kukat ja kortit on helppo hakea kauppareissun yhteydessä. Autamme mielellämme kaikessa, mitä tilaisuutesi tarvitsee.",
+  "about_points": ["Kukat juhliin ja arkeen", "Hautauspalvelu samasta paikasta", "Palveleva henkilökunta"],
+  "closing_title": "Ota yhteyttä",
+  "closing_text": "Soita kukkakauppaan tai poikkea liikkeessä Kauppatie 82:ssa. Voit soittaa myös numeroon 0400 864 108.",
+  "hours": [["Maanantai–perjantai", "9.00–17.00"], ["Lauantai", "9.00–13.00"]],
+  "address": "Kauppatie 82, 62200 Kauhava",
+  "phone": "045 2040 094",
+  "email": "kyyhkynenkukka6@gmail.com"
+}
