@@ -1,0 +1,26 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "baffi-buffi-bologna",
+  "lang": "it",
+  "business_name": "Baffi Buffi",
+  "city": "Bologna",
+  "eyebrow": "Pet shop e toelettatura a Bologna",
+  "niche": "dog grooming",
+  "tagline": "Pet shop e toelettatura in Via Don Sturzo",
+  "intro": "Tutto per il tuo amico a quattro zampe, con toelettatura su appuntamento. Prenota al 348 855 2707.",
+  "highlights": ["Via Don Sturzo 5", "Lun–Sab 9–18", "Toelettatura su appuntamento"],
+  "services": [
+    {"title": "Toelettatura", "text": "Bagno e cura del pelo per il tuo animale, solo su appuntamento."},
+    {"title": "Pet shop", "text": "Prodotti per cani e gatti, in negozio dal lunedì al sabato."},
+    {"title": "Prenotazione al telefono", "text": "Chiama il negozio o il cellulare per fissare il turno di toelettatura."}
+  ],
+  "about": "Baffi Buffi è un negozio per animali con toelettatura in Via Don Sturzo 5, a Bologna. Il negozio è aperto dal lunedì al sabato; la toelettatura si prenota per telefono.",
+  "about_points": ["Baffi Buffi srls", "Aperto dal lunedì al sabato", "Toelettatura su appuntamento"],
+  "closing_title": "Prenota la toelettatura",
+  "closing_text": "Chiama il negozio o il cellulare per scegliere il giorno.",
+  "hours": [["Lunedì–Sabato", "9:00–18:00"], ["Domenica", "chiuso"], ["Toelettatura", "su appuntamento"]],
+  "address": "Via Don Sturzo 5, Bologna",
+  "phone": "051 014 7421",
+  "email": "baffibuffi@hotmail.com"
+}

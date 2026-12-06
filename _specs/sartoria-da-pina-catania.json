@@ -1,0 +1,27 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "sartoria-da-pina-catania",
+  "lang": "it",
+  "business_name": "Sartoria Da Pina",
+  "city": "Catania",
+  "eyebrow": "Sartoria a Catania",
+  "niche": "tailor",
+  "tagline": "Riparazioni, su misura e corredo a Catania",
+  "intro": "Sartoria in Via Filocomo 55: riparazioni, capi su misura, corredo per la casa e tappezzeria. Prove su appuntamento al 340 242 8838.",
+  "highlights": ["Via Filocomo 55", "Lun–Ven mattina", "Lun e Ven anche pomeriggio"],
+  "services": [
+    {"title": "Riparazioni sartoriali", "text": "Orli, modifiche e aggiustature per far vestire bene i tuoi capi."},
+    {"title": "Su misura", "text": "Capi confezionati sulle tue misure, con una prova in sartoria."},
+    {"title": "Corredo per la casa", "text": "Tende, tovagliato e biancheria per la casa."},
+    {"title": "Corredo per neonati", "text": "Biancheria per la culla e per i primi mesi."},
+    {"title": "Tappezzeria", "text": "Rivestimenti e rifacimento di culle in vimini."}
+  ],
+  "about": "Sartoria Da Pina lavora a Catania in Via Filocomo 55. Si occupa di riparazioni, capi su misura e tessuti per la casa, con attenzione alla vestibilità e al cliente.",
+  "closing_title": "Prenota una prova",
+  "closing_text": "Chiama per fissare una prova o portare un capo da sistemare.",
+  "hours": [["Lunedì", "9:30–12:45 · 16:30–20:00"], ["Martedì–Giovedì", "9:30–12:45"], ["Venerdì", "9:30–12:45 · 16:30–20:00"], ["Sabato–Domenica", "chiuso"]],
+  "address": "Via Filocomo 55, 95125 Catania",
+  "phone": "340 242 8838",
+  "email": "realecavaliere@hotmail.it"
+}

@@ -1,0 +1,31 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "lavandare-bari",
+  "lang": "it",
+  "business_name": "LavAndare",
+  "city": "Bari",
+  "eyebrow": "Lavanderia a Bari",
+  "niche": "dry cleaning",
+  "tagline": "Wet cleaning e stireria in Via Abbrescia",
+  "intro": "Lavaggio ad acqua professionale anche per molti capi che prima si lavavano solo a secco. Detersivi compresi nel prezzo.",
+  "highlights": ["Via F. S. Abbrescia 21", "Lun–Ven 9–13:30 · 16:30–19", "Preventivi gratuiti"],
+  "services_title": "Cosa facciamo",
+  "services": [
+    {"title": "Wet cleaning", "text": "Lavaggio ad acqua sicuro e delicato per una vasta gamma di tessuti, senza solventi chimici."},
+    {"title": "Lavaggio e asciugatura", "text": "Lavatrici da 10 e 14 kg e asciugatrici con funzione antipieghe.", "price": "da €5,00"},
+    {"title": "Piumoni e copriletti", "text": "Capi grandi lavati in un solo ciclo, dal piumone singolo al matrimoniale.", "price": "da €10,50"},
+    {"title": "Stireria", "text": "Camicie, pantaloni, giacche, maglieria, lenzuola e federe."},
+    {"title": "Piccole riparazioni", "text": "Piccoli interventi di sartoria sui capi.", "price": "da €1,50"},
+    {"title": "Hotel, B&B e ristoranti", "text": "Il lavaggio dei capi di uso quotidiano per le strutture, con preventivo gratuito."}
+  ],
+  "about": "LavAndare è una lavanderia in Via Abbrescia 21 a Bari. Usa macchine moderne a basso consumo di acqua ed energia e detersivi senza allergeni, già compresi nel prezzo.",
+  "about_points": ["Detersivi senza allergeni", "Consumi ridotti di acqua ed energia", "Funzione antipieghe"],
+  "closing_title": "Chiedi un preventivo",
+  "closing_text": "Per hotel, B&B, ristoranti o capi grandi, scrivi o chiama per un preventivo gratuito.",
+  "hours": [["Lunedì–Venerdì", "9:00–13:30 · 16:30–19:00"], ["Sabato", "9:00–12:30"], ["Domenica", "chiuso"]],
+  "address": "Via F. S. Abbrescia 21, 70121 Bari",
+  "phone": "347 137 2555",
+  "email": "ramona.daniella68@gmail.com",
+  "whatsapp": "393471372555"
+}

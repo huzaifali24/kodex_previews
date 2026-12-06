@@ -1,0 +1,26 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "la-fioreria-san-giorgio-di-piano",
+  "lang": "it",
+  "business_name": "La Fioreria",
+  "city": "San Giorgio di Piano",
+  "eyebrow": "Fiori e piante a San Giorgio di Piano",
+  "niche": "florist",
+  "tagline": "Fiori e composizioni sulla circonvallazione",
+  "intro": "Bouquet, piante e fiori recisi in Via IV Novembre 4, vicino alle scuole. Dal piccolo presentino al grande addobbo per il matrimonio.",
+  "highlights": ["Via IV Novembre 4", "Aperto anche nei festivi, al mattino", "Lunedì chiuso"],
+  "services": [
+    {"title": "Bouquet e composizioni", "text": "Creazioni su richiesta per un regalo, una ricorrenza o una cerimonia."},
+    {"title": "Matrimoni e cerimonie", "text": "Addobbi floreali per il giorno del matrimonio e per le cerimonie."},
+    {"title": "Fiori recisi", "text": "Fiori freschi da scegliere in negozio."},
+    {"title": "Piante", "text": "Piante da regalare o per la casa e il giardino."}
+  ],
+  "about": "La Fioreria di Consoli Marcella si trova in Via IV Novembre 4 a San Giorgio di Piano, sulla circonvallazione vicino alle scuole. Prepara composizioni dal piccolo presentino al grande addobbo matrimoniale.",
+  "closing_title": "Ordina i tuoi fiori",
+  "closing_text": "Chiama o scrivi per un bouquet o per un addobbo su misura.",
+  "hours": [["Martedì–Sabato", "9:00–12:30 · 16:00–19:30"], ["Domenica e festivi", "9:00–12:30"], ["Lunedì", "chiuso"]],
+  "address": "Via IV Novembre 4, 40016 San Giorgio di Piano (BO)",
+  "phone": "338 140 7067",
+  "email": "consolimarcella@gmail.com"
+}
