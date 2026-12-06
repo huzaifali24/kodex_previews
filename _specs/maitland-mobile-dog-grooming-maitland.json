@@ -1,0 +1,58 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "maitland-mobile-dog-grooming-maitland",
+  "lang": "en",
+  "business_name": "Maitland Mobile Dog Grooming",
+  "city": "Maitland",
+  "niche": "dog grooming",
+  "eyebrow": "Mobile dog grooming · Maitland & the Hunter",
+  "tagline": "One-on-one dog grooming, parked at your door",
+  "intro": "A fully equipped grooming trailer comes to you, so your dog is groomed in a quiet space without the car trip or the waiting room.",
+  "highlights": [
+    "Comes to you",
+    "One dog at a time",
+    "Warm hydrobath",
+    "Working-dog specialist"
+  ],
+  "services_title": "Grooms",
+  "services_intro": "Each quote depends on coat condition, breed, size, temperament and time. Dogs from under 5 kg up to about 35 kg.",
+  "services": [
+    {
+      "title": "Full groom",
+      "text": "Hydrobath, dry and a full clip, including working-dog clips."
+    },
+    {
+      "title": "Tidy-up groom",
+      "text": "A freshen-up between full grooms to keep the coat neat."
+    },
+    {
+      "title": "Hygiene clip",
+      "text": "Clean, comfortable trims where they matter most."
+    },
+    {
+      "title": "De-shed groom",
+      "text": "Loose undercoat brushed and blown out to cut down shedding at home."
+    },
+    {
+      "title": "Breed & terrier clips",
+      "text": "Breed-style clips and terrier coat work, done to suit your dog."
+    },
+    {
+      "title": "Hydrobath",
+      "text": "A warm hydrobath on its own, with medicated or flea and tick washes available."
+    }
+  ],
+  "about_title": "About your groomer",
+  "about": "Your groomer has bred, shown, trained and handled working dog breeds for 30 years, and ran a mobile grooming business in the Central West of NSW for eight years before coming home to the Hunter Valley. Each dog is groomed on its own on an electric table that lowers for older dogs, and all equipment is sanitised after every groom.",
+  "about_points": [
+    "Dogs NSW (ANKC) member",
+    "PIAA member",
+    "Electric table for older dogs",
+    "Sanitised after every groom"
+  ],
+  "closing_title": "Book a groom",
+  "closing_text": "Text is best, as calls can go unanswered mid-groom or on the road. Appointments are confirmed at least 48 hours ahead, and regulars can book up to six months out.",
+  "phone": "0456 767 375",
+  "email": "maitlandmobiledoggrooming@gmail.com"
+}

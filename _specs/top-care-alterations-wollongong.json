@@ -1,0 +1,55 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "top-care-alterations-wollongong",
+  "lang": "en",
+  "business_name": "Top Care Alterations",
+  "city": "Wollongong",
+  "niche": "tailor",
+  "eyebrow": "Alterations · Crown St, Wollongong",
+  "tagline": "Clothing alterations on Crown Street, Wollongong",
+  "intro": "Hems, suits and formal dresses altered to fit properly. Call or email to book an appointment and get a free quote.",
+  "highlights": [
+    "Free consultation",
+    "Suits & formalwear",
+    "Bridal & bridesmaid",
+    "Appointments Mon–Sat"
+  ],
+  "services_title": "Services",
+  "services_intro": "Pricing is set at a free consultation, based on the garment type, size and how complex the work is.",
+  "services": [
+    {
+      "title": "Everyday alterations",
+      "text": "Hems shortened, seams taken in or let out, patches, buttons and zips replaced."
+    },
+    {
+      "title": "Suits",
+      "text": "Sleeves shortened, tapered or lengthened, shoulders narrowed, waists let out, hems and linings redone."
+    },
+    {
+      "title": "Wedding & bridesmaid dresses",
+      "text": "Bust, hips and side seams adjusted, hems and straps altered, bustles and bra cups added."
+    },
+    {
+      "title": "Evening & formal wear",
+      "text": "Lace, tulle and beaded gowns fitted, with sleeves or straps added or changed."
+    }
+  ],
+  "about_title": "About",
+  "about": "Top Care Alterations was started by Thi in Sydney in 2015 and has been altering clothes for Wollongong since 2020. Every job starts with a free consultation, so you know what the work involves and what it costs before anything is cut.",
+  "about_points": [
+    "Started in Sydney in 2015",
+    "In Wollongong since 2020",
+    "Quote before any work begins"
+  ],
+  "closing_title": "Book an appointment",
+  "closing_text": "Call or email to book a fitting at 262 Crown St.",
+  "hours": [
+    ["Monday – Friday", "9:30 am – 5:00 pm"],
+    ["Saturday", "10:00 am – 2:00 pm"],
+    ["Sunday", "Closed"]
+  ],
+  "address": "262 Crown St, Wollongong NSW 2500",
+  "phone": "0434 017 866",
+  "email": "topcarealterations@gmail.com"
+}
