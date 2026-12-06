@@ -1,0 +1,32 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "bright-alteration-lloydminster",
+  "lang": "en",
+  "business_name": "Bright Alteration",
+  "city": "Lloydminster, SK",
+  "eyebrow": "Alterations in Lloydminster",
+  "niche": "tailor",
+  "tagline": "Hems, zippers and repairs, open every day",
+  "intro": "A home-based alterations studio in Lloydminster for jeans, dresses, suits, workwear, leather and more. Walk in, book a time or call 780-522-5319.",
+  "highlights": ["Open daily 8 AM to 7 PM", "Walk-ins welcome", "Discount if you bring your own materials"],
+  "services_title": "Alterations and repairs",
+  "services_intro": "Prices are per item, before GST, and vary with the material and the repair.",
+  "services": [
+    {"title": "Jeans and pants", "text": "Regular, blind and lined hems, zipper replacement, taking in or letting out, and new waistband elastic.", "price": "Hems from $15"},
+    {"title": "Shirts and dresses", "text": "Taking in, letting out, shortening sleeves and straps, and replacing regular or blind zippers.", "price": "From $18"},
+    {"title": "Jackets and coveralls", "text": "Zippers for light, summer and heavy jackets, Carhartt heavy-duty zippers, coverall hems and parka repairs.", "price": "From $20"},
+    {"title": "Suits and coats", "text": "Shortening coat sleeves, taking in or letting out suits, hand-stitched buttons, patches and mending.", "price": "From $7"},
+    {"title": "Leather", "text": "Zipper replacement for leather coats and chaps, shortening sleeves and chaps, and crests on leather.", "price": "From $15"},
+    {"title": "Curtains, cushions and bras", "text": "Shortening lined or unlined curtains, cushion zippers, and bra hooks, zippers and fitting.", "price": "From $15"}
+  ],
+  "about_title": "About the studio",
+  "about": "Bright Alteration is a newly established, home-based alterations service in Lloydminster. It takes everything from a quick jeans hem to leather chaps and heavy coverall zippers. A fitting after the alteration is recommended, and weekend delivery is available by appointment.",
+  "about_points": ["Home-based studio", "Walk-in or by appointment", "Weekend delivery by appointment", "Fitting recommended after alterations"],
+  "closing_title": "Bring it in",
+  "closing_text": "Drop by any day between 8 AM and 7 PM, or call or email to book a time.",
+  "hours": [["Monday to Sunday", "8:00 AM - 7:00 PM"]],
+  "address": "3805 46B Ave Close, Lloydminster, SK",
+  "phone": "780-522-5319",
+  "email": "brightalteration@gmail.com"
+}

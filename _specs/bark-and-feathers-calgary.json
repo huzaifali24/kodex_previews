@@ -1,0 +1,29 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "bark-and-feathers-calgary",
+  "lang": "en",
+  "business_name": "Bark & Feathers",
+  "city": "Calgary, AB",
+  "eyebrow": "All-animal grooming salon in NE Calgary",
+  "niche": "dog grooming",
+  "tagline": "Grooming for dogs, cats, birds and small animals",
+  "intro": "An all-animal grooming salon and spa on 60 Street NE in Calgary. Open six days a week; call 587-475-0888 to book.",
+  "highlights": ["Dogs, cats, birds and small animals", "Open 9 AM to 5 PM", "Closed Wednesdays"],
+  "services_title": "Services",
+  "services": [
+    {"title": "Nail care", "text": "Nail trims with clippers or a Dremel, done calmly, with a visit every 2 to 4 weeks recommended."},
+    {"title": "Bath and tidy", "text": "Bath, hand-dry and a tidy around the eyes, paws and sanitary areas, with a nail trim included and ear cleaning on request."},
+    {"title": "Complete grooming", "text": "Full shampoo and a full-body haircut suited to your pet's breed and lifestyle, including for shows and events."},
+    {"title": "De-shedding", "text": "FURminator de-shedding shampoo and conditioner, with a 5 to 10 minute treatment to cut down loose coat."}
+  ],
+  "about_title": "About the salon",
+  "about": "Bark & Feathers is a grooming salon and spa in northeast Calgary that grooms more than dogs: cats, birds and small animals like rabbits are welcome too. Every service is set up to keep pets calm and comfortable.",
+  "about_points": ["Dogs, cats, birds and small animals", "Unit 2, 3250 60 Street NE", "Closed Wednesdays"],
+  "closing_title": "Book a groom",
+  "closing_text": "Call or email the salon to book your pet in.",
+  "hours": [["Monday, Tuesday", "9:00 AM - 5:00 PM"], ["Wednesday", "Closed"], ["Thursday to Sunday", "9:00 AM - 5:00 PM"]],
+  "address": "2, 3250 60 Street NE, Calgary, AB T1Y 3T5",
+  "phone": "587-475-0888",
+  "email": "barkandfeathers@outlook.com"
+}

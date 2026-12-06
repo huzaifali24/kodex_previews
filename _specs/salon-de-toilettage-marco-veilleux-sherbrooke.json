@@ -1,0 +1,31 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "salon-de-toilettage-marco-veilleux-sherbrooke",
+  "lang": "fr",
+  "business_name": "Salon de toilettage Marco Veilleux",
+  "city": "Sherbrooke",
+  "eyebrow": "Toilettage à Sherbrooke",
+  "niche": "dog grooming",
+  "tagline": "Toilettage soigné, rue Galt Ouest à Sherbrooke",
+  "intro": "Salon de toilettage de Marco Veilleux, sur rendez-vous seulement. Appelez au 819 943-7621 pour réserver.",
+  "highlights": ["Sur rendez-vous seulement", "3061, rue Galt Ouest", "Dans le domaine animalier depuis 1991"],
+  "services_title": "Services",
+  "services": [
+    {"title": "Toilettage", "text": "Un toilettage de qualité supérieure, adapté au pelage de votre animal."},
+    {"title": "Peau, pelage et mue", "text": "Traitements pour la peau, le pelage et la période de mue."},
+    {"title": "Masque et enveloppement", "text": "Masque capillaire et enveloppement pour un pelage en santé."},
+    {"title": "Coupe et épilation", "text": "Coupe aux ciseaux, épilation et travail au rasoir."},
+    {"title": "Pédicure et coloration", "text": "Pédicure, vernis et coloration temporaire ou permanente sans agent nocif."},
+    {"title": "Boutique", "text": "Produits de toilettage, shampoing haut de gamme, boucles, cravates et foulards faits à la main, et accessoires."}
+  ],
+  "about_title": "À propos",
+  "about": "Marco Veilleux travaille dans le domaine animalier depuis 1991. Dans son salon de la rue Galt Ouest, chaque animal est reçu sur rendez-vous, pour un toilettage fait avec soin.",
+  "about_points": ["Depuis 1991 dans le domaine animalier", "Sur rendez-vous seulement", "Boutique sur place"],
+  "closing_title": "Prendre rendez-vous",
+  "closing_text": "Appelez ou écrivez au salon pour réserver le prochain toilettage de votre animal.",
+  "hours": [["Lundi au vendredi", "9 h - 17 h"], ["Samedi", "9 h - 12 h"], ["Dimanche", "Fermé"]],
+  "address": "3061, rue Galt Ouest, Sherbrooke (Québec)",
+  "phone": "819 943-7621",
+  "email": "stmarcoveilleux@hotmail.com"
+}
