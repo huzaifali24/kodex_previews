@@ -1,0 +1,65 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "kates-bakes-preston",
+  "lang": "en",
+  "business_name": "Kate's Bakes",
+  "city": "Barton, Preston",
+  "niche": "bakery",
+  "eyebrow": "Homemade cakes · Barton, Preston",
+  "tagline": "Homemade cakes, cupcakes and desserts in Barton",
+  "intro": "Birthday cakes, cupcakes, desserts and wedding cakes, baked in Barton near Preston in classic and luxury flavours.",
+  "highlights": [
+    "Classic & luxury flavours",
+    "Wedding cakes from £80",
+    "Toppers available",
+    "Barton, Preston"
+  ],
+  "services_title": "Cakes and flavours",
+  "services": [
+    {
+      "title": "Celebration cakes",
+      "text": "Classic flavours: birthday cake, vanilla sponge, lemon drizzle and Victoria sponge."
+    },
+    {
+      "title": "Luxury flavours",
+      "text": "Red velvet, funfetti, carrot cake, Lotus Biscoff, and coffee and walnut.",
+      "price": "+£5–15 by size"
+    },
+    {
+      "title": "Fillings & frostings",
+      "text": "Vanilla, chocolate fudge, strawberry jam, lemon curd and buttercream options."
+    },
+    {
+      "title": "Cupcakes & desserts",
+      "text": "Homemade cupcakes and desserts for parties and get-togethers."
+    },
+    {
+      "title": "Wedding cakes",
+      "text": "One, two or three tiers, naked or bespoke styles, with toppers available.",
+      "price": "From £80"
+    }
+  ],
+  "about_title": "About Kate's Bakes",
+  "about": "Kate's Bakes makes homemade cakes, cupcakes and desserts in Barton, just north of Preston. Pick a classic or luxury flavour, choose your filling, and add a topper if you'd like one.",
+  "about_points": [
+    "Homemade in Barton",
+    "Wedding cakes in 1–3 tiers",
+    "Order by email or phone"
+  ],
+  "closing_title": "Order a cake",
+  "closing_text": "Email or call with your date, flavour and size for a price.",
+  "phone": "07853 206545",
+  "email": "katewilsonbakes@gmail.com",
+  "map_query": "Barton, Preston, Lancashire",
+  "photos": {
+    "hero": "bakery/1534432182912-63863115e106-1600.jpg",
+    "about": "bakery/1583338917451-face2751d8d5-1600.jpg",
+    "closing": "bakery/1517686469429-8bdb88b9f907-1600.jpg",
+    "gallery": [
+      "bakery/1534432182912-63863115e106-1600.jpg",
+      "bakery/1583338917451-face2751d8d5-1600.jpg",
+      "bakery/1517686469429-8bdb88b9f907-1600.jpg"
+    ]
+  }
+}

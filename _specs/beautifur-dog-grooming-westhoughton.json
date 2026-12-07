@@ -1,0 +1,54 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "beautifur-dog-grooming-westhoughton",
+  "lang": "en",
+  "business_name": "Beautifur Dog Grooming",
+  "city": "Westhoughton",
+  "niche": "dog grooming",
+  "eyebrow": "Dog grooming · Westhoughton, Bolton",
+  "tagline": "Dog grooming on School Street, Westhoughton",
+  "intro": "Grooming appointments Monday to Friday at 7 School Street. Get in touch by email to book.",
+  "highlights": [
+    "Monday to Friday",
+    "By appointment",
+    "Book by email",
+    "Westhoughton, Bolton"
+  ],
+  "services_title": "Grooming and prices",
+  "services_intro": "Each groom is priced for your dog. These extras are added only when they're needed.",
+  "services": [
+    {
+      "title": "Dog grooming",
+      "text": "Appointments Monday to Friday. Email to check availability and book a slot."
+    },
+    {
+      "title": "Matted coats",
+      "text": "De-matting is added to the groom price, depending on how severe the matting is.",
+      "price": "From £5"
+    },
+    {
+      "title": "Extra time",
+      "text": "If a dog needs longer because of behaviour, extra time is charged per 15 minutes.",
+      "price": "From £5 per 15 min"
+    },
+    {
+      "title": "Flea treatment",
+      "text": "If fleas are found during the groom, treatment is added to the groom price.",
+      "price": "From £10"
+    }
+  ],
+  "about_title": "Booking and cancellations",
+  "about": "Beautifur Dog Grooming works from 7 School Street in Westhoughton, Monday to Friday. Appointments are booked by email, and the cancellation terms are set out clearly so every slot can go to a dog that needs it.",
+  "about_points": [
+    "Under 48 hours' notice: 50% charge",
+    "Under 24 hours' notice: full charge",
+    "No-shows: full charge"
+  ],
+  "closing_title": "Book a groom",
+  "closing_text": "Email with your dog's breed and what they need, and you'll get a date that suits.",
+  "address": "Pawfection, 7 School Street, Westhoughton, Bolton BL5 2BG",
+  "hours": [["Monday – Friday", "By appointment"]],
+  "email": "beautifurdog@gmail.com",
+  "map_query": "7 School Street, Westhoughton, Bolton BL5 2BG"
+}

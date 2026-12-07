@@ -1,0 +1,57 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "all-creatures-care-lower-stondon",
+  "lang": "en",
+  "business_name": "All Creatures Care",
+  "city": "Lower Stondon",
+  "niche": "dog grooming",
+  "eyebrow": "Pet care · Lower Stondon, Bedfordshire",
+  "tagline": "Home dog boarding, grooming and cat visits",
+  "intro": "Home-from-home boarding for dogs, tailored grooms from puppy to senior, and visits for cats in their own home, from Lower Stondon.",
+  "highlights": [
+    "Fully insured",
+    "Meet & greet first",
+    "Fenced garden",
+    "25% off a first full groom"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Adult dog boarding",
+      "text": "Daily walks, play in a fenced garden, meals on your schedule, medication if needed, and sofa time.",
+      "price": "£50 per night"
+    },
+    {
+      "title": "Puppy boarding",
+      "text": "For puppies under 8 months: frequent toilet breaks, crate or pad training support, play and extra feeds.",
+      "price": "£60 per 24 hours"
+    },
+    {
+      "title": "Dog grooming",
+      "text": "Bath & brush, full groom, puppy introduction groom, or a nail trim on its own."
+    },
+    {
+      "title": "Cat visits",
+      "text": "Feeding, routines and medication in your cat's own home, after a free meet and greet."
+    },
+    {
+      "title": "Late collection",
+      "text": "Collection after the 10am handover is charged as daycare, with £10 extra after 5pm.",
+      "price": "£30 per day"
+    }
+  ],
+  "about_title": "How boarding works",
+  "about": "Dogs stay in a family home in Lower Stondon, with up to three dogs from the same household taken together. Every new dog starts with a meet and greet and a one-night trial stay. Dogs need to be calm and friendly with children, as there are children at home.",
+  "about_points": [
+    "Drop-off and collection at 10am",
+    "50% booking fee secures your dates",
+    "Balance due 7 days before",
+    "Bank holidays +30%, Christmas period +50%"
+  ],
+  "closing_title": "Book a meet and greet",
+  "closing_text": "Call or email with your pet's details and the dates you need.",
+  "phone": "07896 002211",
+  "email": "allcreaturescarepets@gmail.com",
+  "map_query": "Lower Stondon, Bedfordshire"
+}

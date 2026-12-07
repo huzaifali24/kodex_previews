@@ -1,0 +1,65 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "stephs-bakes-golcar",
+  "lang": "en",
+  "business_name": "Steph's Bakes",
+  "city": "Golcar, Huddersfield",
+  "niche": "bakery",
+  "eyebrow": "Home baking · Golcar, Huddersfield",
+  "tagline": "Buttercream cakes and traybakes from Golcar",
+  "intro": "Bespoke buttercream celebration cakes for collection in Golcar, and brownies, blondies and traybakes posted across mainland UK.",
+  "highlights": [
+    "Bespoke designs",
+    "Collection in Golcar",
+    "Traybakes by post",
+    "Wedding cakes"
+  ],
+  "services_title": "What's baked",
+  "services": [
+    {
+      "title": "Celebration cakes",
+      "text": "Buttercream cakes personalised with favourite sweets and chocolates. Collection only from Golcar."
+    },
+    {
+      "title": "Brownies, blondies & traybakes",
+      "text": "Collect from Golcar, or have them sent Royal Mail First Class anywhere in mainland UK."
+    },
+    {
+      "title": "Wedding cakes",
+      "text": "Plain cake with white chocolate ganache, from 2 tiers (about 40 portions) to 4 tiers (about 130).",
+      "price": "From £140"
+    },
+    {
+      "title": "Dessert tables",
+      "text": "An alternative for smaller weddings, or for couples who'd rather not have a cake."
+    },
+    {
+      "title": "Wedding tasting box",
+      "text": "Three flavours, two of each. Deducted from the final price when you book.",
+      "price": "£20"
+    }
+  ],
+  "about_title": "Weddings",
+  "about": "Wedding cakes are designed to suit the day, and final prices depend on the design. Set-up is arranged with your venue and florist. A 50% payment reserves the date, and the balance is due four weeks before the wedding.",
+  "about_points": [
+    "Venues within 12 miles: £25 delivery & set-up",
+    "Further afield: £2 per mile",
+    "Payment by bank transfer"
+  ],
+  "closing_title": "Ask about your date",
+  "closing_text": "Email or call with your occasion and design idea for a quote.",
+  "phone": "07725 742835",
+  "email": "stephs.bakes.enquiries@gmail.com",
+  "map_query": "Golcar, Huddersfield",
+  "photos": {
+    "hero": "bakery/1583338917451-face2751d8d5-1600.jpg",
+    "about": "bakery/1534432182912-63863115e106-1600.jpg",
+    "closing": "bakery/1517686469429-8bdb88b9f907-1600.jpg",
+    "gallery": [
+      "bakery/1583338917451-face2751d8d5-1600.jpg",
+      "bakery/1534432182912-63863115e106-1600.jpg",
+      "bakery/1517686469429-8bdb88b9f907-1600.jpg"
+    ]
+  }
+}
