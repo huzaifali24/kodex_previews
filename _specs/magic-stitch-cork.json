@@ -1,0 +1,46 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "magic-stitch-cork",
+  "lang": "en",
+  "business_name": "Magic Stitch",
+  "city": "Cork",
+  "niche": "tailor",
+  "eyebrow": "Alterations · Magazine Road, Cork",
+  "tagline": "Alterations and ironing on Magazine Road",
+  "intro": "Clothes altered, repaired and pressed in Cork's West End. Call or email to arrange a drop-off.",
+  "highlights": [
+    "Alterations",
+    "Repairs",
+    "Ironing",
+    "Magazine Road, Cork"
+  ],
+  "services_title": "Services",
+  "services_intro": "Bring the garment in, or call first to talk through the job.",
+  "services": [
+    {
+      "title": "Alterations",
+      "text": "Garments taken in, let out or shortened so they fit the way you want."
+    },
+    {
+      "title": "Repairs",
+      "text": "Clothes mended so they can go back into the wardrobe instead of the bin."
+    },
+    {
+      "title": "Ironing",
+      "text": "Shirts and everyday clothes pressed and ready to collect."
+    }
+  ],
+  "about_title": "About",
+  "about": "Magic Stitch is a small alterations and ironing service on Magazine Road in Cork's West End. Drop clothes in, say what needs doing, and collect them ready to wear.",
+  "about_points": [
+    "Alterations, repairs and ironing",
+    "West End, Magazine Road",
+    "Call or email to arrange"
+  ],
+  "closing_title": "Get in touch",
+  "closing_text": "Call or email Magic Stitch to arrange alterations, repairs or ironing.",
+  "address": "West End 4BD, Magazine Road, Cork T12 HF24",
+  "phone": "087 693 6739",
+  "email": "magic1stitch@gmail.com"
+}
