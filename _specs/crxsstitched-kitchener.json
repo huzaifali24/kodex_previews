@@ -1,0 +1,55 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "crxsstitched-kitchener",
+  "lang": "en",
+  "business_name": "Crxsstitched",
+  "city": "Kitchener, ON",
+  "eyebrow": "Bridal alterations in Kitchener",
+  "niche": "tailor",
+  "tagline": "Bridal alterations and careful mending in Kitchener",
+  "intro": "A home-based seamstress in Kitchener for wedding dresses, everyday alterations and keepsake sewing. Text 519-502-1672 or email to book a consultation.",
+  "highlights": [
+    "Bridal alterations",
+    "Mending and everyday fits",
+    "Memorial projects",
+    "Consultation by appointment"
+  ],
+  "services_title": "What I sew",
+  "services_intro": "Every job starts with a consultation, so the fit and the plan are agreed before anything is cut.",
+  "services": [
+    {
+      "title": "Bridal alterations",
+      "text": "The studio's specialty: fitting adjustments so your wedding dress fits the way you pictured it."
+    },
+    {
+      "title": "Casual alterations",
+      "text": "Everyday clothes altered so they fit you now."
+    },
+    {
+      "title": "Mending",
+      "text": "Repairs that keep favourite pieces in your wardrobe."
+    },
+    {
+      "title": "Memorial projects",
+      "text": "Memorial sewing, talked through with you at a consultation before work begins."
+    },
+    {
+      "title": "Scrunchies and headbands",
+      "text": "Handmade hair accessories, sewn in the same studio."
+    }
+  ],
+  "about_title": "About Crxsstitched",
+  "about": "Crxsstitched is a home-based seamstress studio in Kitchener with a focus on bridal alterations. The work is learned hands-on from experienced seamstresses and done one garment at a time, at a fair price. Custom projects are welcome: send a message with what you have in mind.",
+  "about_points": [
+    "Home studio in Kitchener",
+    "Bridal is the specialty",
+    "Custom projects welcome",
+    "Text only: 519-502-1672"
+  ],
+  "closing_title": "Book a consultation",
+  "closing_text": "Text 519-502-1672 or send an email with your dress or project, and you'll get a reply about a time to meet.",
+  "address": "Kitchener, Ontario",
+  "map_query": "Kitchener, Ontario",
+  "email": "crxsstitched@gmail.com"
+}

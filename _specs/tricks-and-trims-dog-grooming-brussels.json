@@ -1,0 +1,27 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "tricks-and-trims-dog-grooming-brussels",
+  "lang": "en",
+  "business_name": "Tricks & Trims Dog Grooming",
+  "city": "Brussels, ON",
+  "eyebrow": "Dog grooming in Brussels, Ontario",
+  "niche": "dog grooming",
+  "tagline": "One dog at a time, groomed calmly in Brussels",
+  "intro": "A one-on-one dog grooming salon at 428 Turnberry Street in Brussels, Ontario, run by groomer and dog trainer Alanis Clarke. New clients can join the waitlist by email.",
+  "highlights": ["One-on-one grooming", "Groomer with dog training certificates", "Now at 428 Turnberry Street", "New client waitlist open"],
+  "services_title": "How grooming works here",
+  "services": [
+    {"title": "One-on-one sessions", "text": "Your dog is the only dog on the table, so the whole appointment is spent on them."},
+    {"title": "Care for every temperament", "text": "Nervous, young, senior or excitable, each dog is handled at the pace that keeps them calm."},
+    {"title": "Allergy-aware products", "text": "Good-quality products, swapped out for dogs with skin sensitivities or allergies."},
+    {"title": "A trainer's eye", "text": "With dog training certificates and experience teaching puppy and dog classes, handling is patient and positive."}
+  ],
+  "about_title": "About the salon",
+  "about": "Tricks & Trims Dog Grooming was started in 2018 by Alanis Clarke and moved from Monkton to a new salon on Turnberry Street in Brussels in 2024. Alanis has taught puppy and dog classes and holds dog training certificates, so grooming here is as much about a relaxed dog as a tidy coat.",
+  "about_points": ["Established 2018", "Moved to Brussels in 2024", "Groomer: Alanis Clarke", "Returning clients: read the client policy"],
+  "closing_title": "Join the waitlist",
+  "closing_text": "New clients can email to be added to the waitlist for the next opening. Returning clients can email to book their next groom.",
+  "address": "428 Turnberry Street, Brussels, ON",
+  "email": "tricksandtrims@gmail.com"
+}
