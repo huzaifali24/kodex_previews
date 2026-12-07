@@ -98,7 +98,7 @@ def merge(facts):
         p = prevc.get(c['region'], {})
         camps.append(dict(region=c['region'], day=c.get('day', p.get('day', 0)), last=c.get('last', 'ok'), note=c.get('note', ''), next=c.get('next', ''),
                           local=c.get('local') or p.get('local', ''), pkt=p.get('pkt', '')))
-    order = ['US', 'UK', 'Italy', 'Switzerland', 'Canada', 'Australia', 'Ireland', 'Finland']
+    order = ['US', 'UK', 'Italy', 'Switzerland', 'Canada', 'Australia', 'Ireland', 'Netherlands', 'France', 'Finland']
     camps.sort(key=lambda c: order.index(c['region']) if c['region'] in order else 99)
     out = dict(asof=facts['asof'], leads=sorted(leads.values(), key=lambda l: l.get('sent') or ''), camps=camps or prev.get('camps', []))
     enc(out)
