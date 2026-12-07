@@ -1,0 +1,62 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "buckies-window-cleaning-north-versailles",
+  "lang": "en",
+  "business_name": "Buckies Window Cleaning",
+  "city": "North Versailles, PA",
+  "niche": "cleaning service",
+  "tagline": "Window cleaning from Lincoln Highway, North Versailles",
+  "intro": "Window cleaning from Lincoln Highway in North Versailles. Call 412-824-7901 to book a time or ask a question.",
+  "highlights": [
+    "Window cleaning",
+    "Mon to Sat, 9 to 5",
+    "Cash or check",
+    "North Versailles, PA"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Window cleaning",
+      "text": "Window cleaning arranged around a time that suits you."
+    },
+    {
+      "title": "Booking by phone",
+      "text": "Call 412-824-7901 Monday to Saturday, 9 am to 5 pm."
+    },
+    {
+      "title": "Booking by email",
+      "text": "Email buckieswindowcleaning@yahoo.com with your address and what you need."
+    },
+    {
+      "title": "Simple payment",
+      "text": "Pay by cash or check."
+    }
+  ],
+  "about": "Buckies Window Cleaning works out of 1620 Lincoln Highway in North Versailles and is a member of the Mon-Yough Area Chamber of Commerce. Call or email to arrange a cleaning; payment is by cash or check.",
+  "closing_title": "Book a window cleaning",
+  "closing_text": "Call 412-824-7901 or email buckieswindowcleaning@yahoo.com.",
+  "hours": [
+    [
+      "Monday to Saturday",
+      "9:00 am to 5:00 pm"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "address": "1620 Lincoln Hwy, North Versailles, PA 15137",
+  "phone": "412-824-7901",
+  "email": "buckieswindowcleaning@yahoo.com",
+  "photos": {
+    "hero": "generic/1786488219492-741dcdc78721-1600.jpg",
+    "about": "generic/1528698827591-e19ccd7bc23d-1600.jpg",
+    "closing": "generic/1775293144429-2553147092b0-1600.jpg",
+    "gallery": [
+      "generic/1768180316485-2c7306ab38ff-1600.jpg",
+      "generic/1552602990-ba760f06432e-1600.jpg",
+      "cleaning/1686178827149-6d55c72d81df-1600.jpg"
+    ]
+  }
+}

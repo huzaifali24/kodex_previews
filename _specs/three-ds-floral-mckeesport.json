@@ -1,0 +1,51 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "three-ds-floral-mckeesport",
+  "lang": "en",
+  "business_name": "Three D's Floral",
+  "city": "McKeesport, PA",
+  "niche": "florist",
+  "tagline": "Fresh and silk flowers for McKeesport",
+  "intro": "Custom arrangements, silk designs, plants and gift baskets for birthdays, sympathy and everyday thank-yous. Call 412-901-2462 to order.",
+  "highlights": [
+    "Fresh-cut flowers",
+    "Silk designs",
+    "Gift baskets",
+    "Grover Street, McKeesport"
+  ],
+  "services_title": "What we make",
+  "services": [
+    {
+      "title": "Custom arrangements",
+      "text": "Fresh-cut flowers arranged for the person and the occasion you have in mind."
+    },
+    {
+      "title": "Silk flower designs",
+      "text": "Lasting silk arrangements for the home, a grave or a keepsake."
+    },
+    {
+      "title": "Sympathy flowers",
+      "text": "Arrangements to send comfort to a family or to a service."
+    },
+    {
+      "title": "Gift baskets and chocolates",
+      "text": "Baskets and gourmet chocolate gifts, on their own or with flowers."
+    },
+    {
+      "title": "Event florals",
+      "text": "Floral design for celebrations and special events."
+    },
+    {
+      "title": "Plants and greenery",
+      "text": "Houseplants and seasonal flowers to brighten a room or an office."
+    }
+  ],
+  "about": "Three D's Floral is a local florist on Grover Street in McKeesport and a member of the Mon-Yough Area Chamber of Commerce. The shop makes fresh and silk arrangements, plants and gifts for milestones, sympathy and everyday occasions.",
+  "closing_title": "Order flowers from Three D's",
+  "closing_text": "Call 412-901-2462 for hours and orders, or email 3dsfloral@gmail.com.",
+  "hours": [["Hours", "Call for hours"]],
+  "address": "3413 Grover Street, McKeesport, PA 15132",
+  "phone": "412-901-2462",
+  "email": "3dsfloral@gmail.com"
+}
