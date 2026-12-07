@@ -1,0 +1,30 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "panificio-gaggero-genova",
+  "lang": "it",
+  "business_name": "Panificio Gaggero",
+  "city": "Genova",
+  "eyebrow": "Panificio a Genova, Via Dottesio",
+  "niche": "bakery",
+  "tagline": "Pane, focaccia e farinata di ricetta ligure",
+  "intro": "Panificio in Via Luigi Dottesio 19r: pane a lievitazione naturale cotto di notte, focaccia genovese e dolci delle feste. Ordini e buffet al 327 924 1834.",
+  "highlights": ["Dal 1965", "Via Dottesio 19r", "Lun–Sab dalle 6:00"],
+  "services_title": "Cosa trovi in negozio",
+  "services": [
+    {"title": "Pane", "text": "Tante varietà: grani antichi, farro, segale, avena, kamut, quinoa andina, curcuma, all'olio o al latte."},
+    {"title": "Focaccia", "text": "Genovese, alle cipolle, alle patate, alle olive, alla salvia, e la focaccia al formaggio anche col pesto."},
+    {"title": "Farinata", "text": "Di ceci e bianca alla savonese, con o senza baccalà."},
+    {"title": "Gastronomia", "text": "Polpettone, torte pasqualine, acciughe e verdure ripiene, lasagne al pesto."},
+    {"title": "Dolci", "text": "Pandolce e panettone a Natale, colombe a Pasqua, brioches, crostate, biscotti del Lagaccio."},
+    {"title": "Buffet e rinfreschi", "text": "Grissini, pizze, salatini e vassoi per feste, con buffet personalizzati per i tuoi eventi."}
+  ],
+  "about": "Il Panificio Gaggero lavora a Genova dal 1965. Il pane si fa di notte, con lievitazione naturale, e la bottega segue le ricette della tradizione ligure, dalla focaccia alla farinata.",
+  "about_points": ["Lievitazione naturale", "Cottura notturna", "Ricette liguri tradizionali"],
+  "closing_title": "Ordina per una festa",
+  "closing_text": "Chiama per prenotare focacce, vassoi o un buffet su misura.",
+  "hours": [["Lunedì–Venerdì", "6:00–13:00 · 16:30–19:30"], ["Sabato", "6:00–13:00"], ["Domenica", "chiuso"]],
+  "address": "Via Luigi Dottesio 19r, 16149 Genova",
+  "phone": "327 924 1834",
+  "email": "panificiogaggerofranco@gmail.com"
+}

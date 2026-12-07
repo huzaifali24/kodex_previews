@@ -1,0 +1,29 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "pasticceria-sannino-ercolano",
+  "lang": "it",
+  "business_name": "Pasticceria Sannino",
+  "city": "Ercolano",
+  "eyebrow": "Pasticceria a Ercolano",
+  "niche": "bakery",
+  "tagline": "Sfogliatelle, babà e pastiera dal 1956",
+  "intro": "Pasticceria in Via IV Novembre 112 a Ercolano: dolci della tradizione napoletana, torte e catering per le tue feste. Chiama lo 081 777 3522.",
+  "highlights": ["Dal 1956", "Via IV Novembre 112", "Chiuso il martedì"],
+  "services_title": "I nostri dolci",
+  "services": [
+    {"title": "Pasticceria tradizionale", "text": "Sfogliatelle, graffe, babà in più gusti, delizie al limone e biscotto all'amarena."},
+    {"title": "Pastiera e dolci delle feste", "text": "Pastiera, colombe e panettoni nelle loro stagioni."},
+    {"title": "Torte", "text": "Torte classiche e moderne, mousse e torte in pasta di zucchero."},
+    {"title": "Biscotti, cioccolato e gelato", "text": "Biscotteria, cioccolatini e gelato."},
+    {"title": "Catering ed eventi", "text": "Dolce e salato freschi, con allestimenti di tavoli, gazebo e fiori per le tue feste."}
+  ],
+  "about": "La Pasticceria Sannino è a Ercolano dal 1956. Unisce tradizione e innovazione e sceglie con cura le materie prime per i suoi dolci.",
+  "about_points": ["Dal 1956", "Tradizione napoletana", "Catering dolce e salato"],
+  "closing_title": "Ordina una torta",
+  "closing_text": "Chiama la pasticceria per torte, vassoi o il catering della tua festa.",
+  "hours": [["Lunedì, Mercoledì–Venerdì", "7:30–13:30 · 16:30–20:30"], ["Martedì", "chiuso"], ["Sabato e Domenica", "orario continuato"]],
+  "address": "Via IV Novembre 112, 80056 Ercolano (NA)",
+  "phone": "081 777 3522",
+  "email": "pasticceriasannino1956@gmail.com"
+}

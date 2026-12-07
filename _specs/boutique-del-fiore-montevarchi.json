@@ -1,0 +1,71 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "boutique-del-fiore-montevarchi",
+  "lang": "it",
+  "business_name": "Boutique del Fiore",
+  "city": "Montevarchi",
+  "eyebrow": "Fiorista a Montevarchi, Piazza Vittorio Veneto",
+  "niche": "florist",
+  "tagline": "Fiori per ogni giorno e ogni cerimonia a Montevarchi",
+  "intro": "Fiorista in Piazza Vittorio Veneto 15 ½: bouquet, flower box, fiori per matrimoni ed eventi, con consegna a domicilio. Chiama lo 055 980052.",
+  "highlights": [
+    "Dal 1963",
+    "Piazza Vittorio Veneto 15 ½",
+    "Aperto anche la domenica mattina"
+  ],
+  "services": [
+    {
+      "title": "Bouquet",
+      "text": "Mazzi composti per regali, ricorrenze e ogni giorno."
+    },
+    {
+      "title": "Flower box",
+      "text": "Composizioni in scatola, pronte da regalare."
+    },
+    {
+      "title": "Matrimoni ed eventi",
+      "text": "Fiori per cerimonie, chiese, sale e tavoli."
+    },
+    {
+      "title": "Corone di laurea",
+      "text": "Corone d'alloro per il giorno della laurea."
+    },
+    {
+      "title": "Consegna a domicilio",
+      "text": "I fiori arrivano a casa di chi li riceve."
+    }
+  ],
+  "about": "La Boutique del Fiore è nel centro di Montevarchi dal 1963. Negli anni è cambiata con i tempi, mantenendo la cura per la qualità dei fiori.",
+  "about_points": [
+    "Dal 1963",
+    "Centro storico di Montevarchi",
+    "Consegna a domicilio"
+  ],
+  "closing_title": "Ordina dei fiori",
+  "closing_text": "Chiama il negozio per un bouquet, una composizione o i fiori del tuo evento.",
+  "hours": [
+    [
+      "Lunedì–Sabato",
+      "9:30–12:30 · 16:30–19:30"
+    ],
+    [
+      "Domenica",
+      "9:30–12:00"
+    ]
+  ],
+  "address": "Piazza Vittorio Veneto 15 ½, 52025 Montevarchi (AR)",
+  "phone": "055 980052",
+  "email": "matteucci_lucia@libero.it",
+  "photos": {
+    "hero": "florist/1589244159943-460088ed5c92-1600.jpg",
+    "about": "florist/1733501113329-6cf4665d6b9a-1600.jpg",
+    "closing": "florist/1619707046314-e76ae25d5ab3-1600.jpg",
+    "gallery": [
+      "florist/1785962973414-b88f2d68b444-1600.jpg",
+      "florist/1589243853654-393fcf7c870b-1600.jpg",
+      "florist/1567696153410-7ae55f32e4dc-1600.jpg",
+      "florist/1639696194673-67b86204b885-1600.jpg"
+    ]
+  }
+}
