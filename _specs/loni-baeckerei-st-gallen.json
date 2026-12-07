@@ -1,0 +1,56 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "loni-baeckerei-st-gallen",
+  "lang": "de",
+  "business_name": "Loni Bäckerei",
+  "city": "St. Gallen",
+  "eyebrow": "Albanische Bäckerei in St. Gallen",
+  "niche": "bakery",
+  "tagline": "Albanische Bäckerei an der Rorschacher Strasse",
+  "intro": "Brot, Gebäck und albanische Küche an der Rorschacher Strasse 123 in St. Gallen. Sieben Tage die Woche geöffnet, unter der Woche bis 20 Uhr.",
+  "highlights": [
+    "Täglich geöffnet",
+    "Mo–Fr ab 07:00",
+    "Rorschacher Strasse 123"
+  ],
+  "services_title": "Angebot",
+  "services": [
+    {
+      "title": "Bäckerei",
+      "text": "Frisches Brot und Backwaren für jeden Tag."
+    },
+    {
+      "title": "Albanische Backwaren",
+      "text": "Backwaren nach albanischer Art."
+    },
+    {
+      "title": "Albanische Küche",
+      "text": "Neben dem Bäckereiangebot gibt es albanische Gerichte."
+    },
+    {
+      "title": "Sieben Tage offen",
+      "text": "Auch am Samstag und Sonntag bis 20 Uhr geöffnet."
+    }
+  ],
+  "about_title": "Über uns",
+  "about": "Loni Bäckerei ist eine albanische Bäckerei an der Rorschacher Strasse 123 in St. Gallen. Neben Brot und Backwaren gibt es albanische Küche. Die Bäckerei ist jeden Tag geöffnet, von Montag bis Freitag ab 7 Uhr.",
+  "closing_title": "Vorbeikommen",
+  "closing_text": "Sie finden uns an der Rorschacher Strasse 123. Für Fragen schreiben Sie uns eine E-Mail.",
+  "hours": [
+    [
+      "Montag–Freitag",
+      "07:00–20:00"
+    ],
+    [
+      "Samstag",
+      "08:00–20:00"
+    ],
+    [
+      "Sonntag",
+      "08:30–20:00"
+    ]
+  ],
+  "address": "Rorschacher Strasse 123, 9000 St. Gallen",
+  "email": "jahajalbion2@gmail.com"
+}
