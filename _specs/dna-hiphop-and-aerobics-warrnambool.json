@@ -1,0 +1,71 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "dna-hiphop-and-aerobics-warrnambool",
+  "lang": "en",
+  "business_name": "DNA HipHop, Fitness and Aerobics",
+  "city": "Warrnambool",
+  "niche": "dance",
+  "eyebrow": "Hip hop & aerobics · Warrnambool VIC",
+  "tagline": "Hip hop and aerobics classes for Warrnambool kids",
+  "intro": "Recreational and competition classes from age 3 at the Temperance Hall on Koroit Street. Two free trial classes for new students.",
+  "highlights": [
+    "From age 3",
+    "2 free trial classes",
+    "Recreational & competition",
+    "Koroit St, Warrnambool"
+  ],
+  "services_title": "Classes",
+  "services_intro": "Local Stars classes are recreational. Competition Stars train for hip hop or aerobics competitions.",
+  "services": [
+    {
+      "title": "Mini Stars",
+      "text": "Ages 3 to 5. Thirty-minute sessions, with two routines at the annual concert."
+    },
+    {
+      "title": "Rising Stars",
+      "text": "Ages 6 to 9. Hip hop and aerobics routines built up through the year."
+    },
+    {
+      "title": "Shooting Stars",
+      "text": "Ages 10 to 14. Routines performed at the end-of-year concert."
+    },
+    {
+      "title": "Competition Stars",
+      "text": "Two competition streams for hip hop or aerobics athletes."
+    }
+  ],
+  "about_title": "About DNA",
+  "about": "DNA runs hip hop, fitness and aerobics classes for children in Warrnambool, from first classes at age 3 through to competition teams. Classes are held at the Temperance Hall, and every age group performs at the end-of-year concert.",
+  "about_points": [
+    "Classes from age 3",
+    "Recreational and competition streams",
+    "End-of-year concert"
+  ],
+  "closing_title": "Book a free trial",
+  "closing_text": "Call or email to book two free trial classes.",
+  "hours": [
+    [
+      "Tuesday",
+      "Mini Stars 3:45–4:15 pm · Shooting Stars 4:30–5:15 pm"
+    ],
+    [
+      "Wednesday",
+      "Mini Stars 10:45–11:15 am · Rising Stars 3:45–5:15 pm"
+    ]
+  ],
+  "strings": {
+    "hours": "Timetable"
+  },
+  "address": "Temperance Hall, 195 Koroit Street, Warrnambool VIC 3280",
+  "phone": "0448 968 293",
+  "email": "dnahiphopandaerobics@gmail.com",
+  "photos": {
+    "hero": "dance/1556394890-c874aac332b1-1600.jpg",
+    "about": "dance/1567667867244-2eed283cb70a-1600.jpg",
+    "closing": "dance/1649591833478-15cd1060e137-1600.jpg",
+    "gallery": [
+      "dance/1556394890-c874aac332b1-1600.jpg"
+    ]
+  }
+}

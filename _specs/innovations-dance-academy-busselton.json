@@ -1,0 +1,59 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "innovations-dance-academy-busselton",
+  "lang": "en",
+  "business_name": "Innovations Dance Academy",
+  "city": "Busselton",
+  "niche": "dance",
+  "eyebrow": "Dance classes · Busselton WA",
+  "tagline": "Dance classes in Busselton from age two",
+  "intro": "Jazz, classical, lyrical, tap, acrobatics, hip hop and musical theatre for boys and girls, beginners to advanced.",
+  "highlights": [
+    "From age 2",
+    "Beginners to advanced",
+    "Seven dance styles",
+    "Peel Terrace, Busselton"
+  ],
+  "services_title": "Classes",
+  "services_intro": "Classes are grouped by age and level. Ask for the current term timetable.",
+  "services": [
+    {
+      "title": "Jazz & hip hop",
+      "text": "High-energy classes that build rhythm, coordination and confidence."
+    },
+    {
+      "title": "Classical",
+      "text": "Ballet technique for posture, strength and flexibility."
+    },
+    {
+      "title": "Lyrical",
+      "text": "Expressive dance that brings technique and music together."
+    },
+    {
+      "title": "Tap",
+      "text": "Rhythm and timing, from first steps to advanced routines."
+    },
+    {
+      "title": "Acrobatics",
+      "text": "Strength, flexibility and tricks taught step by step."
+    },
+    {
+      "title": "Musical theatre",
+      "text": "Dancing, acting and character work for the stage."
+    }
+  ],
+  "about_title": "About the academy",
+  "about": "Innovations Dance Academy was founded in Busselton by principal Natasha Varis and has been teaching local dancers for nearly three decades. Natasha holds a COMDANCE Full Theatrical Teaching Diploma and is an AcrobaticArts certified teacher. Students also perform and compete in Bunbury, Mandurah and Perth.",
+  "about_points": [
+    "Classes since February 1998",
+    "COMDANCE teaching diploma",
+    "AcrobaticArts certified",
+    "Dancewear available"
+  ],
+  "closing_title": "Enrol for next term",
+  "closing_text": "Call or email Natasha to book a class.",
+  "address": "Busselton Senior Citizens Centre, 22 Peel Terrace, Busselton WA",
+  "phone": "0417 929 930",
+  "email": "innovationsdance@bigpond.com"
+}

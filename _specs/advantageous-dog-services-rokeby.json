@@ -1,0 +1,57 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "advantageous-dog-services-rokeby",
+  "lang": "en",
+  "business_name": "Advantageous Dog Services",
+  "city": "Rokeby",
+  "niche": "pet",
+  "eyebrow": "Dog training · Rokeby, Hobart",
+  "tagline": "Dog training that gets to the cause",
+  "intro": "One-on-one training in Hobart's eastern shore with Tiara, plus Monday adventure walks for small groups of dogs.",
+  "highlights": [
+    "Behaviour-focused training",
+    "Adventure walks on Mondays",
+    "Max 4 dogs per walk",
+    "Rokeby TAS"
+  ],
+  "services_title": "Services",
+  "services_intro": "For more than two dogs, get in touch for a quote.",
+  "services": [
+    {
+      "title": "Training consultation",
+      "text": "A first 60-minute session to work out what is behind your dog's behaviour and make a plan.",
+      "price": "$85"
+    },
+    {
+      "title": "Follow-up sessions",
+      "text": "45-minute sessions to keep progress going.",
+      "price": "$75"
+    },
+    {
+      "title": "Adventure walks",
+      "text": "Mondays only, about two hours, drop-off 7:30–8:30 am. Off-lead only for dogs with solid recall.",
+      "price": "$50 per walk + day sit"
+    }
+  ],
+  "about_title": "About",
+  "about": "Tiara trains dogs by looking at why unwanted behaviour happens, whether that's boredom, anxiety, fear, reactivity or lack of sleep, and teaches owners to understand it rather than just suppress it. She shares her home with two older dogs and has multiple yards to keep dogs separated when needed.",
+  "about_points": [
+    "Looks at the cause, not just the behaviour",
+    "Owners learn alongside their dogs",
+    "Small walking groups for safe handling"
+  ],
+  "closing_title": "Book a consultation",
+  "closing_text": "Call or email Tiara to book a first session.",
+  "phone": "0434 220 572",
+  "email": "Advantageousdogservices@gmail.com",
+  "map_query": "Rokeby, Tasmania 7019",
+  "photos": {
+    "hero": "pet/1782022491533-267c13b410bf-1600.jpg",
+    "about": "pet/1588269845464-8993565cac3a-1600.jpg",
+    "closing": "pet/1772437883387-8076cf660c65-1600.jpg",
+    "gallery": [
+      "pet/1709777571247-39ad71a2d86e-1600.jpg"
+    ]
+  }
+}

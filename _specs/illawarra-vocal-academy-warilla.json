@@ -1,0 +1,53 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "illawarra-vocal-academy-warilla",
+  "lang": "en",
+  "business_name": "Illawarra Vocal Academy",
+  "city": "Warilla",
+  "niche": "music",
+  "eyebrow": "Singing lessons · Warilla, Illawarra",
+  "tagline": "Singing lessons for every age in Warilla",
+  "intro": "One-on-one voice lessons for children, teens and adults, from first-timers to students preparing for exams and auditions.",
+  "highlights": [
+    "All ages",
+    "All levels",
+    "Principal and senior teachers",
+    "George St, Warilla"
+  ],
+  "services_title": "Lessons",
+  "services_intro": "Lessons run for 30, 45 or 60 minutes. Choose a teacher that suits your goals and budget.",
+  "services": [
+    {
+      "title": "Principal Teacher",
+      "text": "Lessons with studio owner Jessica Beveridge.",
+      "price": "$57 / 30 min · $85.50 / 45 min · $114 / hr"
+    },
+    {
+      "title": "Senior Teacher",
+      "text": "Lessons with senior teacher Naomi Grace.",
+      "price": "$47 / 30 min · $70.50 / 45 min · $94 / hr"
+    },
+    {
+      "title": "Student Teacher",
+      "text": "A lower-cost way to start lessons.",
+      "price": "$25 / 30 min"
+    },
+    {
+      "title": "Vocal rehabilitation assessment",
+      "text": "A one-off assessment session.",
+      "price": "$120"
+    }
+  ],
+  "about_title": "About the studio",
+  "about": "Illawarra Vocal Academy is a vocal studio in Warilla run by Jessica Beveridge, who holds a Master of Music Studies in Vocal Pedagogy from the Queensland Conservatorium. She has taught at the Wollongong Conservatorium of Music and lectured at the University of Wollongong. Senior teacher Naomi Grace holds an Associate Diploma in Singing Teaching and comes from a musical theatre background.",
+  "about_points": [
+    "Master of Music Studies (Vocal Pedagogy)",
+    "Advanced Certificate in Estill Voice Training",
+    "Youth vocal group started in 2007"
+  ],
+  "closing_title": "Book a lesson",
+  "closing_text": "Email the studio to ask about times and enrolments.",
+  "address": "Suite 3/10 George St, Warilla NSW 2528",
+  "email": "illawarravocalacademy@gmail.com"
+}
