@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KodeX Outreach Dashboard</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#16181d;--mut:#6a6f7a;--line:#e3e3df;--acc:#1f4fd8;--ok:#1a7f4b;--warn:#b26a00;--bad:#c0392b;--soft:#eef1fb}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--card:#1b1d22;--ink:#eceef2;--mut:#9aa0ab;--line:#2c2f36;--acc:#7da2ff;--ok:#4cc38a;--warn:#e5a23c;--bad:#ff7a6b;--soft:#222a3d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0}h2{font-size:15px;margin:28px 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.sub{color:var(--mut);margin-top:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.k b{display:block;font-size:26px;line-height:1.1}.k span{color:var(--mut);font-size:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:auto}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600;white-space:nowrap;position:sticky;top:0;background:var(--card)}
+tbody tr:last-child td{border-bottom:0}
+tr.lead{cursor:pointer}tr.lead:hover{background:var(--soft)}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
+.p-waiting{background:var(--soft);color:var(--acc)}.p-due{background:#fff1d6;color:var(--warn)}
+.p-bounced,.p-declined{background:#fde4e0;color:var(--bad)}.p-auto{background:#e8f1ea;color:var(--ok)}
+.p-ok{background:#e3f4ea;color:var(--ok)}.p-running{background:var(--soft);color:var(--acc)}.p-limit{background:#fff1d6;color:var(--warn)}.p-off{background:#eee;color:#666}
+@media(prefers-color-scheme:dark){.p-due,.p-limit{background:#3a2e12}.p-bounced,.p-declined{background:#3b1d19}.p-auto,.p-ok{background:#16301f}.p-off{background:#2a2c31;color:#aaa}}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:4px 12px;font:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit}
+.det td{background:var(--soft)}
+.det dl{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;margin:0}.det dt{color:var(--mut)}.det dd{margin:0;word-break:break-word}
+.mut{color:var(--mut)}.small{font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+.empty{padding:20px;color:var(--mut)}
+@media(max-width:640px){.det dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app" hidden>
+  <h1>KodeX outreach dashboard</h1>
+  <div class="sub" id="asof"></div>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>Campaigns</h2>
+  <div class="card"><table><thead><tr><th>Region</th><th>Status</th><th>Day</th><th>Sent</th><th>Replies</th><th>Bounced</th><th>Follow-ups due</th><th>Runs daily</th><th>Next run (Karachi)</th></tr></thead><tbody id="camps"></tbody></table></div>
+
+  <h2>Leads</h2>
+  <div class="bar" id="filters"></div>
+  <div class="card"><table><thead><tr><th>Business</th><th>Region</th><th>City</th><th>Sent (Karachi)</th><th>Status</th><th>Follow-up window</th><th>Preview</th></tr></thead><tbody id="leads"></tbody></table></div>
+  <p class="small mut">Click a row for the email address, phone, source details and notes. Follow-up rule: one follow-up 4 to 6 days after the first email, only if there is no reply.</p>
+
+  <h2>Activity</h2>
+  <div class="card"><table><thead><tr><th>When (Karachi)</th><th>What</th></tr></thead><tbody id="act"></tbody></table></div>
+
+  <p class="small mut" id="foot"></p>
+</div>
+<div id="gate" class="wrap" style="max-width:380px;margin-top:12vh"><h1>KodeX outreach dashboard</h1><p class="sub">Enter the access password.</p><form id="gf"><input id="pw" type="password" autocomplete="current-password" style="width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit" aria-label="Password"><p id="ge" class="small" style="color:var(--bad);min-height:1.2em"></p><button class="chip" type="submit">Open</button></form></div>
+<script>
+function run(D){
+var NOW=new Date();
+function pk(iso,opt){if(!iso)return '-';var d=new Date(iso);return d.toLocaleString('en-GB',Object.assign({timeZone:'Asia/Karachi',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hour12:true},opt||{}))}
+function pkd(d){return d.toLocaleDateString('en-GB',{timeZone:'Asia/Karachi',day:'2-digit',month:'short'})}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function td(x,c){var e=el('td',c);if(x instanceof Node)e.appendChild(x);else e.textContent=x==null?'':x;return e}
+function pill(cls,txt){return el('span','pill p-'+cls,txt)}
+function fwin(l){if(!l.sent)return null;var s=new Date(l.sent);return[new Date(s.getTime()+4*864e5),new Date(s.getTime()+6*864e5)]}
+function state(l){
+  if(l.status==='bounced')return['bounced','Bounced'];
+  if(l.status==='declined')return['declined','Declined'];
+  if(l.status==='auto')return['auto','Auto-reply'];
+  var w=fwin(l);if(w&&NOW>=w[0])return['due','Follow-up due'];
+  return['waiting','Awaiting reply'];
+}
+var L=D.leads;
+var regions=['US','UK','Italy','Switzerland','Canada','Australia','Ireland','Finland'];
+function stats(r){var a=L.filter(function(l){return l.region===r});return{sent:a.length,bounced:a.filter(function(l){return l.status==='bounced'}).length,
+ replies:a.filter(function(l){return l.status==='declined'||l.status==='auto'}).length,
+ due:a.filter(function(l){return state(l)[0]==='due'}).length}}
+document.getElementById('asof').textContent='Data as of '+pk(D.asof,{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})+' Karachi time. Dates and the follow-up status update with the clock; new sends need a refresh.';
+// KPIs
+var tot=L.length,bounced=L.filter(function(l){return l.status==='bounced'}).length,decl=L.filter(function(l){return l.status==='declined'}).length,auto=L.filter(function(l){return l.status==='auto'}).length;
+var due=L.filter(function(l){return state(l)[0]==='due'}).length;
+var pending=L.filter(function(l){return l.status==='waiting'}).length;
+[[tot,'Website emails sent'],[tot-bounced,'Delivered'],[bounced,'Bounced'],[auto+decl,'Replies (0 interested)'],[pending,'Awaiting a reply'],[due,'Follow-ups due now']].forEach(function(k){
+ var c=el('div','k');c.appendChild(el('b','',k[0]));c.appendChild(el('span','',k[1]));document.getElementById('kpis').appendChild(c)});
+// Campaigns
+var lab={ok:'Last run OK',running:'Running now',limit:'Hit usage limit',off:'Off'};
+D.camps.forEach(function(c){
+ var s=stats(c.region),tr=el('tr');
+ tr.appendChild(td(c.region,'')).firstChild;
+ var st=td(pill(c.last,lab[c.last]));if(c.note){var n=el('div','small mut',c.note);st.appendChild(n)}
+ tr.appendChild(st);tr.appendChild(td(c.day+' / 30'));tr.appendChild(td(s.sent));tr.appendChild(td(s.replies));tr.appendChild(td(s.bounced));tr.appendChild(td(s.due));
+ tr.appendChild(td(c.local));tr.appendChild(td(c.next?pk(c.next):'-'));
+ document.getElementById('camps').appendChild(tr)});
+// Filters
+var F={region:'All',status:'All',q:''};
+var bar=document.getElementById('filters');
+function chips(list,key){list.forEach(function(v){var b=el('button','chip',v);b.type='button';b.setAttribute('aria-pressed',F[key]===v);b.addEventListener('click',function(){F[key]=v;bar.querySelectorAll('[data-k="'+key+'"]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw()});b.dataset.k=key;bar.appendChild(b)})}
+chips(['All'].concat(regions.filter(function(r){return L.some(function(l){return l.region===r})})),'region');
+bar.appendChild(el('span','mut','|'));
+chips(['All','Awaiting reply','Follow-up due','Replied','Bounced'],'status');
+var q=el('input');q.type='search';q.placeholder='Search business, city, email';q.addEventListener('input',function(){F.q=q.value.toLowerCase();draw()});bar.appendChild(q);
+function draw(){
+ var body=document.getElementById('leads');body.textContent='';
+ var rows=L.filter(function(l){
+  if(F.region!=='All'&&l.region!==F.region)return false;
+  var s=state(l)[1];
+  if(F.status==='Replied'&&!(l.status==='declined'||l.status==='auto'))return false;
+  if(F.status!=='All'&&F.status!=='Replied'&&s!==F.status)return false;
+  if(F.q&&(l.name+' '+l.city+' '+l.email+' '+l.niche).toLowerCase().indexOf(F.q)<0)return false;
+  return true}).sort(function(a,b){return (b.sent||'').localeCompare(a.sent||'')});
+ if(!rows.length){var r=el('tr'),c=el('td','empty','No leads match.');c.colSpan=7;r.appendChild(c);body.appendChild(r);return}
+ rows.forEach(function(l){
+  var tr=el('tr','lead'),st=state(l),w=fwin(l);
+  var nm=td(l.name);nm.appendChild(el('div','small mut',l.niche));
+  tr.appendChild(nm);tr.appendChild(td(l.region));tr.appendChild(td(l.city));tr.appendChild(td(pk(l.sent)));
+  tr.appendChild(td(pill(st[0],st[1])));
+  tr.appendChild(td(l.status==='waiting'&&w?pkd(w[0])+' to '+pkd(w[1]):'-'));
+  var pv=td('');if(l.url&&!l.removed){var a=el('a','','Open');a.href=l.url;a.target='_blank';a.rel='noopener';a.addEventListener('click',function(e){e.stopPropagation()});pv.appendChild(a)}else pv.textContent=l.removed?'Removed':'-';
+  tr.appendChild(pv);
+  var open=null;
+  tr.addEventListener('click',function(){
+   if(open){open.remove();open=null;return}
+   open=el('tr','det');var c=el('td');c.colSpan=7;var dl=el('dl');
+   [['Email',l.email],['Phone',l.phone||'not recorded'],['Address',l.addr||'-'],['Site language',l.lang],['Design style',l.anchor],['Preview site',l.removed?'Removed':l.url],['Preview built',pk(l.built)],['Email sent (Karachi)',pk(l.sent)],['Status',st[1]+(l.note?' - '+l.note:'')],['Follow-up',w&&l.status==='waiting'?'Due between '+pkd(w[0])+' and '+pkd(w[1]):'None planned']].forEach(function(p){dl.appendChild(el('dt','',p[0]));var d=el('dd');
+     if(p[0]==='Preview site'&&p[1]&&p[1].indexOf('https://')===0){var a=el('a','',p[1]);a.href=p[1];a.target='_blank';a.rel='noopener';d.appendChild(a)}else d.textContent=p[1]==null?'':p[1];dl.appendChild(d)});
+   c.appendChild(dl);open.appendChild(c);tr.after(open)});
+  body.appendChild(tr)})}
+draw();
+// Activity
+var ev=[];
+L.forEach(function(l){if(l.sent)ev.push([l.sent,'Email sent to '+l.name+' ('+l.region+')']);if(l.statusAt&&l.status!=='waiting'){var t={bounced:'Bounced: ',declined:'Replied, declined: ',auto:'Auto-reply from '}[l.status];ev.push([l.statusAt,t+l.name+(l.note?' - '+l.note:'')])}});
+ev.sort(function(a,b){return b[0].localeCompare(a[0])});
+ev.slice(0,40).forEach(function(e){var tr=el('tr');tr.appendChild(td(pk(e[0])));tr.appendChild(td(e[1]));document.getElementById('act').appendChild(tr)});
+document.getElementById('foot').textContent='Source: the sending mailbox (Sent and Inbox) and the preview-site repository. The separate dental-clinic campaign is not included; it has its own tracker sheet.';
+}
+(function(){
+var P=null;
+function b(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
+async function open(pw){
+ if(!P)P=await (await fetch('data.enc.json',{cache:'no-store'})).json();
+ var k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+ var k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b(P.salt),iterations:P.it,hash:'SHA-256'},k0,{name:'AES-GCM',length:256},false,['decrypt']);
+ var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b(P.iv)},k,b(P.ct));
+ return JSON.parse(new TextDecoder().decode(pt));}
+function go(pw,quiet){return open(pw).then(function(D){try{sessionStorage.setItem('kx',pw)}catch(e){}document.getElementById('gate').remove();document.getElementById('app').hidden=false;run(D)}).catch(function(){if(!quiet)document.getElementById('ge').textContent='Wrong password.'})}
+document.getElementById('gf').addEventListener('submit',function(e){e.preventDefault();go(document.getElementById('pw').value)});
+try{var s=sessionStorage.getItem('kx');if(s)go(s,true)}catch(e){}
+})();
+</script>
+</body>
+</html>
