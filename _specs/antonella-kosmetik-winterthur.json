@@ -1,0 +1,84 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "antonella-kosmetik-winterthur",
+  "lang": "de",
+  "business_name": "Antonella-Kosmetik",
+  "city": "Winterthur",
+  "eyebrow": "Kosmetikstudio an der Wülflingerstrasse, Winterthur",
+  "niche": "beauty Kosmetik",
+  "tagline": "Kosmetik, Pedicure und dauerhafte Haarentfernung",
+  "intro": "Kosmetikstudio von Antonella Iannelli an der Wülflingerstrasse 28a in Winterthur. Dienstag und Freitag bis 20 Uhr geöffnet.",
+  "highlights": [
+    "SHR-Diodenlaser",
+    "Pedicure",
+    "Di und Fr bis 20:00"
+  ],
+  "services_title": "Behandlungen",
+  "services": [
+    {
+      "title": "Kosmetik",
+      "text": "Kosmetische Behandlungen im Studio an der Wülflingerstrasse."
+    },
+    {
+      "title": "Pedicure",
+      "text": "Fusspflege für gepflegte Füsse."
+    },
+    {
+      "title": "Dauerhafte Haarentfernung",
+      "text": "Haarentfernung mit dem SHR-Diodenlaser."
+    }
+  ],
+  "about_title": "Über das Studio",
+  "about": "Antonella-Kosmetik ist das Kosmetikstudio von Antonella Iannelli in Winterthur. Neben Kosmetik und Pedicure bietet das Studio dauerhafte Haarentfernung mit dem SHR-Diodenlaser an. Geöffnet ist von Montag bis Samstag, am Dienstag und Freitag bis 20 Uhr.",
+  "about_points": [
+    "Inhaberin: Antonella Iannelli",
+    "Wülflingerstrasse 28a",
+    "Mo–Sa geöffnet"
+  ],
+  "closing_title": "Termin vereinbaren",
+  "closing_text": "Rufen Sie an oder schreiben Sie eine E-Mail für Ihren Termin.",
+  "hours": [
+    [
+      "Montag",
+      "09:00–19:00"
+    ],
+    [
+      "Dienstag",
+      "09:00–20:00"
+    ],
+    [
+      "Mittwoch",
+      "09:00–19:00"
+    ],
+    [
+      "Donnerstag",
+      "09:00–19:00"
+    ],
+    [
+      "Freitag",
+      "09:00–20:00"
+    ],
+    [
+      "Samstag",
+      "09:00–16:00"
+    ],
+    [
+      "Sonntag",
+      "geschlossen"
+    ]
+  ],
+  "address": "Wülflingerstrasse 28a, 8400 Winterthur",
+  "phone": "052 222 32 05",
+  "email": "info@antonella-kosmetik.ch",
+  "photos": {
+    "hero": "salon/1760862652442-e8ff7ebdd2f8-1600.jpg",
+    "about": "salon/1626379501846-0df4067b8bb9-1600.jpg",
+    "closing": "salon/1619607146034-5a05296c8f9a-1600.jpg",
+    "gallery": [
+      "salon/1633681926019-03bd9325ec20-1600.jpg",
+      "salon/1781450090585-1a511b7066d9-1600.jpg",
+      "salon/1792735207154-5af8a6e4d1a9-1600.jpg"
+    ]
+  }
+}

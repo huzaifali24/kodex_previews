@@ -1,0 +1,28 @@
+{
+  "anchor": "industrial",
+  "accent": "green",
+  "slug": "cavazzi-sagl-lavanderia-lugano",
+  "lang": "it",
+  "business_name": "Cavazzi Sagl Lavanderia",
+  "city": "Lugano",
+  "eyebrow": "Lavanderia in Via Rinaldo Simen, Lugano",
+  "niche": "lavanderia",
+  "tagline": "Lavaggio a secco e ad acqua, con servizio a domicilio",
+  "intro": "Lavanderia in Via Rinaldo Simen 1 a Lugano. Trattamenti a secco e ad acqua per tutti i tessuti, anche a domicilio.",
+  "highlights": ["Tutti i tessuti", "Servizio a domicilio", "Lun–Ven"],
+  "services_title": "Servizi",
+  "services": [
+    {"title": "Lavaggio a secco", "text": "Trattamento a secco per i capi che non vanno in lavatrice."},
+    {"title": "Lavaggio ad acqua", "text": "Trattamento ad acqua per i capi che lo richiedono."},
+    {"title": "Tutti i tessuti", "text": "Trattiamo tessuti di ogni tipo."},
+    {"title": "Servizio a domicilio", "text": "Chieda del servizio a domicilio per telefono o per e-mail."}
+  ],
+  "about_title": "La lavanderia",
+  "about": "Cavazzi Sagl è una lavanderia in Via Rinaldo Simen 1 a Lugano. Si occupa di trattamenti a secco e ad acqua per tutti i tessuti e offre un servizio a domicilio. È aperta dal lunedì al venerdì.",
+  "closing_title": "Portateci i vostri capi",
+  "closing_text": "Passate in lavanderia negli orari di apertura o chiamateci per il servizio a domicilio.",
+  "hours": [["Lunedì", "08:00–18:00"], ["Martedì–Mercoledì", "08:00–17:00"], ["Giovedì", "08:00–18:00"], ["Venerdì", "08:00–17:00"], ["Sabato–Domenica", "chiuso"]],
+  "address": "Via Rinaldo Simen 1, 6900 Lugano",
+  "phone": "091 923 19 49",
+  "email": "lavanderia.cavazzi@bluewin.ch"
+}

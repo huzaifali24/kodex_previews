@@ -1,0 +1,28 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "atelier-bern-gmbh-bern",
+  "lang": "de",
+  "business_name": "Atelier Bern GmbH",
+  "city": "Bern",
+  "eyebrow": "Schneiderei in der Waaghaus-Passage, Bern",
+  "niche": "tailor",
+  "tagline": "Schneiderei mitten in der Berner Altstadt",
+  "intro": "Atelier Bern ist eine Schneiderei in der Waaghaus-Passage 8. Montag bis Samstag geöffnet, unter der Woche bis 18:15 Uhr.",
+  "highlights": ["Waaghaus-Passage 8", "Mo–Sa geöffnet", "Di–Fr ab 08:00"],
+  "services_title": "Angebot",
+  "services": [
+    {"title": "Schneiderarbeiten", "text": "Arbeiten an Ihrer Kleidung, im Atelier besprochen und ausgeführt."},
+    {"title": "Beratung im Atelier", "text": "Bringen Sie Ihr Kleidungsstück vorbei und besprechen Sie direkt vor Ort, was gemacht werden soll."},
+    {"title": "Zentral gelegen", "text": "In der Waaghaus-Passage, gut zu Fuss erreichbar aus der Innenstadt."},
+    {"title": "Auch am Samstag", "text": "Samstags von 9 bis 16 Uhr geöffnet."}
+  ],
+  "about_title": "Über das Atelier",
+  "about": "Atelier Bern GmbH ist eine Schneiderei in der Waaghaus-Passage 8 in Bern, geführt von Külhan Semun. Das Atelier ist von Montag bis Samstag geöffnet. Für Fragen erreichen Sie uns telefonisch oder per E-Mail.",
+  "closing_title": "Vorbeikommen",
+  "closing_text": "Kommen Sie während der Öffnungszeiten ins Atelier oder rufen Sie vorher an.",
+  "hours": [["Montag", "14:00–18:15"], ["Dienstag–Freitag", "08:00–12:15, 13:30–18:15"], ["Samstag", "09:00–16:00"], ["Sonntag", "geschlossen"]],
+  "address": "Waaghaus-Passage 8, 3011 Bern",
+  "phone": "076 535 47 13",
+  "email": "info@atelierbern.ch"
+}

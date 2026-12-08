@@ -1,0 +1,27 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "mercerie-des-tours-carouge",
+  "lang": "fr",
+  "business_name": "Mercerie des Tours",
+  "city": "Carouge",
+  "eyebrow": "Couture et retouches à Carouge",
+  "niche": "couture",
+  "tagline": "Couture et retouches à l'avenue Vibert",
+  "intro": "Atelier de couture et de retouches à l'avenue Vibert 16, à Carouge. Ouvert du mardi au samedi.",
+  "highlights": ["Avenue Vibert 16", "Mar–Sam", "Retouches"],
+  "services_title": "Prestations",
+  "services": [
+    {"title": "Retouches", "text": "Retouches sur vos vêtements, à déposer à l'atelier."},
+    {"title": "Couture", "text": "Travaux de couture réalisés sur place."},
+    {"title": "Mercerie", "text": "Une mercerie de quartier à Carouge."}
+  ],
+  "about_title": "L'atelier",
+  "about": "La Mercerie des Tours se trouve à l'avenue Vibert 16, à Carouge. L'atelier propose couture et retouches, du mardi au samedi. Pour une question, appelez-nous ou écrivez-nous.",
+  "closing_title": "Passer à l'atelier",
+  "closing_text": "Venez pendant les heures d'ouverture ou appelez avant de passer.",
+  "hours": [["Lundi", "fermé"], ["Mardi–vendredi", "09:00–13:00, 14:00–18:00"], ["Samedi", "09:00–12:00"], ["Dimanche", "fermé"]],
+  "address": "Avenue Vibert 16, 1227 Carouge GE",
+  "phone": "022 343 46 81",
+  "email": "lemaiz1@yahoo.es"
+}
