@@ -1,0 +1,48 @@
+{
+  "anchor": "organic",
+  "accent": "ochre",
+  "slug": "fresh-donuts-buckeye",
+  "lang": "en",
+  "business_name": "Fresh Donuts",
+  "city": "Buckeye, AZ",
+  "niche": "bakery",
+  "eyebrow": "Watson Road, Buckeye",
+  "tagline": "Donuts, fritters and croissants on Watson Road",
+  "intro": "Glazed and sprinkled donuts, apple fritters, savory croissants and boba tea in Buckeye. Call (623) 474-0028.",
+  "highlights": [
+    "Fresh donuts",
+    "Apple fritters",
+    "Savory croissants",
+    "Thai tea with boba"
+  ],
+  "services_title": "On the counter",
+  "services": [
+    {
+      "title": "Donuts",
+      "text": "Classic glazed, frosted and sprinkled donuts, by the piece or by the dozen."
+    },
+    {
+      "title": "Donut holes",
+      "text": "Bite-size donut holes for the car ride, the office or the kids."
+    },
+    {
+      "title": "Apple fritters",
+      "text": "Big, glazed apple fritters for anyone who wants more than a donut."
+    },
+    {
+      "title": "Savory croissants",
+      "text": "Jalapeño croissants and ham and cheese croissants for a filling breakfast."
+    },
+    {
+      "title": "Thai tea with boba",
+      "text": "Thai tea with fresh boba, plus smoothies to go with your order."
+    }
+  ],
+  "about_title": "Your Buckeye donut stop",
+  "about": "Fresh Donuts is a donut shop on South Watson Road in Buckeye, run by owner Daren Tang and a member of the Buckeye Valley Chamber of Commerce. It serves donuts, fritters and croissants alongside Thai tea with boba and smoothies.",
+  "closing_title": "Stop in for a dozen",
+  "closing_text": "Find us on South Watson Road in Buckeye, or call (623) 474-0028 ahead for larger orders.",
+  "address": "1500 S Watson Rd, Suite C-100, Buckeye, AZ 85326",
+  "phone": "(623) 474-0028",
+  "email": "darenlim1165@hotmail.com"
+}

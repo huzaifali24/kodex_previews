@@ -1,0 +1,55 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "shortys-barber-shop-coldwater",
+  "lang": "en",
+  "business_name": "Shorty's Barber Shop",
+  "city": "Coldwater, MI",
+  "niche": "barber",
+  "eyebrow": "Downtown Coldwater since 1984",
+  "tagline": "Precision cuts on South Monroe Street since 1984",
+  "intro": "Taper fades, classic cuts and beard grooming in downtown Coldwater. Men, kids and women all welcome. Call (517) 279-7710.",
+  "highlights": [
+    "Open since 1984",
+    "Taper fades",
+    "Beard grooming",
+    "23 S Monroe St"
+  ],
+  "services_title": "In the chair",
+  "services": [
+    {
+      "title": "Precision cuts",
+      "text": "Clean, carefully finished haircuts, classic or modern, cut the way you wear your hair."
+    },
+    {
+      "title": "Taper fades",
+      "text": "Smooth tapers and fades blended to the length you ask for."
+    },
+    {
+      "title": "Beard grooming",
+      "text": "Beard shaping and tidy-ups to go with your cut."
+    },
+    {
+      "title": "Kids' cuts",
+      "text": "Kids are welcome in the chair, from first haircuts on."
+    }
+  ],
+  "about_title": "Forty years on Monroe Street",
+  "about": "Flora \"Shorty\" Hauska opened the shop in downtown Coldwater in 1984. Her daughter, Jenny Rakocy, took it over in 1997 and has been cutting hair for more than three decades. The shop keeps its retro feel and serves men looking for a precise cut, and welcomes kids and women too.",
+  "about_points": [
+    "Opened by Flora \"Shorty\" Hauska in 1984",
+    "Run by Jenny Rakocy since 1997",
+    "Member of the Coldwater Chamber of Commerce"
+  ],
+  "closing_title": "Grab a chair at Shorty's",
+  "closing_text": "Stop by 23 S Monroe St or call (517) 279-7710.",
+  "hours": [
+    ["Monday", "8:00 am - 12:00 pm"],
+    ["Tuesday - Friday", "8:00 am - 5:00 pm"],
+    ["Saturday", "8:00 am - 12:00 pm"],
+    ["Sunday", "Closed"]
+  ],
+  "address": "23 S Monroe St, Coldwater, MI 49036",
+  "phone": "(517) 279-7710",
+  "email": "jrakocy939@gmail.com"
+}
