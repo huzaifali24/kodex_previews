@@ -1,0 +1,29 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "blooming-bundles-windermere",
+  "lang": "en",
+  "business_name": "Blooming Bundles",
+  "city": "Windermere, Cumbria",
+  "eyebrow": "Freelance florist · South Lakes & North Lancashire",
+  "niche": "florist",
+  "tagline": "Wedding and funeral flowers from the Lake District",
+  "intro": "Freelance floristry from a workshop overlooking Lake Windermere, with flowers sourced direct from Holland. Weddings and funerals across Southern Cumbria and North Lancashire.",
+  "highlights": ["Weddings", "Funeral tributes", "Celebration bouquets", "Flowers direct from Holland"],
+  "services_title": "Flowers for",
+  "services": [
+    {"title": "Wedding flowers", "text": "Bridal bouquets, table centrepieces, pew ends, napkin sprigs and cake flowers.", "price": "Pew ends from £12"},
+    {"title": "Funeral flowers", "text": "Casket sprays and tributes, arranged with care and discussed at a time that suits you."},
+    {"title": "Hair flowers", "text": "Floral hair combs and crowns for brides, bridesmaids and guests.", "price": "From £12.50"},
+    {"title": "Flowers for children", "text": "Baskets of flowers or petals and floral wands for flower girls.", "price": "From £15"},
+    {"title": "Celebration bouquets", "text": "Arrangements for birthdays and occasions, delivered locally."}
+  ],
+  "about_title": "How it works",
+  "about": "There's no shop, just a workshop by the lake, which keeps overheads and prices down. Talk through your flowers at the workshop, at home, by email or over a coffee. You don't need a design in mind: a colour, a style or a photo is enough to start.",
+  "about_points": ["Give as much notice as you can", "Same-day orders may be difficult", "Delivery charges may apply"],
+  "closing_title": "Talk flowers",
+  "closing_text": "Call or email with your date and ideas for a quote.",
+  "phone": "07933 079288",
+  "email": "bloomingbundlesflorist@gmail.com",
+  "map_query": "Windermere, Cumbria"
+}

@@ -1,0 +1,63 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "couture-cakes-mold",
+  "lang": "en",
+  "business_name": "Couture Cakes Mold",
+  "city": "Mold, Flintshire",
+  "eyebrow": "Cakes and confections · Mold, Flintshire",
+  "niche": "bakery",
+  "tagline": "Bespoke wedding and celebration cakes from Mold",
+  "intro": "One-off cakes designed and decorated in a home cake studio in Mold, from wedding tiers to drip cakes and cupcakes.",
+  "highlights": [
+    "Bespoke designs",
+    "Home cake studio in Mold",
+    "Fresh, artificial or fondant flowers",
+    "Christmas orders"
+  ],
+  "services_title": "What's made here",
+  "services": [
+    {
+      "title": "Wedding cakes",
+      "text": "Each one a one-off design built around your day, your theme and your flowers."
+    },
+    {
+      "title": "Celebration cakes",
+      "text": "Birthdays, anniversaries and milestones, decorated to your idea."
+    },
+    {
+      "title": "Drip cakes",
+      "text": "Layered cakes finished with a drip and toppings to match the occasion."
+    },
+    {
+      "title": "Cupcakes",
+      "text": "Decorated cupcakes for parties, favours or alongside a main cake."
+    },
+    {
+      "title": "Christmas",
+      "text": "Seasonal cakes and bakes for the festive table."
+    }
+  ],
+  "about_title": "Flavours",
+  "about": "Cakes come in vanilla, chocolate, lemon, orange, chocolate truffle, chocolate orange, cappuccino, carrot, coconut, red velvet, sticky toffee and traditional rich fruit. Fondant figures and toppers are made on request, and wedding cakes can be delivered and set up at the venue.",
+  "about_points": [
+    "Tell us your date, servings and tiers",
+    "Flavours and fillings to choose",
+    "Figures and toppers on request",
+    "Delivery and set-up available"
+  ],
+  "closing_title": "Plan your cake",
+  "closing_text": "Email or message with your date, number of servings and ideas. It isn't always possible to answer the phone, so email is quickest.",
+  "phone": "01352 218123",
+  "email": "couturecakesmold@hotmail.com",
+  "map_query": "Mold, Flintshire",
+  "photos": {
+    "hero": "bakery/1534432182912-63863115e106-1600.jpg",
+    "about": "bakery/1583338917451-face2751d8d5-1600.jpg",
+    "closing": "bakery/1534432182912-63863115e106-1600.jpg",
+    "gallery": [
+      "bakery/1534432182912-63863115e106-1600.jpg",
+      "bakery/1583338917451-face2751d8d5-1600.jpg"
+    ]
+  }
+}

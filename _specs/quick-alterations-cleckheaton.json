@@ -1,0 +1,33 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "quick-alterations-cleckheaton",
+  "lang": "en",
+  "business_name": "Quick Alterations",
+  "city": "Cleckheaton",
+  "eyebrow": "Alterations on Cheapside, Cleckheaton",
+  "niche": "tailor",
+  "tagline": "Hems, zips and repairs on Cheapside, Cleckheaton",
+  "intro": "Clothing alterations and repairs at 25 Cheapside, open six days a week. Jeans, trousers, dresses, coats, leather and curtains.",
+  "highlights": ["Open Monday to Saturday", "Jeans and trousers from £9", "Leather jackets and coats", "Curtains shortened"],
+  "services_title": "Alterations and repairs",
+  "services_intro": "Starting prices. The final price depends on the garment and the work involved.",
+  "services": [
+    {"title": "Jeans", "text": "Shortening, original hems, new zips and buttons, waist alterations and repairs.", "price": "From £9"},
+    {"title": "Trousers and skirts", "text": "Shortening, taped hems, lengthening, zip replacement, pleated hems, and waist and hip alterations.", "price": "From £9"},
+    {"title": "Shirts, T-shirts and blouses", "text": "Shortening the length or sleeves, turning cuffs and replacing buttons.", "price": "From £5"},
+    {"title": "Jackets and coats", "text": "Zip and double-ended zip replacement, shortening, and shortening or lengthening sleeves.", "price": "From £22"},
+    {"title": "Leather", "text": "Zip replacement and shortening for leather jackets and coats.", "price": "From £24"},
+    {"title": "Evening and bridal wear", "text": "Shortening evening and maxi dresses, including lined dresses, and zip replacement.", "price": "From £18"}
+  ],
+  "about_title": "In the shop",
+  "about": "Quick Alterations is a high-street alterations shop on Cheapside in Cleckheaton. Bring in anything from a pair of jeans that needs taking up to a leather coat with a broken zip, or curtains that need shortening.",
+  "about_points": ["Curtains up to 54\" wide from £18", "Curtains up to 72\" wide from £24", "Closed on Sundays"],
+  "closing_title": "Bring it in",
+  "closing_text": "Call in at 25 Cheapside during opening hours, or phone ahead.",
+  "hours": [["Monday to Friday", "9:40 - 17:30"], ["Saturday", "9:00 - 17:00"], ["Sunday", "Closed"]],
+  "address": "25 Cheapside, Cleckheaton BD19 5AF",
+  "phone": "07551 572092",
+  "email": "hgiafari@gmail.com",
+  "map_query": "25 Cheapside, Cleckheaton BD19 5AF"
+}
