@@ -1,0 +1,30 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "purple-yum-cakes-and-pastries-calgary",
+  "lang": "en",
+  "business_name": "Purple Yum Cakes & Pastries",
+  "city": "Calgary, AB",
+  "eyebrow": "Ranchlands, Calgary",
+  "niche": "bakery",
+  "tagline": "Ube cakes, ensaymada and custom cakes in Ranchlands",
+  "intro": "Made-to-order cakes and Filipino pastries on Ranchlands Boulevard NW. Pick-up only, Tuesday to Saturday.",
+  "highlights": ["Pick-up only", "Tuesday to Saturday", "Custom cakes with 4 weeks' notice"],
+  "services_title": "From the shop",
+  "services": [
+    {"title": "Custom cakes", "text": "Birthday and celebration cakes made to order; call at least four weeks ahead."},
+    {"title": "Regular cakes", "text": "Cakes from the menu, ready with two to three days' notice, including the ube cake."},
+    {"title": "Ensaymada", "text": "Ube, yema and cheese ensaymada in packs of four, or minis in packs of nine.", "price": "$15 / $18"},
+    {"title": "Ube cheese pandesal", "text": "One of the shop's top sellers, alongside the ube custard."},
+    {"title": "Pastries, bread and savoury", "text": "A wider menu of pastries, breads and savoury bakes to pick up in store."}
+  ],
+  "about_title": "About the shop",
+  "about": "Purple Yum Cakes & Pastries is a Calgary bakery in the Ranchlands shopping strip, known for ube in all its forms. Everything is made to order and picked up at the shop.",
+  "about_points": ["735 Ranchlands Blvd NW, Unit 16", "No custom cakes on Mother's Day, Thanksgiving, Christmas week or New Year's Eve", "Order by phone"],
+  "closing_title": "Place an order",
+  "closing_text": "Call the shop to order a cake, or stop by during opening hours.",
+  "hours": [["Tuesday to Saturday", "10:30 AM - 7:00 PM"], ["Sunday, Monday", "Closed"]],
+  "address": "735 Ranchlands Boulevard NW #16, Calgary, AB T3G 3A9",
+  "phone": "+1 403-452-2185",
+  "email": "purpleyum40@gmail.com"
+}

@@ -1,0 +1,31 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "sitting-pretty-pet-spa-winnipeg-beach",
+  "lang": "en",
+  "business_name": "Sitting Pretty Pet Spa",
+  "city": "Winnipeg Beach, MB",
+  "eyebrow": "Dog grooming on Main Street, Winnipeg Beach",
+  "niche": "dog grooming",
+  "tagline": "Certified dog grooming on Winnipeg Beach's Main Street",
+  "intro": "Full grooms, puppy grooms and nail care at 60 Main Street. Open Monday to Friday; book online or call 204-389-5870.",
+  "highlights": ["Certified pet groomer", "Monday to Friday, 9 to 3", "Cash, e-transfer and debit"],
+  "services_title": "Services",
+  "services_intro": "Prices are a guide. Matting, fleas or extra bathing can add to the cost.",
+  "services": [
+    {"title": "Full groom", "text": "Styling and clipping, a bath suited to the coat, tear-reducing facial, blow-dry, ear cleaning and a nail trim or grind.", "price": "from $65"},
+    {"title": "Puppy groom", "text": "Feet, face and rear trim, nail clip, bath and ear cleaning for pups under six months.", "price": "$35"},
+    {"title": "Pawdicure", "text": "Nails clipped and filed, with the hair between the pads trimmed.", "price": "$25"},
+    {"title": "Nail trim or grind", "text": "Nails trimmed or ground down short.", "price": "$16.80"},
+    {"title": "De-shedding bath", "text": "A specialised shampoo and conditioner that lifts out the loose undercoat.", "price": "$120"}
+  ],
+  "about_title": "About the spa",
+  "about": "Sitting Pretty is a grooming spa on Main Street in Winnipeg Beach, run by a certified pet groomer. Every dog gets a groom suited to its breed, coat and age, and owners get a call or text as soon as their dog is ready to go home.",
+  "about_points": ["Call or text when your dog is ready", "No charge to reschedule with 48 business hours' notice", "Wait 14 days after vaccinations before grooming"],
+  "closing_title": "Book a groom",
+  "closing_text": "Call, email or use the online booking to find a weekday spot for your dog.",
+  "hours": [["Monday to Friday", "9:00 AM - 3:00 PM"], ["Saturday, Sunday", "Closed"]],
+  "address": "60 Main Street, Winnipeg Beach, MB R0C 3G0",
+  "phone": "204-389-5870",
+  "email": "sittingprettyinmb@gmail.com"
+}

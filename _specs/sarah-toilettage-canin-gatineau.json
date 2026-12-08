@@ -1,0 +1,68 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "sarah-toilettage-canin-gatineau",
+  "lang": "fr",
+  "business_name": "Sarah Toilettage Canin",
+  "city": "Gatineau",
+  "eyebrow": "Toilettage canin, rue Eddy à Gatineau",
+  "niche": "dog grooming",
+  "tagline": "Toilettage canin complet, rue Eddy à Gatineau",
+  "intro": "Bain, tonte et coupe aux ciseaux pour chiens de toutes tailles. Appelez au 819-230-5228 pour prendre rendez-vous.",
+  "highlights": [
+    "Petits, moyens et grands chiens",
+    "Coupe de race ou stylisée",
+    "121, rue Eddy"
+  ],
+  "services_title": "Services et prix",
+  "services_intro": "Les prix varient selon la race et le poids. Toilettage complet : bain, tonte, brossage, séchage, oreilles, griffes, coussinets et bandana ou boucle.",
+  "services": [
+    {
+      "title": "Bain",
+      "text": "Bain et séchage, oreilles et griffes compris.",
+      "price": "50 $ à 100 $"
+    },
+    {
+      "title": "Bain et trime",
+      "text": "Bain avec une trime de finition autour des yeux, des pattes et de l'arrière-train.",
+      "price": "50 $ à 125 $"
+    },
+    {
+      "title": "Bain et tonte",
+      "text": "Bain complet suivi d'une tonte adaptée au pelage.",
+      "price": "65 $ à 135 $"
+    },
+    {
+      "title": "Coupe aux ciseaux",
+      "text": "Coupe de race ou coupe stylisée, faite aux ciseaux.",
+      "price": "75 $ à 150 $"
+    },
+    {
+      "title": "Soins de base",
+      "text": "Démêlage, griffes et oreilles entre deux toilettages complets."
+    }
+  ],
+  "about_title": "À propos",
+  "about": "Sarah Toilettage Canin accueille les chiens au 121, rue Eddy, à Gatineau. Un entretien régulier du pelage aide à prévenir les problèmes de peau et à repérer tôt les parasites.",
+  "about_points": [
+    "Chiens de plus de 110 lb : prix par téléphone",
+    "Prévenir à l'avance pour reporter ou annuler",
+    "Parfum sur demande"
+  ],
+  "closing_title": "Prendre rendez-vous",
+  "closing_text": "Appelez ou écrivez pour réserver le prochain toilettage de votre chien.",
+  "address": "121, rue Eddy, Gatineau (Québec) J8X 2W7",
+  "phone": "819-230-5228",
+  "email": "123sarahtoilettage@gmail.com",
+  "photos": {
+    "hero": "pet/1597595735781-6a57fb8e3e3d-1600.jpg",
+    "about": "pet/1772437883387-8076cf660c65-1600.jpg",
+    "closing": "pet/1709777571247-39ad71a2d86e-1600.jpg",
+    "gallery": [
+      "pet/1611173622933-91942d394b04-1600.jpg",
+      "pet/1597603413826-cd1c06b05222-1600.jpg",
+      "pet/1581887936036-3f4f7f0b6679-1600.jpg",
+      "pet/1588269845464-8993565cac3a-1600.jpg"
+    ]
+  }
+}
