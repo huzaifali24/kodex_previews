@@ -80,3 +80,15 @@ German/French/Italian in Switzerland by region, English in the US and UK). Swiss
 commercial use, no attribution required). `library.json` lists them per niche. Photos without
 identifiable faces were preferred, so no one can mistake a stock photo for the business's own staff.
 The build picks a different combination per business automatically.
+
+## Optional spec fields for website-revamp leads
+
+A lead that already has a website (see "Optional track: website revamp" in each campaign doc) uses the
+same spec and build, plus two optional fields that the build ignores:
+
+- `"revamp": true`
+- `"current_url"`: the address of their current site
+
+Everything else is unchanged: write the copy yourself, never copy their logo, photos, reviews or long
+text, keep the concept-preview banner and the `noindex` tags, and email only an address the business
+published itself.
