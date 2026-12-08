@@ -1,0 +1,86 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "apart-rochefort",
+  "lang": "fr",
+  "business_name": "AP'ART",
+  "city": "Rochefort",
+  "niche": "art school",
+  "eyebrow": "Ateliers de pratiques artistiques · Rochefort",
+  "tagline": "Dessin, peinture et cirque à Rochefort",
+  "intro": "Des ateliers pour les enfants, les adolescents et les adultes, animés par des artistes professionnels, au 3 rue Champlain.",
+  "highlights": [
+    "Enfants, ados et adultes",
+    "Cirque dès 4 ans",
+    "Dessin et peinture dès 8 ans",
+    "Stages de vacances"
+  ],
+  "services_title": "Les ateliers",
+  "services": [
+    {
+      "title": "Dessin et peinture",
+      "text": "Pour les enfants à partir de 8 ans et pour les adultes."
+    },
+    {
+      "title": "Initiation au dessin",
+      "text": "Les bases du dessin, à partir de 12 ans."
+    },
+    {
+      "title": "École du cirque",
+      "text": "Pour les enfants à partir de 4 ans et pour les adultes."
+    },
+    {
+      "title": "Modèle vivant",
+      "text": "Séances de dessin d'après modèle, pour les adultes."
+    },
+    {
+      "title": "Gravure et illustration",
+      "text": "Ateliers d'artistes autour de la gravure et de l'illustration."
+    },
+    {
+      "title": "Cours particuliers et stages",
+      "text": "Des cours individuels et des stages ponctuels."
+    }
+  ],
+  "about_title": "L'association",
+  "about": "AP'ART est une association de Rochefort consacrée à l'éducation artistique. Les cours sont donnés par des artistes professionnels qui tiennent à transmettre leur pratique.",
+  "about_points": [
+    "Artistes professionnels",
+    "Matériel fourni aux stages enfants",
+    "Inscription en ligne après vérification des places"
+  ],
+  "hours": [
+    [
+      "28 et 29 décembre 2026",
+      "Peinture-pastel, enfants et adultes, 14h30 à 17h"
+    ],
+    [
+      "30 et 31 janvier 2027",
+      "Peinture couleur, adultes"
+    ],
+    [
+      "13 février 2027",
+      "Stage enfants, 14h30 à 17h30"
+    ],
+    [
+      "13 et 14 mars 2027",
+      "Aquarelle portrait, adultes"
+    ]
+  ],
+  "strings": {
+    "hours": "Prochains stages"
+  },
+  "closing_title": "Réserver une place",
+  "closing_text": "Écrivez à l'association pour vérifier les places disponibles avant de vous inscrire.",
+  "address": "3 rue Champlain, 17300 Rochefort",
+  "email": "apart17300@gmail.com",
+  "photos": {
+    "hero": "tutoring/1653276071161-379c70560951-1600.jpg",
+    "about": "florist/1567696153410-7ae55f32e4dc-1600.jpg",
+    "closing": "florist/1589243853654-393fcf7c870b-1600.jpg",
+    "gallery": [
+      "tutoring/1621356986575-05811227a42e-1600.jpg",
+      "florist/1567696153410-7ae55f32e4dc-1600.jpg"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "astralia-attiches",
+  "lang": "fr",
+  "business_name": "Astralia",
+  "city": "Attiches",
+  "niche": "dance school",
+  "eyebrow": "Association de danse · Attiches",
+  "tagline": "Danser à Attiches dès 2 ans",
+  "intro": "Éveil corporel, danse classique, modern-jazz, contempo-jazz et comédie musicale à la salle André Rosart.",
+  "highlights": [
+    "Dès 2 ans",
+    "Fondée en 2000",
+    "Mercredi et samedi",
+    "Cours adultes"
+  ],
+  "services_title": "Les cours",
+  "services": [
+    {
+      "title": "Éveil corporel",
+      "text": "Trois groupes pour les enfants de 2 à 7 ans, le mercredi."
+    },
+    {
+      "title": "Danse classique",
+      "text": "À partir de 6 ans, avec des groupes par niveau."
+    },
+    {
+      "title": "Modern-jazz",
+      "text": "À partir de 9 ans."
+    },
+    {
+      "title": "Comédie musicale",
+      "text": "À partir de 8 ans, en deux groupes d'âge."
+    },
+    {
+      "title": "Contempo-jazz ados",
+      "text": "À partir de 12 ans, le samedi."
+    },
+    {
+      "title": "Adultes",
+      "text": "Barre au sol et danse classique, le mercredi soir."
+    }
+  ],
+  "about_title": "L'association",
+  "about": "Astralia est une association de danse d'Attiches, fondée en 2000. Les élèves avancent par âge et par niveau, du premier éveil aux groupes avancés, et se retrouvent sur scène lors du gala.",
+  "about_points": [
+    "Groupes par âge et par niveau",
+    "Stages pendant les vacances",
+    "Gala de fin d'année"
+  ],
+  "hours": [
+    [
+      "Mercredi",
+      "13h15 à 20h45 : éveil, comédie musicale, modern-jazz, adultes"
+    ],
+    [
+      "Samedi",
+      "10h à 17h15 : initiation, groupes de niveau et contempo-jazz"
+    ]
+  ],
+  "strings": {
+    "hours": "Planning"
+  },
+  "closing_title": "Rejoindre Astralia",
+  "closing_text": "Écrivez à l'association pour connaître les places et les groupes de la saison.",
+  "address": "Salle des Sports André Rosart, rue Jean-Baptiste Collette, 59551 Attiches",
+  "email": "astraliaattiches@gmail.com",
+  "photos": {
+    "hero": "dance/1567667867244-2eed283cb70a-1600.jpg",
+    "about": "dance/1758671914469-1aa30cc38d1e-1600.jpg",
+    "closing": "dance/1758670334659-5a58d87fb8d7-1600.jpg",
+    "gallery": [
+      "dance/1758671916868-b853bc18d031-1600.jpg",
+      "dance/1758670334659-5a58d87fb8d7-1600.jpg"
+    ]
+  }
+}
