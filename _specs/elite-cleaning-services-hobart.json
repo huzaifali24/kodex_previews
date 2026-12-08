@@ -1,0 +1,58 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "elite-cleaning-services-hobart",
+  "lang": "en",
+  "business_name": "Elite Cleaning Services Hobart",
+  "city": "Hobart",
+  "niche": "cleaning",
+  "eyebrow": "Cleaning · Hobart & surrounds",
+  "tagline": "Bond, builders and regular cleans across Hobart",
+  "intro": "Fully insured residential and commercial cleaning in Hobart and surrounding areas, quoted fairly and done on schedule.",
+  "highlights": [
+    "Fully insured",
+    "Homes & businesses",
+    "From $40 per hour",
+    "Hobart & surrounds"
+  ],
+  "services_title": "Services",
+  "services_intro": "Priced from $3 per square metre or $40 per hour. Call, text or email Louise for a quote.",
+  "services": [
+    {
+      "title": "Bond cleans",
+      "text": "End-of-lease cleaning to get a rental ready for inspection."
+    },
+    {
+      "title": "Builders cleans",
+      "text": "Clearing dust and debris after building or renovation work."
+    },
+    {
+      "title": "Window cleans",
+      "text": "Windows cleaned for homes and commercial premises."
+    },
+    {
+      "title": "Once-off & regular cleans",
+      "text": "A single deep clean or a regular booking for your home or workplace."
+    }
+  ],
+  "about_title": "About",
+  "about": "Elite Cleaning Services is a newly established, fully insured cleaning business serving Hobart and the surrounding areas. Staff hold a WWVP registration and a Certificate III in aged care. The aim is simple: efficient work that's finished on schedule, fair pricing, and clients who keep coming back.",
+  "about_points": [
+    "Fully insured",
+    "WWVP registered",
+    "Residential and commercial clients"
+  ],
+  "closing_title": "Get a quote",
+  "closing_text": "Call, text or email Louise to book a clean.",
+  "phone": "0460 956 716",
+  "email": "elitecleaningserviceshobart@outlook.com",
+  "map_query": "Hobart, Tasmania",
+  "photos": {
+    "hero": "cleaning/1686178827149-6d55c72d81df-1600.jpg",
+    "about": "generic/1528698827591-e19ccd7bc23d-1600.jpg",
+    "closing": "generic/1768180316485-2c7306ab38ff-1600.jpg",
+    "gallery": [
+      "generic/1786488219492-741dcdc78721-1600.jpg"
+    ]
+  }
+}

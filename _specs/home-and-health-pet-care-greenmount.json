@@ -1,0 +1,64 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "home-and-health-pet-care-greenmount",
+  "lang": "en",
+  "business_name": "Home & Health Pet Care",
+  "city": "Greenmount",
+  "niche": "pet",
+  "eyebrow": "Boarding · Grooming · Vet care · Greenmount, Mackay",
+  "tagline": "Boarding, grooming and vet care in one place",
+  "intro": "A small family-run kennels, cattery and vet clinic on the outskirts of Mackay, looked after by registered vet Dr Suz.",
+  "highlights": [
+    "Kennels & cattery",
+    "Grooming room",
+    "Vet clinic on site",
+    "After-hours emergencies"
+  ],
+  "services_title": "Services",
+  "services_intro": "Call the clinic to book a stay, a groom or a consultation.",
+  "services": [
+    {
+      "title": "Dog boarding",
+      "text": "Kennel stays for up to 30 dogs, with a vet on the property."
+    },
+    {
+      "title": "Cattery",
+      "text": "Room for up to 18 cats while you're away."
+    },
+    {
+      "title": "Grooming",
+      "text": "Hydrobath, nail trims, full clips and de-shedding, with light sedation available for anxious or difficult pets."
+    },
+    {
+      "title": "Health checks & vaccinations",
+      "text": "Consultations, routine health checks and vaccinations for dogs and cats."
+    },
+    {
+      "title": "Surgery & dental",
+      "text": "Desexing, lump removals, dental cleaning and hospitalisation."
+    },
+    {
+      "title": "After-hours emergencies",
+      "text": "Emergency care outside clinic hours, from 5 pm to 8 am."
+    }
+  ],
+  "about_title": "About",
+  "about": "Home & Health Pet Care is a small family-owned business run by Dr Suz, a registered vet who took over in 2021. The kennels were first built in 1979 and are being updated, and a vet clinic and grooming room have recently opened alongside them, so pets can be boarded, groomed and cared for in one place.",
+  "about_points": [
+    "Run by a registered vet",
+    "Boarding, grooming and clinic on one property",
+    "On the outskirts of Mackay"
+  ],
+  "closing_title": "Book a stay or an appointment",
+  "closing_text": "Call the clinic or send an email to check availability.",
+  "hours": [
+    ["Clinic, Mon–Fri", "8:00 am – 4:30 pm"],
+    ["Boarding drop-off & pick-up, daily", "8:00 – 10:00 am, 3:00 – 5:00 pm"],
+    ["After-hours emergencies", "5:00 pm – 8:00 am"]
+  ],
+  "address": "38 Rocky Waterholes Wollingford Rd, Greenmount QLD 4751",
+  "phone": "(07) 4959 2219",
+  "email": "homeandhealthpetcare@gmail.com",
+  "map_query": "38 Rocky Waterholes Wollingford Rd, Greenmount QLD 4751"
+}

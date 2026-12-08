@@ -1,0 +1,55 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "doggycareperth-cockburn",
+  "lang": "en",
+  "business_name": "Doggycareperth",
+  "city": "Cockburn",
+  "niche": "pet",
+  "eyebrow": "Dog walking · Puppy care · City of Cockburn, Perth",
+  "tagline": "Walks, puppy visits and training in Cockburn",
+  "intro": "Emma looks after your dog while you're at work: midday puppy visits, positive-reinforcement training and walks at any time of day.",
+  "highlights": [
+    "$20 per 30 minutes",
+    "$30 per hour",
+    "Working with children check",
+    "Photo updates"
+  ],
+  "services_title": "Services",
+  "services_intro": "$20 per 30 minutes or $30 per hour. Puppy feeding more than once a week is priced by consultation.",
+  "services": [
+    {
+      "title": "Puppy care",
+      "text": "Midday feeding, supervised pen time, positive-reinforcement training and medications given as needed."
+    },
+    {
+      "title": "Training",
+      "text": "Positive-reinforcement sessions in the middle of the day, using the commands you already use at home."
+    },
+    {
+      "title": "Walking",
+      "text": "Walks on any day and at any time, for dogs of every breed, size and age."
+    }
+  ],
+  "about_title": "About Emma",
+  "about": "Emma Raphael-Parker has trained and walked dogs of many breeds, ages and sizes. She holds a working with children check and has local references, so you can head to work without worrying and come home to a happy, healthy dog. Photography is a hobby, so expect updates and photos from each visit.",
+  "about_points": [
+    "Experience with all breeds and ages",
+    "Working with children check",
+    "Local references",
+    "Photos from every visit"
+  ],
+  "closing_title": "Book a meet and greet",
+  "closing_text": "Call or email Emma to set up walks or puppy visits.",
+  "phone": "0411 481 733",
+  "email": "doggycarehome@gmail.com",
+  "map_query": "City of Cockburn, Western Australia",
+  "photos": {
+    "hero": "pet/1782022491533-267c13b410bf-1600.jpg",
+    "about": "pet/1588269845464-8993565cac3a-1600.jpg",
+    "closing": "pet/1772437883387-8076cf660c65-1600.jpg",
+    "gallery": [
+      "pet/1709777571247-39ad71a2d86e-1600.jpg"
+    ]
+  }
+}
