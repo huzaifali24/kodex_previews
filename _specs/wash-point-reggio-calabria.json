@@ -1,0 +1,58 @@
+{
+  "anchor": "organic",
+  "accent": "ochre",
+  "slug": "wash-point-reggio-calabria",
+  "lang": "it",
+  "business_name": "Wash Point",
+  "city": "Reggio Calabria",
+  "eyebrow": "Lavanderia a Reggio Calabria",
+  "niche": "dry cleaning",
+  "tagline": "Lavanderia ad acqua, self service o servita",
+  "intro": "Wet cleaning e self service assistito in Via Cardinale Gennaro Portanova 92/D. Lava da solo con l'aiuto del personale, oppure lascia i capi e passa a ritirarli.",
+  "highlights": [
+    "Via Cardinale Portanova 92/D",
+    "Wet cleaning",
+    "Self service assistito"
+  ],
+  "services_title": "Cosa facciamo",
+  "services": [
+    {
+      "title": "Wet cleaning",
+      "text": "Lavaggio professionale ad acqua, delicato anche sui capi che richiedono più attenzione."
+    },
+    {
+      "title": "Self service assistito",
+      "text": "Lavatrici e asciugatrici a disposizione, con il personale pronto ad aiutare."
+    },
+    {
+      "title": "Lavanderia servita",
+      "text": "Lasci i capi al banco e li ritiri puliti."
+    },
+    {
+      "title": "Capi delicati",
+      "text": "Cura dei tessuti più fragili e dei capi a cui tieni di più."
+    }
+  ],
+  "about": "Wash Point è una lavanderia ad acqua di Reggio Calabria, in Via Cardinale Gennaro Portanova. Offre sia il self service assistito sia il servizio completo al banco, con il lavaggio professionale wet cleaning.",
+  "about_points": [
+    "Lavaggio ad acqua",
+    "Self service e servito",
+    "Zona Archi, Reggio Calabria"
+  ],
+  "closing_title": "Passa in lavanderia",
+  "closing_text": "Per prezzi, promozioni e orari chiama il 347 101 4927.",
+  "address": "Via Cardinale Gennaro Portanova 92/D, 89124 Reggio Calabria (RC)",
+  "phone": "347 101 4927",
+  "email": "washpointlavanderia@gmail.com",
+  "photos": {
+    "hero": "cleaning/1604335398980-ededcadcc37d-1600.jpg",
+    "about": "cleaning/1696546761269-a8f9d2b80512-1600.jpg",
+    "closing": "cleaning/1696546761220-6c418dfefb8d-1600.jpg",
+    "gallery": [
+      "cleaning/1549037173-e3b717902c57-1600.jpg",
+      "cleaning/1520434901111-8e9bcb42c628-1600.jpg",
+      "cleaning/1776278792426-6e6861625b0b-1600.jpg",
+      "cleaning/1451933335233-c41672c8f378-1600.jpg"
+    ]
+  }
+}

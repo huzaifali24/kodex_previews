@@ -1,0 +1,29 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "qua-la-zampa-cuneo",
+  "lang": "it",
+  "business_name": "Qua La Zampa Grooming Salon",
+  "city": "Cuneo",
+  "eyebrow": "Toelettatura a Cuneo, Via Michele Viotti",
+  "niche": "dog grooming",
+  "tagline": "Toelettatura per cani e gatti nel centro di Cuneo",
+  "intro": "Bagno, taglio e cura del pelo per cani e gatti in Via Michele Viotti 23. Si prenota con una telefonata al 349 496 2309.",
+  "highlights": ["Cani e gatti", "Via Michele Viotti 23", "Pensione per gatti"],
+  "services_title": "Servizi",
+  "services": [
+    {"title": "Toelettatura cani", "text": "Bagno, taglio e asciugatura professionale per cani di ogni taglia."},
+    {"title": "Toelettatura gatti", "text": "Lavaggio e cura del pelo anche per i gatti."},
+    {"title": "Taglio unghie", "text": "Taglio delle unghie per cani e gatti, anche senza toelettatura completa."},
+    {"title": "Pensione per gatti", "text": "Un posto dove lasciare il gatto quando si è fuori casa."},
+    {"title": "Area sgambatura", "text": "Uno spazio dove i cani possono muoversi liberamente, con educazione cinofila su prenotazione."}
+  ],
+  "about": "Qua La Zampa è un salone di toelettatura a Cuneo, in Via Michele Viotti. Si occupa di cani e gatti: dalla toelettatura completa al semplice taglio delle unghie, con pensione per gatti e un'area di sgambatura per i cani.",
+  "about_points": ["Toelettatura professionale", "Cani e gatti", "Educazione cinofila su prenotazione"],
+  "closing_title": "Prenota un appuntamento",
+  "closing_text": "Chiama il salone per fissare la toelettatura o chiedere della pensione per gatti.",
+  "hours": [["Lunedì", "9:00–18:00"], ["Martedì", "14:00–18:00"], ["Mercoledì–Venerdì", "9:00–18:00"], ["Sabato", "9:00–13:00"], ["Domenica", "chiuso"]],
+  "address": "Via Michele Viotti 23, 12100 Cuneo (CN)",
+  "phone": "349 496 2309",
+  "email": "lamarisaerwen78@gmail.com"
+}

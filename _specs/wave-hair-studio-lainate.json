@@ -1,0 +1,28 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "wave-hair-studio-lainate",
+  "lang": "it",
+  "business_name": "Wave Hair Studio",
+  "city": "Lainate",
+  "eyebrow": "Parrucchiere e barber a Lainate",
+  "niche": "hair salon",
+  "tagline": "Parrucchiere e barber in Via Re Umberto I a Lainate",
+  "intro": "Taglio, piega e colore per donna e uomo, barba e trattamenti per i capelli. Si prenota online o al telefono.",
+  "highlights": ["Via Re Umberto I 34a", "Prenotazione online", "Giovedì aperto fino alle 21"],
+  "services_title": "Servizi",
+  "services": [
+    {"title": "Parrucchiere", "text": "Taglio, piega e colore per donna e uomo."},
+    {"title": "Barber", "text": "Taglio uomo e cura della barba."},
+    {"title": "Oxystation", "text": "Trattamento Oxystation per cute e capelli, disponibile in salone."},
+    {"title": "Prodotti", "text": "Prodotti professionali per la cura dei capelli da usare a casa."}
+  ],
+  "about": "Wave Hair Studio è un salone in Via Re Umberto I a Lainate che unisce parrucchiere e barber nello stesso spazio. Gli appuntamenti si prenotano online in pochi passaggi oppure con una telefonata.",
+  "about_points": ["Parrucchiere e barber", "Prenotazione online", "Aperto il giovedì sera"],
+  "closing_title": "Prenota il tuo appuntamento",
+  "closing_text": "Scegli giorno e orario online o chiama il salone allo 02 0996 0517.",
+  "hours": [["Martedì–Mercoledì", "9:00–18:00"], ["Giovedì", "13:00–21:00"], ["Venerdì", "9:00–18:00"], ["Sabato", "8:30–17:30"], ["Domenica–Lunedì", "chiuso"]],
+  "address": "Via Re Umberto I 34a, 20045 Lainate (MI)",
+  "phone": "02 0996 0517",
+  "email": "wavehairstudio8@gmail.com"
+}
