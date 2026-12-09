@@ -1,0 +1,62 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "cristin-alterations-bell-park",
+  "lang": "en",
+  "business_name": "Cristin Alterations",
+  "city": "Bell Park, Geelong",
+  "niche": "tailor",
+  "eyebrow": "Alterations · Bell Park, Geelong",
+  "tagline": "Clothes altered to fit you just right",
+  "intro": "Men's and women's alterations, repairs and mending from Bell Park, from suit jackets and formal dresses to everyday jeans.",
+  "highlights": [
+    "Men's & women's alterations",
+    "Suits & formal wear",
+    "Work guaranteed for one month",
+    "Bell Park, Geelong"
+  ],
+  "services_title": "Services",
+  "services_intro": "Call, email or just drop by with the garment and Cristina will look at what it needs.",
+  "services": [
+    {
+      "title": "Hems",
+      "text": "Hand-finished hems on trousers and original factory-finish hems on jeans."
+    },
+    {
+      "title": "Jackets & suits",
+      "text": "Jackets and blazers taken in or let out, and sleeves shortened from the shoulder.",
+      "price": "From $60"
+    },
+    {
+      "title": "Zips, linings & pockets",
+      "text": "Repair and replacement of zips, coat and trouser linings, and pockets."
+    },
+    {
+      "title": "Buttonholes",
+      "text": "Real working buttonholes or imitation buttonholes on jacket sleeves.",
+      "price": "$12 real · $6 imitation"
+    },
+    {
+      "title": "Patches & repairs",
+      "text": "Holes and tears in jackets and trousers patched, plus leather, suede or velvet elbow patches.",
+      "price": "$25 per patch"
+    },
+    {
+      "title": "Formal & wedding wear",
+      "text": "Formal dresses and wedding gowns altered to fit, plus jacket vents, armholes and pleat removal."
+    }
+  ],
+  "about_title": "About",
+  "about": "Cristin Alterations is run by Cristina Madriaga from Shannahan Drive in Bell Park. The focus is quality, fit and service, for men's and women's clothing alike. Every job is guaranteed for one month.",
+  "about_points": [
+    "Men's and women's clothing",
+    "Quality, fit and service",
+    "All work guaranteed for one month"
+  ],
+  "closing_title": "Bring it in",
+  "closing_text": "Call, email or just drop by 52 Shannahan Drive, Bell Park.",
+  "address": "52 Shannahan Drive, Bell Park VIC 3215",
+  "phone": "0430 097 032",
+  "email": "c_villajuan@yahoo.com",
+  "map_query": "52 Shannahan Drive, Bell Park VIC 3215"
+}
