@@ -1,0 +1,63 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "lavanderia-h2o-lodi",
+  "lang": "it",
+  "business_name": "Lavanderia H2O",
+  "city": "Lodi",
+  "eyebrow": "Lavanderia a Lodi",
+  "niche": "dry cleaning",
+  "tagline": "La lavanderia di famiglia in Via San Bassiano",
+  "intro": "Dal 2015 laviamo e stiriamo capi, coperte, piumoni e tappeti a pochi passi dal centro di Lodi.",
+  "highlights": [
+    "Via San Bassiano 37",
+    "Dal 2015",
+    "Aperti anche il sabato mattina"
+  ],
+  "services_title": "Cosa laviamo",
+  "services_intro": "Prezzi dal nostro listino.",
+  "services": [
+    {
+      "title": "Capi di tutti i giorni",
+      "text": "Camicie, pantaloni, giacche, gonne e maglioni, lavati e stirati con cura.",
+      "price": "da 2,80 €"
+    },
+    {
+      "title": "Cappotti e giacconi",
+      "text": "Cappotti, giubbotti, giacche a vento e capi lunghi per l'inverno.",
+      "price": "da 6,00 €"
+    },
+    {
+      "title": "Coperte e piumoni",
+      "text": "Coperte di lana e merinos, copriletti, plaid e piumoni, anche in piuma d'oca.",
+      "price": "da 8,00 €"
+    },
+    {
+      "title": "Abiti da sposa",
+      "text": "Lavaggio dell'abito da sposa, da affidare a mani esperte.",
+      "price": "da 70,00 €"
+    },
+    {
+      "title": "Tappeti",
+      "text": "Tappeti nazionali e persiani, con prezzo calcolato al chilo.",
+      "price": "da 5,00 €/kg"
+    }
+  ],
+  "about_title": "Una lavanderia a conduzione familiare",
+  "about": "Lavanderia H2O è una lavanderia a conduzione familiare nata nel 2015 a Lodi, in Via San Bassiano, a breve distanza dal centro. Puoi portare i capi di tutti i giorni come quelli più impegnativi, dalle coperte ai tappeti.",
+  "about_points": [
+    "Conduzione familiare",
+    "Dal 2015 a Lodi",
+    "Listino prezzi chiaro"
+  ],
+  "closing_title": "Porta i tuoi capi in Via San Bassiano",
+  "closing_text": "Per informazioni chiama lo 0371 1900155 o scrivi a anna.ferrari68@libero.it.",
+  "hours": [
+    ["Lunedì - Venerdì", "8:30-12:30, 15:00-19:00"],
+    ["Sabato", "8:30-12:30"],
+    ["Domenica", "Chiuso"]
+  ],
+  "address": "Via San Bassiano 37, 26900 Lodi (LO)",
+  "phone": "0371 1900155",
+  "email": "anna.ferrari68@libero.it"
+}
