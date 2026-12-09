@@ -1,0 +1,46 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "et-vie-danse-avon",
+  "lang": "fr",
+  "business_name": "Et Vie Danse Avon",
+  "city": "Avon",
+  "niche": "dance school",
+  "eyebrow": "Association loi 1901 · Avon (77)",
+  "tagline": "La danse pour tous, à Avon depuis 2013",
+  "intro": "Modern'jazz et initiation à la danse classique, dès 3 ans, dans une association conviviale d'environ 90 adhérents.",
+  "highlights": [
+    "Dès 3 ans",
+    "Depuis 2013",
+    "Salle Saint-Fiacre",
+    "Un spectacle chaque année"
+  ],
+  "services_title": "Les cours",
+  "services": [
+    {
+      "title": "Modern'jazz",
+      "text": "Un cours hebdomadaire pour danser avec énergie, en groupe, dès l'âge de 3 ans."
+    },
+    {
+      "title": "Initiation à la danse classique",
+      "text": "Les premiers pas en danse classique, dès 3 ans, dans une ambiance bienveillante."
+    },
+    {
+      "title": "Le spectacle de l'année",
+      "text": "Chaque saison, les élèves préparent un nouveau spectacle : chorégraphies, costumes, musique et décors."
+    }
+  ],
+  "about_title": "L'association",
+  "about": "Et Vie Danse Avon est une association à but non lucratif créée en 2013, pour partager le plaisir de la danse sur le territoire avonnais. Convivialité, entraide et partage y sont aussi importants que la technique, pour donner confiance en soi et créer de beaux souvenirs.",
+  "about_points": [
+    "Association loi 1901",
+    "Environ 90 adhérents",
+    "Cours à la salle Saint-Fiacre",
+    "Un nouveau spectacle chaque année"
+  ],
+  "closing_title": "Rejoindre Et Vie Danse",
+  "closing_text": "Écrivez-nous ou appelez-nous pour connaître le planning, les tarifs et les modalités d'inscription.",
+  "phone": "06 07 69 96 54",
+  "email": "etviedanse.avon@gmail.com",
+  "map_query": "Salle Saint-Fiacre, Avon 77210"
+}
