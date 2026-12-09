@@ -1,0 +1,27 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "cake-ems-okanagan",
+  "lang": "en",
+  "business_name": "Cake-Ems",
+  "city": "Okanagan, BC",
+  "eyebrow": "Home bakery, Okanagan",
+  "niche": "bakery",
+  "tagline": "Custom cakes, cookies and cake pops, baked at home",
+  "intro": "Cake-Ems is a home bakery making custom cakes, cupcakes, gourmet cookies, sugar cookies and cake pops to order.",
+  "highlights": ["Home bakery", "Made to order", "Baking since 2021"],
+  "services_title": "What to order",
+  "services": [
+    {"title": "Custom cakes", "text": "Celebration cakes made to order for birthdays and get-togethers."},
+    {"title": "Cupcakes", "text": "Cupcakes by the batch, for parties or a treat to share."},
+    {"title": "Gourmet cookies", "text": "Big, generous cookies baked fresh for each order."},
+    {"title": "Sugar cookies", "text": "Decorated sugar cookies for events, gifts and holidays."},
+    {"title": "Cake pops", "text": "Bite-size cake pops, an easy add-on to any party table."}
+  ],
+  "about_title": "About Cake-Ems",
+  "about": "Cake-Ems has been baking since 2021 and is new to the Okanagan. Everything is made in a home kitchen, one order at a time. You may have met the bakery at the Friends of Fintry Mother's Day Fair.",
+  "about_points": ["Home bakery", "Custom orders", "Okanagan, BC"],
+  "closing_title": "Order a cake",
+  "closing_text": "Send an email with your date, the occasion and what you have in mind.",
+  "email": "emhackett2013@gmail.com"
+}
