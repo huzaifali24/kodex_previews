@@ -1,0 +1,32 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "mystical-dog-grooming-boutique-barrhead",
+  "lang": "en",
+  "business_name": "Mystical Dog Grooming Boutique",
+  "city": "Barrhead, Glasgow",
+  "eyebrow": "Dog grooming · Barrhead · Est. 2024",
+  "niche": "dog grooming",
+  "tagline": "Dog grooming on Darnley Road, Barrhead",
+  "intro": "Baths, clips, hand-stripping and de-shedding for dogs across Barrhead and Greater Glasgow. Open Monday to Saturday, with pick-up and drop-off available.",
+  "highlights": ["Mon–Sat 9–5", "Pick-up & drop-off", "Hand-stripping", "Call or text to book"],
+  "services_title": "Grooms and prices",
+  "services": [
+    {"title": "Clip & groom", "text": "A full groom with bath, dry and a clip styled to suit your dog.", "price": "From £50"},
+    {"title": "Handstrip & groom", "text": "Hand-stripping for wire-coated breeds, finished with a full groom.", "price": "From £60"},
+    {"title": "De-shed & groom", "text": "Loose undercoat brushed out and the coat tidied, for heavy shedders.", "price": "From £40"},
+    {"title": "Wash & dry", "text": "A bath and blow-dry between full grooms.", "price": "From £20"},
+    {"title": "Nail clip", "text": "Quick nail trim, no appointment for a full groom needed.", "price": "£10"},
+    {"title": "Ear clean", "text": "Gentle ear cleaning to keep ears comfortable and healthy.", "price": "£10"}
+  ],
+  "about_title": "How it works",
+  "about": "Mystical Dog Grooming Boutique opened in 2024 at 81 Darnley Road. Book by calling or texting, and if getting to Barrhead is tricky, ask about pick-up and drop-off across Greater Glasgow. Hours are Monday to Saturday, 9 to 5, with some flexibility on request.",
+  "about_points": ["Call or text to book", "Pick-up and drop-off across Greater Glasgow", "Flexible times on request"],
+  "closing_title": "Book a groom",
+  "closing_text": "Call or text with your dog's breed and what they need, and we'll find a time.",
+  "hours": [["Monday – Saturday", "9:00 – 17:00"], ["Sunday", "Closed"]],
+  "address": "81 Darnley Road, Barrhead, G78 1TA",
+  "phone": "07724 880135",
+  "email": "mysticaldoggrooming@hotmail.com",
+  "map_query": "81 Darnley Road, Barrhead G78 1TA"
+}

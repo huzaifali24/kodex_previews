@@ -1,0 +1,49 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "glenflora-flowers-tain",
+  "lang": "en",
+  "business_name": "Glenflora Flowers",
+  "city": "Tain, Ross-shire",
+  "eyebrow": "Florist · Tain, Ross-shire",
+  "niche": "florist",
+  "tagline": "Wedding, funeral and Christmas flowers from Tain",
+  "intro": "Katie Smith's floristry business in Tain, Ross-shire, making flowers for weddings, funerals and Christmas, with cemetery delivery and removal.",
+  "highlights": [
+    "Weddings",
+    "Funeral flowers",
+    "Christmas orders",
+    "Cemetery delivery"
+  ],
+  "services_title": "What Katie makes",
+  "services": [
+    {
+      "title": "Wedding flowers",
+      "text": "Flowers for your wedding day, planned with you from your colours and ideas."
+    },
+    {
+      "title": "Funeral flowers",
+      "text": "Sympathy and funeral arrangements, made with care and delivered for the service."
+    },
+    {
+      "title": "Christmas orders",
+      "text": "Seasonal flowers and festive arrangements for your home or as gifts."
+    },
+    {
+      "title": "Cemetery delivery & removal",
+      "text": "Flowers placed at a graveside for you, and old arrangements cleared away."
+    }
+  ],
+  "about_title": "About Glenflora",
+  "about": "Katie found her love of flower arranging at 19, starting with bouquets for friends and family. Their encouragement led her to launch Glenflora Flowers in April 2025, while finishing her university degree. Today she runs it from Tain, Ross-shire.",
+  "about_points": [
+    "Based in Tain, IV19",
+    "Order by email or Facebook Messenger",
+    "Ask about delivery to your area"
+  ],
+  "closing_title": "Order flowers",
+  "closing_text": "Email Katie with the date, the occasion and any colours you have in mind.",
+  "address": "Tain, Ross-shire, IV19 1NW",
+  "email": "glenfloraflowers@gmail.com",
+  "map_query": "Tain, Ross-shire IV19 1NW"
+}
