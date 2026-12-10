@@ -1,0 +1,68 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "all-clean-and-clear-cairns",
+  "lang": "en",
+  "business_name": "All Clean and Clear",
+  "city": "Cairns",
+  "niche": "cleaning",
+  "eyebrow": "Cleaning & property care · Cairns and south",
+  "tagline": "Cleaning and property care across Cairns",
+  "intro": "From bond cleans and regular housekeeping to windows, pressure washing and solar panels, one local team looks after the whole property.",
+  "highlights": [
+    "Homes & commercial",
+    "Bond / vacate cleans",
+    "Solar panel soft washing",
+    "Cairns and south"
+  ],
+  "services_title": "Services",
+  "services_intro": "Ask for an estimate on any of these, or on a job that isn't listed.",
+  "services": [
+    {
+      "title": "Bond & vacate cleans",
+      "text": "A thorough clean at the end of a lease, ready for the final inspection."
+    },
+    {
+      "title": "Housekeeping & periodic cleans",
+      "text": "Regular scheduled cleans or one-off general cleans for homes and offices."
+    },
+    {
+      "title": "Windows",
+      "text": "Glass, frames and tracks cleaned inside and out."
+    },
+    {
+      "title": "Pressure & soft washing",
+      "text": "Driveways, paths and outdoor areas pressure washed, and solar panels soft washed."
+    },
+    {
+      "title": "Garden maintenance",
+      "text": "Keeping yards and gardens tidy as part of whole-property care."
+    },
+    {
+      "title": "Basic vehicle detailing",
+      "text": "A clean inside and out for cars that need a refresh."
+    }
+  ],
+  "about_title": "About us",
+  "about": "All Clean and Clear has been cleaning homes and businesses in Cairns since 2020. The approach is simple: turn up when promised, give an honest estimate, and pay attention to the details. Whether it's one scheduled clean or care for the entire property, your needs set the plan.",
+  "about_points": [
+    "Operating since 2020",
+    "Honest estimates and fair rates",
+    "Residential and commercial clients"
+  ],
+  "closing_title": "Need a clean or an estimate?",
+  "closing_text": "Call or email with the job and the suburb, and we'll get back to you with a quote.",
+  "address": "Cairns QLD",
+  "map_query": "Cairns QLD",
+  "phone": "0478 835 315",
+  "email": "allclean.clear@outlook.com.au",
+  "photos": {
+    "hero": "generic/1528698827591-e19ccd7bc23d-1600.jpg",
+    "about": "generic/1552602990-ba760f06432e-1600.jpg",
+    "closing": "generic/1768180316485-2c7306ab38ff-1600.jpg",
+    "gallery": [
+      "generic/1786488219492-741dcdc78721-1600.jpg",
+      "generic/1775293144429-2553147092b0-1600.jpg"
+    ]
+  }
+}

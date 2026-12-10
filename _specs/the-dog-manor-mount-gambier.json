@@ -1,0 +1,58 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "the-dog-manor-mount-gambier",
+  "lang": "en",
+  "business_name": "The Dog Manor",
+  "city": "Mount Gambier",
+  "niche": "dog training",
+  "eyebrow": "Dog training · Ob Flat, Mount Gambier",
+  "tagline": "Force-free dog training near Mount Gambier",
+  "intro": "Positive, science-based training for dogs of all ages, temperaments and manners, in group classes or one-on-one.",
+  "highlights": [
+    "Positive & force-free",
+    "Group classes",
+    "Private training",
+    "Ob Flat, near Mount Gambier"
+  ],
+  "services_title": "Training",
+  "services_intro": "Get in touch to talk through your dog and find the right place to start.",
+  "services": [
+    {
+      "title": "Group classes",
+      "text": "Obedience and manners classes where dogs learn to listen and settle around other dogs and people."
+    },
+    {
+      "title": "Private training",
+      "text": "One-on-one sessions built around your dog and the specific problem you want to solve."
+    },
+    {
+      "title": "Socialisation",
+      "text": "Calm, structured practice for nervous dogs meeting other dogs, people and new places."
+    },
+    {
+      "title": "Understanding your dog",
+      "text": "Practical coaching on how dogs communicate, so you can read your dog and respond with less stress."
+    }
+  ],
+  "about_title": "How we train",
+  "about": "The Dog Manor teaches owners and dogs together using positive, compulsion-free methods grounded in behaviour science. Classes cover communication, socialisation and everyday manners, with the aim of solving the common problems that make life with a dog harder than it needs to be. Owners leave with skills they can keep using at home.",
+  "about_points": [
+    "No force, no harsh corrections",
+    "Dogs of every age and temperament",
+    "Coaching for the owner as well as the dog"
+  ],
+  "closing_title": "Ready to start training?",
+  "closing_text": "Call or email to ask about group classes or a private session.",
+  "address": "312 Glenelg River Road, Ob Flat SA 5291",
+  "phone": "0451 461 514",
+  "email": "thedogmanor@gmail.com",
+  "photos": {
+    "hero": "pet/1782022491533-267c13b410bf-1600.jpg",
+    "about": "pet/1588269845464-8993565cac3a-1600.jpg",
+    "closing": "pet/1772437883387-8076cf660c65-1600.jpg",
+    "gallery": [
+      "pet/1709777571247-39ad71a2d86e-1600.jpg"
+    ]
+  }
+}
