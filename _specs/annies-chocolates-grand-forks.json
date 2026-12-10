@@ -1,0 +1,63 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "annies-chocolates-grand-forks",
+  "lang": "en",
+  "business_name": "Annie's Chocolates",
+  "city": "Grand Forks, ND",
+  "niche": "cafe",
+  "eyebrow": "Midtown District Mall, Grand Forks",
+  "tagline": "Hand-crafted chocolates and coffee in Grand Forks",
+  "intro": "Truffles, fudge, caramels and seasonal chocolates made in small batches, with fresh-brewed coffee to go with them. Find us inside Midtown District Mall on South Washington Street.",
+  "highlights": [
+    "Hand-made truffles",
+    "Small batches",
+    "Coffee drinks",
+    "Pride of Dakota"
+  ],
+  "services_title": "In the shop",
+  "services": [
+    {
+      "title": "Truffles",
+      "text": "Hand-rolled truffles in milk and dark chocolate, made fresh in small batches."
+    },
+    {
+      "title": "Fudge and caramels",
+      "text": "Homemade fudge and caramels, by the piece or boxed to take home."
+    },
+    {
+      "title": "Seasonal chocolates",
+      "text": "Chocolate creations that change with the holidays and the time of year."
+    },
+    {
+      "title": "Chocolate-covered treats",
+      "text": "Sweet and salty favorites like chocolate-covered potato chips."
+    },
+    {
+      "title": "Coffee drinks",
+      "text": "Fresh-brewed coffee drinks to enjoy in the shop or with a box of chocolates."
+    },
+    {
+      "title": "Gifts",
+      "text": "Boxed chocolates for birthdays, thank-yous, holidays and celebrations."
+    }
+  ],
+  "about_title": "About Annie's",
+  "about": "Annie's Chocolates is run by chocolatier Annie Larson, who has been making chocolates for about 20 years. What began as a home-based chocolate business is now a shop inside Midtown District Mall in Grand Forks. Annie's is a Pride of Dakota member and a member of The Chamber of Commerce GF/EGF.",
+  "closing_title": "Stop in for something sweet",
+  "closing_text": "Visit us inside Midtown District Mall, call 218-280-0853, or email annie.larson29@gmail.com to ask about gift boxes.",
+  "address": "1726 S Washington St, Suite 68, Grand Forks, ND 58201",
+  "phone": "218-280-0853",
+  "email": "annie.larson29@gmail.com",
+  "map_query": "Annie's Chocolates, 1726 S Washington St, Grand Forks, ND 58201",
+  "photos": {
+    "hero": "bakery/1583338917451-face2751d8d5-1600.jpg",
+    "about": "cafe/1453614512568-c4024d13c247-1600.jpg",
+    "closing": "bakery/1534432182912-63863115e106-1600.jpg",
+    "gallery": [
+      "bakery/1546237769-6f84ec1a512a-1600.jpg",
+      "cafe/1567880905822-56f8e06fe630-1600.jpg",
+      "cafe/1511081692775-05d0f180a065-1600.jpg"
+    ]
+  }
+}
