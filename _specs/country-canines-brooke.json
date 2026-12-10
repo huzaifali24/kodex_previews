@@ -1,0 +1,57 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "country-canines-brooke",
+  "lang": "en",
+  "business_name": "Country Canines Dog Grooming",
+  "city": "Brooke, Norfolk",
+  "eyebrow": "Dog grooming · Brooke, near Norwich",
+  "niche": "dog grooming",
+  "tagline": "Farm-based dog grooming in Brooke, Norfolk",
+  "intro": "Full grooms, puppy introductions, hand-stripping and de-shedding by Shannon, a short drive south of Norwich.",
+  "highlights": [
+    "Puppy grooms",
+    "Hand-stripping",
+    "Teeth cleaning",
+    "Call or email to book"
+  ],
+  "services_title": "What Shannon offers",
+  "services": [
+    {
+      "title": "Full groom",
+      "text": "Bath, blow dry, clip and finish, styled to suit your dog's coat."
+    },
+    {
+      "title": "Puppy groom",
+      "text": "A gentle first visit so puppies get used to the table, the dryer and being handled."
+    },
+    {
+      "title": "Hand-stripping",
+      "text": "Traditional hand-stripping for wire-coated breeds to keep the coat healthy."
+    },
+    {
+      "title": "De-shedding",
+      "text": "Loose undercoat brushed and blown out for dogs that moult heavily."
+    },
+    {
+      "title": "Bath and blow dry",
+      "text": "A wash and dry to freshen up between full grooms."
+    },
+    {
+      "title": "Teeth cleaning",
+      "text": "A teeth clean that can be added to any groom."
+    }
+  ],
+  "about_title": "Grooming in the countryside",
+  "about": "Country Canines is Shannon's dog grooming business, based on a farm in Brooke in South Norfolk. From a puppy's first groom to a full hand-strip, every dog is groomed by Shannon herself.",
+  "about_points": [
+    "Run by Shannon",
+    "Farm-based, near Norwich",
+    "Puppies to adult dogs"
+  ],
+  "closing_title": "Book a groom",
+  "closing_text": "Call or email with your dog's breed and the groom you need, and Shannon will get back to you with a time.",
+  "phone": "07729 287304",
+  "email": "country_canines@outlook.com",
+  "map_query": "Brooke, Norfolk NR15"
+}

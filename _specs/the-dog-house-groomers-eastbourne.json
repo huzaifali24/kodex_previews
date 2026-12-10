@@ -1,0 +1,32 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "the-dog-house-groomers-eastbourne",
+  "lang": "en",
+  "business_name": "The Dog House Groomers",
+  "city": "Eastbourne",
+  "eyebrow": "Dog grooming · Eastbourne",
+  "niche": "dog grooming",
+  "tagline": "Considered dog grooming in Eastbourne",
+  "intro": "Full grooms, tidy-ups and nail trims for every size of dog, styled to breed standard or to the cut you ask for. Call or email to book.",
+  "highlights": ["City & Guilds Level 3", "10+ years grooming", "All breeds and sizes", "Mon–Sat"],
+  "services_title": "Grooms and prices",
+  "services_intro": "Prices start from the figure shown and depend on coat condition and the style you choose.",
+  "services": [
+    {"title": "Extra small dogs", "text": "Full groom for the smallest breeds, such as Pugs and Chihuahuas.", "price": "From £25"},
+    {"title": "Small dogs", "text": "Full groom for breeds such as Yorkies and Maltese.", "price": "From £32"},
+    {"title": "Medium dogs", "text": "Full groom for breeds such as Miniature Schnauzers, Westies and Cocker Spaniels.", "price": "From £39"},
+    {"title": "Large dogs", "text": "Full groom for breeds such as Golden Retrievers, Labradoodles and Springers.", "price": "From £43"},
+    {"title": "Extra large dogs", "text": "Full groom for big coats such as Newfoundlands, Chow Chows and St Bernards.", "price": "From £55"},
+    {"title": "Tidy-up and nails", "text": "Face, paws and hygiene trim between grooms, or a quick nail cut for any pet.", "price": "£5–£20"}
+  ],
+  "about_title": "How Tim grooms",
+  "about": "The Dog House Groomers is run by Tim Holland, a City & Guilds Level 3 stylist with more than ten years of grooming behind him. He looks at coat, skin, anatomy and behaviour together, uses salon-grade products and a calm, hands-on approach, and gives owners clear advice on caring for their dog's coat at home.",
+  "about_points": ["Breed standard or a short, practical clip", "Calm handling for nervous dogs", "Practical coat-care advice to take home"],
+  "closing_title": "Book a groom",
+  "closing_text": "Call or email with your dog's breed and what you'd like done, and Tim will find a time.",
+  "hours": [["Monday", "9:00 – 17:00"], ["Tuesday – Wednesday", "9:40 – 18:00"], ["Thursday – Saturday", "9:00 – 17:00"], ["Sunday", "Closed"]],
+  "phone": "07548 635714",
+  "email": "thollanduk@gmail.com",
+  "map_query": "Eastbourne, East Sussex"
+}
