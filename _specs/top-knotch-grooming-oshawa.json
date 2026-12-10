@@ -1,0 +1,65 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "top-knotch-grooming-oshawa",
+  "lang": "en",
+  "business_name": "Top Knotch Grooming",
+  "city": "Oshawa",
+  "eyebrow": "Dog and cat grooming on Simcoe St N, Oshawa",
+  "niche": "dog grooming",
+  "tagline": "Dog and cat grooming on Simcoe Street North",
+  "intro": "Baths, full grooms, hand-scissored cuts and walk-in nail trims, open seven days a week. Call 905-723-1131 to book.",
+  "highlights": [
+    "Open 7 days a week",
+    "Walk-in nail trims",
+    "Cat-only grooming times",
+    "Evening and weekend appointments"
+  ],
+  "services_title": "Services and starting prices",
+  "services_intro": "Prices depend on your pet's size, coat length and condition. Evening (4pm or later) and weekend appointments add $5.",
+  "services": [
+    {
+      "title": "Bath & Brush",
+      "text": "A full bath and brush-out without hair trimming, for coats that just need a refresh.",
+      "price": "$50 to $150+"
+    },
+    {
+      "title": "Full Groom",
+      "text": "Bath, brush-out and a full haircut, from small dogs to extra large.",
+      "price": "$75 to $160+"
+    },
+    {
+      "title": "Puppy Introductory Groom",
+      "text": "A gentle first groom for puppies under six months, with proof of age.",
+      "price": "From $55"
+    },
+    {
+      "title": "Breed Patterns & Hand Scissoring",
+      "text": "Breed pattern trims and hand-scissored cuts, charged by the hour.",
+      "price": "$75 / hour"
+    },
+    {
+      "title": "Walk-in Quick Services",
+      "text": "Nail trims, nail grinding, ear cleaning, eye tidies and short brush-outs without an appointment.",
+      "price": "From $15"
+    },
+    {
+      "title": "Cat Grooming",
+      "text": "Brush-outs, baths and lion cuts during dedicated cats-only times; a deposit is required to book.",
+      "price": "From $60"
+    }
+  ],
+  "about_title": "About the shop",
+  "about": "Top Knotch Grooming works out of a red brick bungalow at 1031 Simcoe St N, across from No Frills and beside the Montessori school. Parking and the shop entrance are at the back. Dogs and cats of every size are welcome, with cats-only grooming every other Monday afternoon.",
+  "about_points": [
+    "Parking and entrance at the back",
+    "Add-ons: nail painting, de-skunk and flea baths",
+    "Hand stripping available, call for rates",
+    "Booking online through Square"
+  ],
+  "closing_title": "Book a groom",
+  "closing_text": "Call 905-723-1131 or email to book your pet's next appointment, or drop in for a walk-in nail trim.",
+  "address": "1031 Simcoe St N, Oshawa, ON",
+  "phone": "905-723-1131",
+  "email": "groomer.hailey@gmail.com"
+}
