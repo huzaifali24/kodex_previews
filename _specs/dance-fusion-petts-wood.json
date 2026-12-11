@@ -1,0 +1,59 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "dance-fusion-petts-wood",
+  "lang": "en",
+  "business_name": "Dance Fusion",
+  "city": "Petts Wood",
+  "eyebrow": "Dance classes · Petts Wood, Bromley",
+  "niche": "dance",
+  "tagline": "Dance classes for every age in Petts Wood",
+  "intro": "Weekly classes for children, teens and adults, plus tap, wedding dances, workshops and one-to-one tuition. Your first class is free.",
+  "highlights": [
+    "First class free",
+    "Children, teens and adults",
+    "Tap classes",
+    "Wedding dances"
+  ],
+  "services_title": "Classes and sessions",
+  "services": [
+    {
+      "title": "Dance Fit Dynamix",
+      "text": "Street and pop dance for tweens and teens on Saturday mornings, with a new genre each term."
+    },
+    {
+      "title": "Children's classes",
+      "text": "Structured, supportive classes in tap and modern dance for younger dancers."
+    },
+    {
+      "title": "Tap",
+      "text": "Tap classes from beginners upwards, with improvers working on ISTD grade combinations."
+    },
+    {
+      "title": "Adult classes",
+      "text": "Weekly classes for adults who want to learn, get fit and enjoy dancing."
+    },
+    {
+      "title": "Wedding dances",
+      "text": "A first dance planned and rehearsed with you before the big day."
+    },
+    {
+      "title": "Workshops and parties",
+      "text": "Dance workshops for hen parties and milestone birthdays, plus party entertainment and one-to-one tuition."
+    }
+  ],
+  "about_title": "Dancing in Petts Wood",
+  "about": "Dance Fusion runs its classes at St Francis Church Hall on Greencourt Road, with free roadside parking nearby. New joiners try their first class free, then pay as they go or by the term, with discounts for siblings and for taking more than one class.",
+  "about_points": [
+    "First class free for new joiners",
+    "£10 per class, pay as you go",
+    "Term payment discounts",
+    "Sibling discounts"
+  ],
+  "closing_title": "Book a free trial class",
+  "closing_text": "Call or email to say which class you are interested in, and Dance Fusion will confirm your free first session.",
+  "phone": "07973 559158",
+  "email": "dance-fusion@outlook.com",
+  "address": "St Francis Church Hall, Greencourt Road, Petts Wood BR5 1QW",
+  "map_query": "St Francis Church Hall, Greencourt Road, Petts Wood BR5 1QW"
+}
