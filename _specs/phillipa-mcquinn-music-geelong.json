@@ -1,0 +1,59 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "phillipa-mcquinn-music-geelong",
+  "business_name": "Phillipa McQuinn Music",
+  "city": "Geelong",
+  "niche": "music school",
+  "eyebrow": "Geelong and Melbourne",
+  "tagline": "Private singing and piano lessons in Geelong",
+  "intro": "One-on-one lessons with Phillipa McQuinn, who also performs classical, jazz, music theatre, choral and popular music.",
+  "highlights": [
+    "Singing lessons",
+    "Piano lessons",
+    "Performance",
+    "Gift cards"
+  ],
+  "services_title": "Lessons and performance",
+  "services_intro": "Get in touch to talk about lessons or a booking.",
+  "services": [
+    {
+      "title": "Singing lessons",
+      "text": "Private voice lessons, one student at a time."
+    },
+    {
+      "title": "Piano lessons",
+      "text": "Private piano lessons for students who want individual attention."
+    },
+    {
+      "title": "Live performance",
+      "text": "Classical, jazz, music theatre, choral and popular music."
+    },
+    {
+      "title": "Gift cards",
+      "text": "Give someone lessons as a present."
+    }
+  ],
+  "about_title": "About",
+  "about": "Phillipa McQuinn teaches private singing and piano and performs across a range of styles. She is based between Geelong and Melbourne.",
+  "about_points": [
+    "Private lessons",
+    "Voice and piano",
+    "Classical to popular"
+  ],
+  "closing_title": "Start lessons",
+  "closing_text": "Call or email to ask about a lesson time.",
+  "address": "Geelong, Victoria",
+  "phone": "0488 597 938",
+  "email": "phillipa.mcquinn@outlook.com",
+  "map_query": "Geelong VIC",
+  "lang": "en",
+  "photos": {
+    "hero": "music/1514119412350-e174d90d280e-1600.jpg",
+    "about": "music/1433622070098-754fdf81c929-1600.jpg",
+    "closing": "music/1507838153414-b4b713384a76-1600.jpg",
+    "gallery": [
+      "music/1552422535-c45813c61732-1600.jpg"
+    ]
+  }
+}

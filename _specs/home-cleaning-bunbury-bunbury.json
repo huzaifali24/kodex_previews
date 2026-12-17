@@ -1,0 +1,51 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "home-cleaning-bunbury-bunbury",
+  "lang": "en",
+  "business_name": "Home Cleaning Bunbury",
+  "city": "Bunbury",
+  "niche": "domestic cleaning",
+  "eyebrow": "NDIS house and yard support \u00b7 Bunbury, WA",
+  "tagline": "House and yard help for Bunbury NDIS participants",
+  "intro": "Cleaning, linen, yard work and help with meal preparation, listed as NDIS support items.",
+  "highlights": [
+    "NDIS services",
+    "House cleaning",
+    "Linen service",
+    "Yard work"
+  ],
+  "services_title": "Services",
+  "services_intro": "Call or email to talk about the support you need.",
+  "services": [
+    {
+      "title": "House cleaning",
+      "text": "Help with the cleaning activities around your home."
+    },
+    {
+      "title": "House and yard work",
+      "text": "Basic jobs inside and out."
+    },
+    {
+      "title": "Linen service",
+      "text": "Help with washing and changing linen."
+    },
+    {
+      "title": "Meal preparation",
+      "text": "Assistance with preparing meals."
+    }
+  ],
+  "about_title": "About",
+  "about": "Home Cleaning Bunbury provides everyday household support in the Bunbury area, including services listed for NDIS participants. The work covers cleaning, linen, basic yard jobs and help in the kitchen.",
+  "about_points": [
+    "Based around Bunbury 6230",
+    "NDIS service items",
+    "Phone or email enquiries"
+  ],
+  "closing_title": "Ask about support at home",
+  "closing_text": "Get in touch to talk through what would help.",
+  "address": "Bunbury WA 6230",
+  "phone": "0448 929 900",
+  "email": "homecleaningbunbury@bigpond.com",
+  "map_query": "Bunbury WA 6230"
+}

@@ -1,0 +1,51 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "geographe-home-cleaning-bunbury",
+  "business_name": "Geographe Home Cleaning",
+  "city": "Bunbury",
+  "niche": "domestic cleaning",
+  "eyebrow": "Home cleaning · Bunbury, WA",
+  "tagline": "Bunbury home cleaning with plant-based products",
+  "intro": "Residential cleaning using environmentally friendly products, with no bleach, ammonia or caustic chemicals.",
+  "highlights": [
+    "Plant-based products",
+    "No bleach",
+    "Walk-through visits",
+    "Free quotes"
+  ],
+  "services_title": "What you get",
+  "services_intro": "Text is preferred: send a message and arrange a visit.",
+  "services": [
+    {
+      "title": "Home cleaning",
+      "text": "Residential cleaning for homes around Bunbury."
+    },
+    {
+      "title": "Low-tox products",
+      "text": "Plant-based products with no bleach, chlorine, phosphates, ammonia, vinegar or caustic chemicals."
+    },
+    {
+      "title": "Walk-through visit",
+      "text": "A visit to see your home and hear what you want done."
+    },
+    {
+      "title": "Free quote",
+      "text": "A quote before any work starts, at no cost."
+    }
+  ],
+  "about_title": "About",
+  "about": "Geographe Home Cleaning cleans homes in the Bunbury area using plant-based, environmentally friendly products. It suits households that would rather not have harsh chemicals on the surfaces they live with.",
+  "about_points": [
+    "Residential cleaning",
+    "Environmentally friendly products",
+    "Text preferred"
+  ],
+  "closing_title": "Get a free quote",
+  "closing_text": "Send a text or an email to arrange a walk-through.",
+  "address": "Bunbury, Western Australia",
+  "phone": "0427 387 247",
+  "email": "geographehomecleaning@gmail.com",
+  "map_query": "Bunbury WA",
+  "lang": "en"
+}

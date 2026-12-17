@@ -1,0 +1,69 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "qt-grooming-and-pet-care-pillar-valley",
+  "business_name": "QT Grooming and Pet Care",
+  "city": "Pillar Valley",
+  "niche": "dog grooming",
+  "eyebrow": "Pillar Valley and the Clarence Valley",
+  "tagline": "Grooming and pet care for the Clarence Valley",
+  "intro": "Full grooming for dogs, care for your other animals, and hydro bathing for horses and farm animals too.",
+  "highlights": [
+    "Full grooming",
+    "Pet care",
+    "Exotic animals",
+    "Hydro bathing"
+  ],
+  "services_title": "Services",
+  "services_intro": "Call or text to talk through what your animal needs.",
+  "services": [
+    {
+      "title": "Full grooming",
+      "text": "Bathing and clipper cuts, with ear cleaning and nail clipping."
+    },
+    {
+      "title": "Dental hygiene",
+      "text": "Help keeping your pet's teeth and mouth clean."
+    },
+    {
+      "title": "Pet care",
+      "text": "Feeding, walking and cleaning when you need a hand, including medication if required."
+    },
+    {
+      "title": "Exotic animal care",
+      "text": "Care for the less usual members of the household."
+    },
+    {
+      "title": "Horses and farm animals",
+      "text": "Hydro bathing for horses and farm animals."
+    }
+  ],
+  "about_title": "About",
+  "about": "QT Grooming and Pet Care is based in Pillar Valley and services the Clarence Valley and surrounds. It covers grooming as well as day-to-day pet care, from dogs through to exotic pets and farm animals.",
+  "about_points": [
+    "Based in Pillar Valley",
+    "Servicing the Clarence Valley",
+    "After hours and weekends by request"
+  ],
+  "closing_title": "Book your pet in",
+  "closing_text": "Call, text or email to arrange a time.",
+  "hours": [
+    [
+      "Tuesday to Friday",
+      "9am to 4pm"
+    ],
+    [
+      "Saturday to Monday",
+      "By appointment"
+    ],
+    [
+      "After hours and weekends",
+      "By request"
+    ]
+  ],
+  "address": "Pillar Valley, Clarence Valley NSW",
+  "phone": "0459 760 358",
+  "email": "qtgroomingandpet@gmail.com",
+  "map_query": "Pillar Valley NSW",
+  "lang": "en"
+}
