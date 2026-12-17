@@ -1,0 +1,52 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "charles-casturo-hauling-west-newton",
+  "lang": "en",
+  "business_name": "Charles Casturo Inc",
+  "city": "West Newton, PA",
+  "niche": "auto repair",
+  "tagline": "Heavy equipment and oversized loads from West Newton",
+  "intro": "Transport for heavy equipment and oversized material. Call 724-872-2985 with your load and destination.",
+  "highlights": [
+    "Heavy equipment",
+    "Oversized material",
+    "Large machinery",
+    "West Newton, PA"
+  ],
+  "services_title": "What we haul",
+  "services": [
+    {
+      "title": "Heavy equipment",
+      "text": "Transport for heavy equipment between yards and job sites."
+    },
+    {
+      "title": "Oversized material",
+      "text": "Hauling for material that does not fit a standard load."
+    },
+    {
+      "title": "Building materials",
+      "text": "Delivery of building materials."
+    },
+    {
+      "title": "Machinery and general freight",
+      "text": "Large machinery, large objects and general freight."
+    }
+  ],
+  "about": "Charles Casturo Inc is a hauling company based on Mt. Pleasant Road in West Newton, moving heavy equipment and oversized material. It is a member of the Mon-Yough Area Chamber of Commerce.",
+  "closing_title": "Get a haul quoted",
+  "closing_text": "Call 724-872-2985 or email casturosplhaul@comcast.net with what you need moved, from where and to where.",
+  "address": "2049 Mt Pleasant Road, West Newton, PA 15089",
+  "phone": "724-872-2985",
+  "email": "casturosplhaul@comcast.net",
+  "photos": {
+    "hero": "auto/1486262715619-67b85e0b08d3-1600.jpg",
+    "about": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+    "closing": "auto/1619642751034-765dfdf7c58e-1600.jpg",
+    "gallery": [
+      "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+      "auto/1619642751034-765dfdf7c58e-1600.jpg",
+      "auto/1486262715619-67b85e0b08d3-1600.jpg"
+    ]
+  }
+}

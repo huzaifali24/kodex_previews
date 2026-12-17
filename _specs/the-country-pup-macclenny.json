@@ -1,0 +1,42 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "the-country-pup-macclenny",
+  "lang": "en",
+  "business_name": "The Country Pup",
+  "city": "Macclenny, FL",
+  "niche": "dog grooming",
+  "tagline": "Grooming, boarding and daycare for Macclenny dogs",
+  "intro": "The Country Pup Grooming and Boarding looks after dogs on Chestnut Road. Call (904) 397-0808 to book.",
+  "highlights": [
+    "Grooming",
+    "Boarding",
+    "Daycare",
+    "Training"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Grooming",
+      "text": "Bathing, nail trims and face trims, with packages from a simple tidy to a full groom."
+    },
+    {
+      "title": "Boarding",
+      "text": "A place for your dog to stay while you are away."
+    },
+    {
+      "title": "Daycare",
+      "text": "Daytime care for busy days."
+    },
+    {
+      "title": "Training",
+      "text": "Ask about training for your dog."
+    }
+  ],
+  "about": "The Country Pup Grooming and Boarding is a Macclenny business run by John Kline and a member of the Baker County Chamber of Commerce. It offers grooming, bathing, boarding, daycare and training.",
+  "closing_title": "Book your dog in",
+  "closing_text": "Call (904) 397-0808 or email thecountrypup.fl@gmail.com.",
+  "address": "5994 Chestnut Road, Macclenny, FL 32063",
+  "phone": "(904) 397-0808",
+  "email": "thecountrypup.fl@gmail.com"
+}

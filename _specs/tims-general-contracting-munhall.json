@@ -1,0 +1,41 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "tims-general-contracting-munhall",
+  "lang": "en",
+  "business_name": "Tim's General Contracting",
+  "city": "Munhall, PA",
+  "niche": "painting",
+  "tagline": "Kitchens, bathrooms, basements and additions in Munhall",
+  "intro": "Home remodeling from Tim's General Contracting. Call 412-287-0159 to talk through your project.",
+  "highlights": [
+    "Kitchens",
+    "Bathrooms",
+    "Basements",
+    "Additions"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Kitchen remodeling",
+      "text": "Custom kitchen remodeling planned around how you use the room."
+    },
+    {
+      "title": "Bathroom remodeling",
+      "text": "Custom bathroom remodeling, from an update to a full redo."
+    },
+    {
+      "title": "Basement remodeling",
+      "text": "Turn an unfinished or tired basement into space you can use."
+    },
+    {
+      "title": "Home additions",
+      "text": "Add room to your home, including accessory dwelling units."
+    }
+  ],
+  "about": "Tim's General Contracting is a home remodeling business in the Munhall area, led by Tim Schuster, and a member of the Mon-Yough Area Chamber of Commerce. Its work covers custom kitchens and bathrooms, basements and home additions.",
+  "closing_title": "Tell us about your project",
+  "closing_text": "Call 412-287-0159 or email timsgeneralcontracting@gmail.com.",
+  "phone": "412-287-0159",
+  "email": "timsgeneralcontracting@gmail.com"
+}
