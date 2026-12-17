@@ -1,0 +1,16 @@
+{
+ "anchor":"swiss","accent":"blue","slug":"prestige-fine-drycleaning-calgary","lang":"en",
+ "business_name":"Prestige Fine Drycleaning & Alterations","city":"Calgary","niche":"dry cleaning",
+ "tagline":"Dry cleaning and alterations in downtown Calgary",
+ "intro":"Dry cleaning, wet cleaning, laundry, repairs and alterations, with pickup and delivery offered free.",
+ "services":[
+  {"title":"Dry cleaning","text":"Careful cleaning for formal wear, delicate items and everyday clothing."},
+  {"title":"Wet cleaning and laundry","text":"Wet cleaning and regular laundry alongside dry cleaning."},
+  {"title":"Alterations and repairs","text":"Clothing repairs and alterations handled in the same visit."},
+  {"title":"Footwear repairs","text":"Shoe repairs, so you have one stop for more than clothes."},
+  {"title":"Pickup and delivery","text":"Free pickup and delivery is available."}
+ ],
+ "about_title":"Garment care, tailoring and cleaning",
+ "about":"Prestige Fine Drycleaning & Alterations looks after garments in downtown Calgary, with attention to careful fabric handling and customer service.",
+ "address":"#110, 1410 1 Street SE, Calgary, AB T2G 5T7","phone":"587-351-5324","email":"prestigefinedrycleaning@yahoo.ca"
+}

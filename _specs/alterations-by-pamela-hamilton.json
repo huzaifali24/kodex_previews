@@ -1,0 +1,16 @@
+{
+ "anchor":"organic","accent":"terracotta","slug":"alterations-by-pamela-hamilton","lang":"en",
+ "business_name":"Alterations By Pamela","city":"Hamilton","niche":"tailor",
+ "tagline":"Alterations done on site, on Ottawa Street",
+ "intro":"Hems, zippers, dresses, pants and skirts. All alterations are done on the premises in Hamilton.",
+ "services":[
+  {"title":"Zipper replacement","text":"A broken zipper replaced so the piece can be worn again."},
+  {"title":"Hemming","text":"Lengths adjusted on pants, skirts and dresses."},
+  {"title":"Dresses","text":"Alterations to dresses, done in the shop."},
+  {"title":"Pants and skirts","text":"Adjustments so everyday clothes fit the way they should."}
+ ],
+ "about_title":"A neighbourhood alterations shop",
+ "about":"Alterations By Pamela is at 208-A Ottawa Street North in Hamilton. Bring in the garment and the work is done on the premises.",
+ "hours":[["Monday to Friday","10:00 am to 5:00 pm"],["Saturday","9:00 am to 1:00 pm"],["Sunday","1:00 pm to 4:00 pm"]],
+ "address":"208-A Ottawa Street North, Hamilton, ON","phone":"905-549-8499","email":"s_connolly27@hotmail.com"
+}
