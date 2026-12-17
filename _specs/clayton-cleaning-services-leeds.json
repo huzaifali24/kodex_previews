@@ -1,0 +1,53 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "clayton-cleaning-services-leeds",
+  "lang": "en",
+  "business_name": "Clayton Cleaning Services",
+  "city": "Leeds",
+  "eyebrow": "Cleaning · Leeds area",
+  "niche": "domestic cleaning",
+  "tagline": "Home and business cleaning across Leeds",
+  "intro": "Regular and one-off cleans for homes, offices, salons, shop floors and work units, plus carpet and upholstery cleaning.",
+  "highlights": [
+    "Domestic",
+    "Commercial",
+    "End of tenancy",
+    "Carpets and upholstery"
+  ],
+  "services_title": "What we clean",
+  "services": [
+    {
+      "title": "Home cleaning",
+      "text": "Regular or one-off cleans for houses and flats in the Leeds area."
+    },
+    {
+      "title": "Commercial cleaning",
+      "text": "Offices, salons, shop floors and work units, during or outside opening hours."
+    },
+    {
+      "title": "Carpets and upholstery",
+      "text": "Steam cleaning to lift dust mites, mould and trapped pollutants."
+    },
+    {
+      "title": "End of tenancy",
+      "text": "A full clean before you hand back the keys, or before new tenants move in."
+    },
+    {
+      "title": "After builders",
+      "text": "Clearing the dust and marks left once building work is done."
+    }
+  ],
+  "about_title": "A local Leeds cleaning company",
+  "about": "Clayton Cleaning Services Ltd cleans homes and workplaces across the Leeds area. The team takes time to learn how each client likes things done, so the standard stays the same from visit to visit.",
+  "about_points": [
+    "Regular or one-off visits",
+    "Homes and businesses",
+    "Times to suit your opening hours"
+  ],
+  "closing_title": "Ask for a quote",
+  "closing_text": "Call or email with the type of property and how often you would like it cleaned.",
+  "phone": "07849 882410",
+  "email": "ccsleeds@hotmail.com",
+  "map_query": "Leeds"
+}

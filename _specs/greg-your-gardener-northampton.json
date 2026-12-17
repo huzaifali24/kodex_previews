@@ -1,0 +1,53 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "greg-your-gardener-northampton",
+  "lang": "en",
+  "business_name": "Greg Your Gardener",
+  "city": "Northampton",
+  "eyebrow": "Gardening · Northampton",
+  "niche": "garden",
+  "tagline": "Garden help in Northampton, from clearance to makeovers",
+  "intro": "Garden clearance, regular maintenance, fence repairs and stump grinding around Northampton.",
+  "highlights": [
+    "Clearance",
+    "Maintenance",
+    "Fencing",
+    "Stump grinding"
+  ],
+  "services_title": "Garden jobs",
+  "services": [
+    {
+      "title": "Garden clearance",
+      "text": "Overgrown plots cut back and cleared."
+    },
+    {
+      "title": "Garden maintenance",
+      "text": "Mowing, weeding and weed treatment on hard surfaces."
+    },
+    {
+      "title": "Fence repairs and fitting",
+      "text": "Feather board and other fencing repaired or installed."
+    },
+    {
+      "title": "Stump grinding",
+      "text": "Old stumps ground out so the space can be used again."
+    },
+    {
+      "title": "Design and makeovers",
+      "text": "Garden design, including makeovers for rental properties."
+    }
+  ],
+  "about_title": "A Northampton gardener",
+  "about": "Greg Your Gardener works in and around Northampton, taking on one-off clearances and ongoing garden maintenance.",
+  "about_points": [
+    "One-off or ongoing work",
+    "Homes and rental properties",
+    "Northampton area"
+  ],
+  "closing_title": "Ask about your garden",
+  "closing_text": "Call or email with a short description of the job.",
+  "phone": "07870 804712",
+  "email": "gygyourgardener@yahoo.com",
+  "map_query": "Northampton"
+}

@@ -1,0 +1,50 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "swift-painting-decorating-cheltenham",
+  "lang": "en",
+  "business_name": "Swift Painting and Decorating",
+  "city": "Cheltenham",
+  "eyebrow": "Painter and decorator · Cheltenham",
+  "niche": "painting",
+  "tagline": "Painting and decorating in Cheltenham",
+  "intro": "Interior and exterior decorating with carpentry services, and a free quote with no obligation.",
+  "highlights": [
+    "Free quotes",
+    "Interiors",
+    "Exteriors",
+    "Carpentry"
+  ],
+  "services_title": "Services",
+  "services": [
+    {
+      "title": "Interior painting and decorating",
+      "text": "Walls, ceilings and woodwork refreshed room by room."
+    },
+    {
+      "title": "Exterior painting and decorating",
+      "text": "Outside paintwork for homes and business premises."
+    },
+    {
+      "title": "Carpentry",
+      "text": "Woodwork jobs handled alongside the decorating, so you deal with one person."
+    }
+  ],
+  "about_title": "Based in Up Hatherley",
+  "about": "Swift Painting and Decorating is run by Stefan Hinton from Up Hatherley, Cheltenham. A well painted space can change how a home or business feels, and the aim is to do better than you expected.",
+  "about_points": [
+    "Free, no-obligation quote",
+    "Homes and businesses",
+    "Cheltenham based"
+  ],
+  "closing_title": "Get a free quote",
+  "closing_text": "Call or email with a short description of the job.",
+  "phone": "07496 691594",
+  "email": "swiftpaintinganddecorating257@gmail.com",
+  "map_query": "Up Hatherley, Cheltenham",
+  "photos": {
+    "hero": "painting/1562259949-e8e7689d7828-1600.jpg",
+    "about": "painting/1525909002-1b05e0c869d8-1600.jpg",
+    "closing": "painting/1562259949-e8e7689d7828-1600.jpg"
+  }
+}

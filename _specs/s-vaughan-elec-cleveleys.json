@@ -1,0 +1,57 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "s-vaughan-elec-cleveleys",
+  "lang": "en",
+  "business_name": "S Vaughan Elec",
+  "city": "Cleveleys",
+  "eyebrow": "Electrician · Cleveleys and Lancashire",
+  "niche": "electrical",
+  "tagline": "Electricians for Cleveleys and across Lancashire",
+  "intro": "EICR testing, consumer unit upgrades, rewires and everyday electrical installs.",
+  "highlights": [
+    "EICR testing",
+    "Consumer units",
+    "Rewires",
+    "Outdoor power"
+  ],
+  "services_title": "Electrical work",
+  "services": [
+    {
+      "title": "EICR inspection and testing",
+      "text": "A condition report on the wiring in your home or rental property."
+    },
+    {
+      "title": "Consumer unit upgrades",
+      "text": "Replacing an old fuse board with a modern consumer unit."
+    },
+    {
+      "title": "Rewires",
+      "text": "Full and partial rewires, including extensions and new builds."
+    },
+    {
+      "title": "Installs",
+      "text": "Lighting, sockets, cookers and showers fitted."
+    },
+    {
+      "title": "Fault finding",
+      "text": "Tracing and fixing the cause when something keeps tripping."
+    },
+    {
+      "title": "Outdoor electrics",
+      "text": "Outside power and lighting for gardens, drives and outbuildings."
+    }
+  ],
+  "about_title": "Local to the Fylde coast",
+  "about": "S Vaughan Elec is an electrical installation firm based in Cleveleys, serving homes across Lancashire.",
+  "about_points": [
+    "Domestic installs",
+    "Testing and reports",
+    "Cleveleys, FY5"
+  ],
+  "closing_title": "Tell us what needs doing",
+  "closing_text": "Call or email with the job and your postcode.",
+  "phone": "07984 619549",
+  "email": "Vaughanelec@gmail.com",
+  "map_query": "Cleveleys, Lancashire"
+}
