@@ -1,0 +1,67 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "autofficina-gam-formia",
+  "lang": "it",
+  "business_name": "Autofficina GAM",
+  "city": "Formia",
+  "eyebrow": "Autofficina a Formia",
+  "niche": "auto",
+  "tagline": "Meccanica ed elettronica per la tua auto",
+  "intro": "Autofficina in Via Vincenzo Bellini 3, a Formia: manutenzione, diagnosi elettronica e ricarica del climatizzatore. Il preventivo è gratuito.",
+  "highlights": [
+    "Preventivo gratuito",
+    "Diagnosi elettronica",
+    "Dal 2014 a Formia"
+  ],
+  "services_title": "Cosa facciamo",
+  "services": [
+    {
+      "title": "Manutenzione",
+      "text": "Interventi ordinari e straordinari su ogni tipo di veicolo."
+    },
+    {
+      "title": "Diagnosi elettronica",
+      "text": "Ricerca dei guasti con strumentazione professionale."
+    },
+    {
+      "title": "Climatizzatore",
+      "text": "Ricarica per impianti con gas R134a e R1234yf."
+    },
+    {
+      "title": "Cambio automatico",
+      "text": "Assistenza e manutenzione per le trasmissioni automatiche."
+    },
+    {
+      "title": "Impianti GPL e metano",
+      "text": "Controllo degli impianti a gas."
+    },
+    {
+      "title": "Ganci traino",
+      "text": "Montaggio del gancio traino sulla tua auto."
+    }
+  ],
+  "about": "Autofficina GAM è un'officina meccatronica di Formia, nata nel 2014 dalla collaborazione di tre soci. Si occupa di meccanica, elettronica e piccola carrozzeria.",
+  "about_points": [
+    "Meccanica ed elettronica",
+    "Piccola carrozzeria",
+    "Preventivo gratuito"
+  ],
+  "closing_title": "Serve un controllo?",
+  "closing_text": "Chiama o scrivi su WhatsApp al 338 988 4053.",
+  "address": "Via Vincenzo Bellini 3, Formia (LT)",
+  "phone": "338 988 4053",
+  "whatsapp": "393389884053",
+  "email": "autofficinagam@gmail.com",
+  "photos": {
+    "hero": "auto/1486262715619-67b85e0b08d3-1600.jpg",
+    "about": "auto/1619642751034-765dfdf7c58e-1600.jpg",
+    "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+    "gallery": [
+      "auto/1487754180451-c456f719a1fc-1600.jpg",
+      "auto/1613214149922-f1809c99b414-1600.jpg",
+      "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+      "auto/1619642751034-765dfdf7c58e-1600.jpg"
+    ]
+  }
+}

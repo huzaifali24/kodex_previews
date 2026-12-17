@@ -1,0 +1,62 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "autofficina-celesti-messina",
+  "lang": "it",
+  "business_name": "Autofficina Celesti",
+  "city": "Messina",
+  "eyebrow": "Autofficina ed elettrauto a Contesse",
+  "niche": "auto",
+  "tagline": "Diagnosi e riparazione auto a Contesse",
+  "intro": "Meccanica, elettronica ed elettrauto per auto di ogni marca, sulla Strada Statale 114 a Messina.",
+  "highlights": [
+    "Multimarca",
+    "Diagnosi computerizzata",
+    "Contesse, Messina"
+  ],
+  "services_title": "I nostri servizi",
+  "services": [
+    {
+      "title": "Diagnosi computerizzata",
+      "text": "Analisi completa della vettura con strumenti di diagnosi aggiornati."
+    },
+    {
+      "title": "Tagliando e manutenzione",
+      "text": "Manutenzione programmata, ordinaria e straordinaria, compreso il cambio olio."
+    },
+    {
+      "title": "Elettrauto",
+      "text": "Interventi su impianto elettrico ed elettronica di bordo."
+    },
+    {
+      "title": "Freni, sterzo e sospensioni",
+      "text": "Controllo e riparazione delle parti che contano per la sicurezza."
+    },
+    {
+      "title": "Pre-revisione",
+      "text": "Controlli prima della revisione periodica."
+    }
+  ],
+  "about": "Autofficina Celesti è un'officina multimarca in località Contesse, a Messina. Unisce meccanica ed elettrauto, con diagnosi computerizzata e interventi secondo le procedure dei costruttori.",
+  "about_points": [
+    "Auto di ogni marca",
+    "Meccanica ed elettrauto",
+    "Scarichi e marmitte"
+  ],
+  "closing_title": "Porta la tua auto in officina",
+  "closing_text": "Per un appuntamento chiama lo 090 350 5782.",
+  "address": "Strada Statale 114 km 3,500, Contesse, 98125 Messina",
+  "phone": "090 3505782",
+  "email": "officinacelesti@hotmail.it",
+  "photos": {
+    "hero": "auto/1619642751034-765dfdf7c58e-1600.jpg",
+    "about": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+    "closing": "auto/1486262715619-67b85e0b08d3-1600.jpg",
+    "gallery": [
+      "auto/1613214149922-f1809c99b414-1600.jpg",
+      "auto/1487754180451-c456f719a1fc-1600.jpg",
+      "auto/1486262715619-67b85e0b08d3-1600.jpg",
+      "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+    ]
+  }
+}

@@ -980,5 +980,47 @@
    "source": "https://images.unsplash.com/photo-1552602990-ba760f06432e",
    "license": "Unsplash License"
   }
+ ],
+ "auto": [
+  {
+   "file": "auto/1486262715619-67b85e0b08d3-1600.jpg",
+   "w": 1600,
+   "h": 900,
+   "alt": "Engine detail",
+   "source": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3",
+   "license": "Unsplash License"
+  },
+  {
+   "file": "auto/1487754180451-c456f719a1fc-1600.jpg",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Oil change at a workshop",
+   "source": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc",
+   "license": "Unsplash License"
+  },
+  {
+   "file": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Workshop tools",
+   "source": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f",
+   "license": "Unsplash License"
+  },
+  {
+   "file": "auto/1613214149922-f1809c99b414-1600.jpg",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Wheel service",
+   "source": "https://images.unsplash.com/photo-1613214149922-f1809c99b414",
+   "license": "Unsplash License"
+  },
+  {
+   "file": "auto/1619642751034-765dfdf7c58e-1600.jpg",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Engine repair by hand",
+   "source": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e",
+   "license": "Unsplash License"
+  }
  ]
 }
