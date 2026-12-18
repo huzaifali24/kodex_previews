@@ -1,0 +1,50 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "taylors-maintenance-cleaning-northamptonshire",
+  "lang": "en",
+  "business_name": "Taylor Maintenance & Cleaning",
+  "city": "Northamptonshire",
+  "eyebrow": "Cleaning · Northamptonshire and Rutland",
+  "niche": "domestic cleaning",
+  "tagline": "Home and small business cleaning in Northamptonshire",
+  "intro": "General, deep and one-off cleans for homes and small businesses across Northamptonshire, Rutland, Oakham and Market Harborough. Ask for a free quote with no obligation.",
+  "highlights": [
+    "Free no-obligation quote",
+    "Weekly to occasional visits",
+    "Homes and small businesses",
+    "Northamptonshire and Rutland"
+  ],
+  "services_title": "What we clean",
+  "services_intro": "Choose a regular visit or a one-off clean.",
+  "services": [
+    {
+      "title": "Domestic cleaning",
+      "text": "General cleaning to keep your home tidy week to week."
+    },
+    {
+      "title": "Deep cleaning",
+      "text": "A thorough clean for homes and small business premises, ideal before a fresh start."
+    },
+    {
+      "title": "One-off cleans",
+      "text": "A single visit when you need one, with no commitment to carry on."
+    },
+    {
+      "title": "Small business cleaning",
+      "text": "General, deep and one-off cleaning for small commercial premises."
+    }
+  ],
+  "about_title": "Local cleaning you can arrange by phone or email",
+  "about": "Taylor Maintenance & Cleaning looks after homes and small businesses across Northamptonshire, Rutland, Oakham and Market Harborough. Home clients can choose weekly, fortnightly, monthly or occasional visits.",
+  "about_points": [
+    "Weekly, fortnightly, monthly or occasional",
+    "Domestic and small business",
+    "Free quote"
+  ],
+  "closing_title": "Ask for a free quote",
+  "closing_text": "Call or email with your address and how often you would like a clean, and you will get a quote with no obligation.",
+  "phone": "07345 227573",
+  "email": "tmc.northants@gmail.com",
+  "map_query": "Northamptonshire"
+}

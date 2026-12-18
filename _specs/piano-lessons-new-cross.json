@@ -1,0 +1,47 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "piano-lessons-new-cross",
+  "lang": "en",
+  "business_name": "Piano Lessons New Cross",
+  "city": "New Cross",
+  "eyebrow": "Piano teaching · New Cross, SE14",
+  "niche": "music school",
+  "tagline": "Piano lessons in a New Cross studio",
+  "intro": "One-to-one piano teaching at a studio in New Cross, London SE14, with online lessons by arrangement.",
+  "highlights": [
+    "In-person studio lessons",
+    "Online by arrangement",
+    "Follows London school terms"
+  ],
+  "services_title": "Lessons",
+  "services": [
+    {
+      "title": "Studio lessons",
+      "text": "One-to-one piano lessons at the teaching studio in New Cross, SE14."
+    },
+    {
+      "title": "Online lessons",
+      "text": "Lessons over video can be agreed when coming to the studio is not possible."
+    },
+    {
+      "title": "Home visits",
+      "text": "Available in exceptional circumstances, such as accessibility needs, within reasonable travel distance."
+    },
+    {
+      "title": "Termly structure",
+      "text": "Lessons follow London school term dates, with fees agreed in advance of each term."
+    }
+  ],
+  "about_title": "Piano teaching in south-east London",
+  "about": "Lessons are one-to-one and run on the London school calendar. Parents are encouraged to take part in practice for younger pupils, and fees are set with reference to the ISM rates for Inner London.",
+  "about_points": [
+    "24 hours' notice to cancel or reschedule",
+    "Parent involvement for under-16s",
+    "Booking by email or phone"
+  ],
+  "closing_title": "Ask about lessons",
+  "closing_text": "Email to ask about availability and fees for the coming term.",
+  "email": "pianolessonsnewcross@gmail.com",
+  "map_query": "New Cross, London SE14"
+}
