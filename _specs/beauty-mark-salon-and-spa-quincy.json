@@ -1,0 +1,48 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "beauty-mark-salon-and-spa-quincy",
+  "lang": "en",
+  "business_name": "Beauty Mark Salon & Spa",
+  "city": "Quincy, MI",
+  "niche": "hair salon",
+  "eyebrow": "Downtown Quincy, Michigan",
+  "tagline": "Hair, nails and skin care in downtown Quincy",
+  "intro": "A full-service salon on North Main Street with hair color, waxing, facials, manicures, pedicures, lash extensions and tanning, in a relaxed, friendly space.",
+  "highlights": [
+    "Hair color",
+    "Facials and waxing",
+    "Lash extensions",
+    "8 North Main Street"
+  ],
+  "services_title": "Services",
+  "services": [
+    {"title": "Hair color", "text": "Hair colors and designer colors, from a natural refresh to something bolder."},
+    {"title": "Waxing", "text": "Facial and body waxing."},
+    {"title": "Facials", "text": "Facials to leave your skin feeling fresh."},
+    {"title": "Manicures and pedicures", "text": "Hand and foot care, for a day out or just because."},
+    {"title": "Eyelash extensions", "text": "Lash extensions applied by appointment."},
+    {"title": "Tanning", "text": "Tanning sessions available at the salon."}
+  ],
+  "about_title": "A full-service salon on Main Street",
+  "about": "Beauty Mark Salon & Spa is a full-service salon in downtown Quincy. The aim is a fun, relaxing atmosphere where you can get your hair, nails and skin taken care of in one visit.",
+  "about_points": [
+    "Full-service salon and spa",
+    "Downtown Quincy, MI",
+    "Member of the Coldwater Chamber of Commerce"
+  ],
+  "closing_title": "Book your visit",
+  "closing_text": "Call (517) 639-2335 or visit 8 North Main Street, Quincy.",
+  "hours": [
+    ["Monday", "10:00 am - 2:00 pm"],
+    ["Tuesday", "9:00 am - 5:00 pm"],
+    ["Wednesday", "10:00 am - 2:00 pm"],
+    ["Thursday", "9:00 am - 7:00 pm"],
+    ["Friday", "9:00 am - 5:00 pm"],
+    ["Saturday", "9:00 am - 2:00 pm"],
+    ["Sunday", "Closed"]
+  ],
+  "address": "8 North Main Street, Quincy, MI 49082",
+  "phone": "(517) 639-2335",
+  "email": "beautymarksalonandspa2019@gmail.com"
+}

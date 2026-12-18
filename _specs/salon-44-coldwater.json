@@ -1,0 +1,47 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "salon-44-coldwater",
+  "lang": "en",
+  "business_name": "Salon 44",
+  "city": "Coldwater, MI",
+  "niche": "hair salon",
+  "eyebrow": "Coldwater, Michigan",
+  "tagline": "Cuts, color and beards in a family-run shop",
+  "intro": "A small neighborhood shop for haircuts, color, perms, waxing and beard trims. Everyone is welcome, and haircuts have no gender.",
+  "highlights": [
+    "Family-run",
+    "Color and highlights",
+    "Men's and women's cuts",
+    "Everyone welcome"
+  ],
+  "services_title": "Services and prices",
+  "services": [
+    {"title": "Haircuts", "text": "Men's cuts, women's cuts, bang trims and neck clean-ups.", "price": "Men's cut $50"},
+    {"title": "Color", "text": "Root refresh, color refresh, custom color, highlights and vivid shades.", "price": "from $100"},
+    {"title": "Beard trims", "text": "Beard trim on its own or together with a men's haircut.", "price": "from $15"},
+    {"title": "Perms", "text": "Perm with a haircut, or perm only.", "price": "from $120"},
+    {"title": "Wash and style", "text": "Blow dry styling and hair treatments.", "price": "from $50"},
+    {"title": "Wax and brows", "text": "Eyebrow, lip and nose waxing, plus brow tint.", "price": "from $15"}
+  ],
+  "about_title": "A neighborhood shop",
+  "about": "Salon 44 is a small, family-run shop offering barbering, coloring and salon services. Everyone is welcome, and the shop is supportive of the LGBTQ community.",
+  "about_points": [
+    "Barbering, color and salon services",
+    "Family-run",
+    "Member of the Coldwater Chamber of Commerce"
+  ],
+  "closing_title": "Book a chair",
+  "closing_text": "Call (517) 227-0536 to book your appointment.",
+  "hours": [
+    ["Sunday", "12:00 pm - 3:00 pm"],
+    ["Monday", "Closed"],
+    ["Tuesday", "10:00 am - 1:00 pm"],
+    ["Wednesday", "11:00 am - 6:30 pm"],
+    ["Thursday", "11:00 am - 6:30 pm"],
+    ["Friday", "10:00 am - 6:30 pm"],
+    ["Saturday", "9:00 am - 3:30 pm"]
+  ],
+  "phone": "(517) 227-0536",
+  "email": "tia_tobolske@hotmail.com"
+}
