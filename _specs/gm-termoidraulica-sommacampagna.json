@@ -1,0 +1,60 @@
+{
+  "anchor": "industrial",
+  "accent": "red",
+  "slug": "gm-termoidraulica-sommacampagna",
+  "lang": "it",
+  "business_name": "GM Termoidraulica Srls",
+  "city": "Sommacampagna",
+  "eyebrow": "Termoidraulica a Sommacampagna",
+  "niche": "electrical",
+  "tagline": "Bagni, caldaie e climatizzatori a Sommacampagna",
+  "intro": "Impianti idraulici, caldaie, pompe di calore e climatizzazione: fornitura e installazione in Via Chiesolina 27.",
+  "highlights": [
+    "Ristrutturazione bagni",
+    "Caldaie e pompe di calore",
+    "Climatizzatori"
+  ],
+  "services_title": "Cosa facciamo",
+  "services": [
+    {
+      "title": "Ristrutturazione bagni",
+      "text": "Rifacimento del bagno e dell'impianto idraulico."
+    },
+    {
+      "title": "Caldaie",
+      "text": "Fornitura e installazione di caldaie a gas, elettriche e di altro tipo."
+    },
+    {
+      "title": "Climatizzatori",
+      "text": "Fornitura e installazione di climatizzatori e impianti di climatizzazione."
+    },
+    {
+      "title": "Pompe di calore",
+      "text": "Fornitura e installazione di pompe di calore."
+    },
+    {
+      "title": "Riscaldamento a pavimento",
+      "text": "Impianti a pavimento e impianti idrici di ogni tipo."
+    }
+  ],
+  "about": "GM Termoidraulica Srls è un'impresa termoidraulica di Sommacampagna, in provincia di Verona. Si occupa di impianti idraulici, di riscaldamento e di climatizzazione.",
+  "about_points": [
+    "Impianti idraulici",
+    "Riscaldamento",
+    "Climatizzazione"
+  ],
+  "closing_title": "Serve un impianto?",
+  "closing_text": "Chiami o scriva per parlare del Suo lavoro.",
+  "address": "Via Chiesolina 27, 37066 Sommacampagna (VR)",
+  "phone": "328 974 6192",
+  "email": "gmimpianti15@gmail.com",
+  "photos": {
+    "hero": "electrical/1635335874521-7987db781153-1600.jpg",
+    "about": "electrical/1544724569-5f546fd6f2b5-1600.jpg",
+    "closing": "electrical/1635335874521-7987db781153-1600.jpg",
+    "gallery": [
+      "electrical/1544724569-5f546fd6f2b5-1600.jpg",
+      "electrical/1635335874521-7987db781153-1600.jpg"
+    ]
+  }
+}

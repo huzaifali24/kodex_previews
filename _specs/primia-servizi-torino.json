@@ -1,0 +1,61 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "primia-servizi-torino",
+  "lang": "it",
+  "business_name": "Primia Servizi Srl",
+  "city": "Torino",
+  "eyebrow": "Pulizie e servizi a Torino e Volpiano",
+  "niche": "domestic cleaning",
+  "tagline": "Pulizie e servizi per case, uffici e cantieri",
+  "intro": "Pulizie civili, industriali e post-ristrutturazione, sanificazione, facchinaggio e logistica, da Torino e Volpiano.",
+  "highlights": [
+    "Pulizie civili e industriali",
+    "Sanificazione",
+    "Facchinaggio e logistica"
+  ],
+  "services_title": "I nostri servizi",
+  "services": [
+    {
+      "title": "Pulizie civili e industriali",
+      "text": "Pulizie ordinarie e tecniche per appartamenti, uffici e ambienti produttivi."
+    },
+    {
+      "title": "Pulizie post-ristrutturazione",
+      "text": "Dopo il cantiere, l'ambiente torna pronto da usare."
+    },
+    {
+      "title": "Sanificazione",
+      "text": "Interventi di sanificazione degli ambienti."
+    },
+    {
+      "title": "Pulizia deLuxe",
+      "text": "Un servizio dedicato agli immobili di pregio."
+    },
+    {
+      "title": "Facchinaggio e logistica",
+      "text": "Montaggio e smontaggio, movimentazione, picking e imballaggio."
+    },
+    {
+      "title": "Verde e prodotti professionali",
+      "text": "Manutenzione di aree verdi, vendita di prodotti per la pulizia professionale e di DPI."
+    }
+  ],
+  "about": "Primia Servizi Srl è nata nel 2019. La sede legale è a Torino, in via Duchessa Jolanda 21bis, e la sede amministrativa a Volpiano, in via Padova 21.",
+  "about_points": [
+    "Sede legale a Torino",
+    "Sede amministrativa a Volpiano",
+    "Dal 2019"
+  ],
+  "closing_title": "Serve un preventivo?",
+  "closing_text": "Chiami o scriva: Le rispondiamo dal lunedì al venerdì.",
+  "hours": [
+    [
+      "Lun-Ven",
+      "08:30-18:00"
+    ]
+  ],
+  "address": "Via Padova 21, 10088 Volpiano (TO)",
+  "phone": "377 094 1062",
+  "email": "info@primiaservizi.it"
+}
