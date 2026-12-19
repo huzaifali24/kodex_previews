@@ -1,0 +1,46 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "rossow-cakes-flasher",
+  "lang": "en",
+  "business_name": "Rossow Cakes",
+  "city": "Flasher, ND",
+  "niche": "bakery",
+  "tagline": "Custom cakes, cupcakes and cookies in Flasher",
+  "intro": "Custom cookies, cupcakes, cakes, candies and breads, plus many other baked goods, from Flasher, North Dakota. Call or email to talk through your order.",
+  "highlights": [
+    "Custom cakes",
+    "Cupcakes",
+    "Cookies and candies",
+    "Pride of Dakota"
+  ],
+  "services_title": "What's baked",
+  "services": [
+    {
+      "title": "Custom cakes",
+      "text": "Cakes made to suit your celebration."
+    },
+    {
+      "title": "Cupcakes",
+      "text": "Cupcakes for parties, gatherings and treats."
+    },
+    {
+      "title": "Custom cookies",
+      "text": "Cookies made to order for events and gifts."
+    },
+    {
+      "title": "Candies",
+      "text": "Homemade candies for gift boxes and sweet tables."
+    },
+    {
+      "title": "Breads and more",
+      "text": "Breads and many other baked goods. Ask what is available."
+    }
+  ],
+  "about_title": "About Rossow Cakes",
+  "about": "Rossow Cakes is a baking business in Flasher, North Dakota. It makes custom cookies, cupcakes, cakes, candies, breads and many other baked goods, and is listed as a Pride of Dakota member.",
+  "closing_title": "Start an order",
+  "closing_text": "Call 701-351-0451 or email rossowcakes@gmail.com to ask about a cake, cookies or cupcakes.",
+  "phone": "701-351-0451",
+  "email": "rossowcakes@gmail.com"
+}

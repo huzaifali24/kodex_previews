@@ -1,0 +1,49 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "provision-market-garden-dickinson",
+  "lang": "en",
+  "business_name": "Provision Market Garden",
+  "city": "Dickinson, ND",
+  "niche": "garden",
+  "tagline": "Organic microgreens and flowers from Dickinson",
+  "intro": "A small mother-daughter market garden growing microgreens, vegetables, berries and cut flowers without herbicides or pesticides. Find them at the Dickinson Farmer's Market in summer.",
+  "highlights": [
+    "Grown organically",
+    "Microgreens year-round",
+    "Farmer's Market",
+    "Pride of Dakota"
+  ],
+  "services_title": "From the garden",
+  "services": [
+    {
+      "title": "Microgreens",
+      "text": "Microgreens delivered year-round in Dickinson."
+    },
+    {
+      "title": "Vegetables and berries",
+      "text": "Garden vegetables and berries, sold at weekly harvest sales at the Farmer's Market in summer."
+    },
+    {
+      "title": "Cut flowers",
+      "text": "Cut flowers grown on the garden, depending on the season."
+    },
+    {
+      "title": "Wedding bouquets and arrangements",
+      "text": "Wedding bouquets and custom floral arrangements, based on availability."
+    },
+    {
+      "title": "Goat milk soap",
+      "text": "Goat milk soap made by the family."
+    },
+    {
+      "title": "Gift basket sets",
+      "text": "Gift basket sets. Special orders can be arranged."
+    }
+  ],
+  "about_title": "About the garden",
+  "about": "Provision Market Garden is a small mother-daughter market garden in Dickinson, North Dakota. They grow produce and flowers organically, without herbicides or pesticides, and make goat milk soap. They are a Pride of Dakota member.",
+  "closing_title": "Special orders",
+  "closing_text": "Contact Provision Market Garden by email to arrange a special order.",
+  "email": "provisionmarketgarden@gmail.com"
+}

@@ -1,0 +1,50 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "libs-sweet-o-keto-bakery-dickinson",
+  "lang": "en",
+  "business_name": "Lib's Sweet-o-Keto Bakery & More",
+  "city": "Dickinson, ND",
+  "niche": "bakery",
+  "tagline": "Keto and gluten-free baking in Dickinson",
+  "intro": "Cakes, cupcakes, breads, cookies and more, baked for keto, low-carb, gluten-free, grain-free and refined-sugar-free eaters. Contact the bakery to ask about an order.",
+  "highlights": [
+    "Keto and low-carb",
+    "Gluten-free",
+    "Grain-free",
+    "Pride of Dakota"
+  ],
+  "services_title": "What's baked",
+  "services": [
+    {
+      "title": "Cakes and cupcakes",
+      "text": "Cakes and cup cakes for birthdays and everyday treats."
+    },
+    {
+      "title": "Cheesecakes",
+      "text": "Cheesecakes made for low-carb and sugar-free diets."
+    },
+    {
+      "title": "Breads, muffins and scones",
+      "text": "Breads, muffins and scones for breakfast or the lunch box."
+    },
+    {
+      "title": "Cookies and bars",
+      "text": "Cookies, bars and no-bake desserts for something sweet."
+    },
+    {
+      "title": "Donuts and ice cream",
+      "text": "Donuts and ice cream made to fit a keto or low-carb way of eating."
+    },
+    {
+      "title": "Fat bombs and seasonings",
+      "text": "Fat bombs and seasonings for keto kitchens."
+    }
+  ],
+  "about_title": "About the bakery",
+  "about": "Lib's Sweet-o-Keto Bakery & More is an in-home bakery in Dickinson, North Dakota, for keto, low-carb, gluten-free, grain-free and refined-sugar-free eaters. It is a Pride of Dakota member. Orders are sold directly to customers.",
+  "closing_title": "Ask about an order",
+  "closing_text": "Call 605-641-0840 or email libenski73@yahoo.com to ask about what is available.",
+  "phone": "605-641-0840",
+  "email": "libenski73@yahoo.com"
+}

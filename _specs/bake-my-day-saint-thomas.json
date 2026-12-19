@@ -1,0 +1,46 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "bake-my-day-saint-thomas",
+  "lang": "en",
+  "business_name": "Bake My Day",
+  "city": "Saint Thomas, ND",
+  "niche": "bakery",
+  "tagline": "Sourdough, scones and sweet rolls, baked at home",
+  "intro": "Home-baked sourdough breads, scones, cookies, muffins and rolls from Saint Thomas, North Dakota. Find Bake My Day at vendor shows and farmers markets, or get in touch to ask about an order.",
+  "highlights": [
+    "Sourdough breads",
+    "Scones and cookies",
+    "Vendor shows",
+    "Farmers markets"
+  ],
+  "services_title": "What's baked",
+  "services": [
+    {
+      "title": "Sourdough breads",
+      "text": "Sourdough loaves baked at home in Saint Thomas."
+    },
+    {
+      "title": "Scones",
+      "text": "Scones to go with coffee or take along to a gathering."
+    },
+    {
+      "title": "Cookies and muffins",
+      "text": "Cookies and muffins baked in small home batches."
+    },
+    {
+      "title": "Sweet rolls",
+      "text": "Sweet rolls for breakfast, brunch or sharing."
+    },
+    {
+      "title": "Dinner rolls and fruit breads",
+      "text": "Dinner rolls and fruit breads for the table."
+    }
+  ],
+  "about_title": "About Bake My Day",
+  "about": "Bake My Day is a home bakery in Saint Thomas, North Dakota, run under the state's Cottage Food Law. The owner started baking at home in December 2023 to help friends and family over the holidays, and now sells at vendor shows and farmers markets. It is a Pride of Dakota member.",
+  "closing_title": "Order or ask a question",
+  "closing_text": "Call 701-270-8765 or email britany.sass1@gmail.com to ask about what is available.",
+  "phone": "701-270-8765",
+  "email": "britany.sass1@gmail.com"
+}
