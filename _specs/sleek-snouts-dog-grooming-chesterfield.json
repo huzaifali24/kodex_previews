@@ -1,0 +1,37 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "sleek-snouts-dog-grooming-chesterfield",
+  "lang": "en",
+  "business_name": "Sleek Snouts Dog Grooming",
+  "city": "Chesterfield",
+  "eyebrow": "Dog grooming · Boythorpe, Chesterfield",
+  "niche": "dog grooming",
+  "tagline": "One dog at a time, groomed in Chesterfield",
+  "intro": "Sleek Snouts is a professional dog grooming service in Chesterfield, working on a 1-2-1 basis since 2017.",
+  "highlights": [
+    "1-2-1 grooming",
+    "Est. 2017",
+    "Boythorpe, Chesterfield"
+  ],
+  "services_title": "Grooming",
+  "services_intro": "Get in touch to book your dog in.",
+  "services": [
+    {"title": "Dog grooming", "text": "Professional grooming for your dog, by appointment."},
+    {"title": "1-2-1 appointments", "text": "One dog at a time, so your dog gets full attention."},
+    {"title": "Easy to book", "text": "Call or email to arrange a time that suits you."}
+  ],
+  "about_title": "Grooming in Boythorpe since 2017",
+  "about": "Sleek Snouts Dog Grooming is based in Boythorpe, Chesterfield, and works with one dog at a time. Call or email to arrange an appointment.",
+  "about_points": [
+    "Est. 2017",
+    "1-2-1 service",
+    "Chesterfield"
+  ],
+  "closing_title": "Book your dog in",
+  "closing_text": "Call or email to arrange an appointment.",
+  "address": "58 Sycamore Avenue, Boythorpe, Chesterfield S40 2PZ",
+  "phone": "07985 120999",
+  "email": "Sleeksnouts@gmail.com",
+  "map_query": "58 Sycamore Avenue, Boythorpe, Chesterfield S40 2PZ"
+}

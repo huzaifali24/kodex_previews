@@ -1,0 +1,66 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "blays-plumbing-heating-leeds",
+  "lang": "en",
+  "business_name": "Blay's Plumbing & Heating Ltd",
+  "city": "Leeds",
+  "eyebrow": "Plumbing and heating \u00b7 Leeds and West Yorkshire",
+  "niche": "plumbing and heating engineer",
+  "tagline": "Boilers, heating and bathrooms across Leeds",
+  "intro": "Gas Safe registered plumbing and heating for homes in Leeds and West Yorkshire. Ask for a free estimate and the work is explained before it starts.",
+  "highlights": [
+    "Gas Safe registered",
+    "Public liability insurance",
+    "Free estimates",
+    "Leeds and West Yorkshire"
+  ],
+  "services_title": "What we do",
+  "services_intro": "Call or email for a free estimate.",
+  "services": [
+    {
+      "title": "Boiler installation",
+      "text": "Energy-efficient boilers fitted and replaced, with a warranty certificate and a building regulations certificate."
+    },
+    {
+      "title": "Annual boiler servicing",
+      "text": "A yearly service to keep your boiler running safely."
+    },
+    {
+      "title": "Central heating",
+      "text": "Heating installation and radiator upgrades for your home."
+    },
+    {
+      "title": "Unvented cylinders",
+      "text": "Unvented hot water cylinders supplied and installed."
+    },
+    {
+      "title": "Bathroom refurbishment",
+      "text": "Bathroom plumbing and refurbishments from start to finish."
+    }
+  ],
+  "about_title": "A Leeds heating engineer you can call",
+  "about": "Blay's Plumbing & Heating Ltd is a Leeds-based firm run by a Gas Safe registered engineer. Estimates are given upfront, the work is explained, and you are followed up after the job.",
+  "about_points": [
+    "Gas Safe registered",
+    "Public liability insurance",
+    "Upfront estimates"
+  ],
+  "closing_title": "Ask for a free estimate",
+  "closing_text": "Call or email with what you need and you will get an estimate before any work starts.",
+  "hours": [
+    [
+      "Monday to Friday",
+      "8am to 8pm"
+    ]
+  ],
+  "address": "11 Priestley Ct, Pudsey, Leeds LS28 9NZ",
+  "phone": "07796 923777",
+  "email": "blays.plumb-heating@hotmail.co.uk",
+  "map_query": "11 Priestley Ct, Pudsey, Leeds LS28 9NZ",
+  "photos": {
+    "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+    "about": "electrical/1507494924047-60b8ee826ca9-1600.jpg",
+    "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+  }
+}
