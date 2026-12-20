@@ -1,0 +1,57 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "sixstar-handwash-hebburn",
+  "lang": "en",
+  "business_name": "Sixstar Handwash",
+  "city": "Hebburn",
+  "eyebrow": "Valeting and detailing · Hebburn, South Tyneside",
+  "niche": "auto",
+  "tagline": "Hand valeting and detailing in Hebburn",
+  "intro": "Sixstar Handwash cleans, polishes and protects cars in Hebburn and across South Tyneside. Call or email to book a valet.",
+  "highlights": [
+    "Full valet from £85",
+    "Machine polishing",
+    "Ceramic coatings",
+    "South Tyneside"
+  ],
+  "services_title": "Valeting and detailing",
+  "services_intro": "Prices depend on vehicle size and condition. Ask for a quote.",
+  "services": [
+    {
+      "title": "Full valet",
+      "text": "A deep clean of the inside and outside of your car.",
+      "price": "From £85"
+    },
+    {
+      "title": "Machine polishing",
+      "text": "Paintwork polished to bring back depth and shine. Price depends on vehicle size and condition."
+    },
+    {
+      "title": "Ceramic coatings",
+      "text": "A protective coating for your paintwork. Price depends on vehicle size and condition."
+    },
+    {
+      "title": "Bespoke packages",
+      "text": "Tell us what your car needs and we will put a package together."
+    }
+  ],
+  "about_title": "Valeting in Hebburn",
+  "about": "Sixstar Handwash is a valeting and detailing business in Hebburn, serving South Tyneside and the Newcastle area. Get in touch with the make of your car and what you would like done, and you will get a quote.",
+  "about_points": [
+    "Hebburn NE31",
+    "Full valet from £85",
+    "Quotes for polishing and coatings"
+  ],
+  "closing_title": "Book your valet",
+  "closing_text": "Call or email with your car and what you need.",
+  "phone": "07540 737059",
+  "email": "sixstar.handwash@gmail.com",
+  "map_query": "Hebburn NE31",
+  "photos": {
+    "hero": "auto/1486262715619-67b85e0b08d3-1600.jpg",
+    "about": "auto/1619642751034-765dfdf7c58e-1600.jpg",
+    "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+    "gallery": []
+  }
+}

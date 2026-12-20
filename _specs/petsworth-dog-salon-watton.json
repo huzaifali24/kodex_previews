@@ -1,0 +1,32 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "petsworth-dog-salon-watton",
+  "lang": "en",
+  "business_name": "Petsworth Dog Salon",
+  "city": "Watton",
+  "eyebrow": "Dog grooming · Watton, Norfolk",
+  "niche": "dog grooming",
+  "tagline": "Dog grooming and spa in Watton",
+  "intro": "Petsworth Dog Salon offers nail trims, baths, full grooms and spa treatments at Breckland Business Park, Watton.",
+  "highlights": ["Full grooms", "Baths", "Puppy package", "Teeth cleaning"],
+  "services_title": "Grooming and spa",
+  "services_intro": "Prices from the salon's 2026 price list.",
+  "services": [
+    {"title": "Nail trim and file", "text": "A quick tidy for your dog's nails.", "price": "From £10"},
+    {"title": "Bathing", "text": "A bath for your dog.", "price": "From £35"},
+    {"title": "Full groom", "text": "A full groom, priced by dog size.", "price": "£45 to £100"},
+    {"title": "Puppy package", "text": "Four sessions to get a puppy used to grooming.", "price": "£75"},
+    {"title": "Luxury mini spa", "text": "One hour of spa treatment.", "price": "£25"},
+    {"title": "Teeth cleaning", "text": "Ultrasonic teeth cleaning with Emmi-Pet.", "price": "£40, then £20 top-ups"}
+  ],
+  "about_title": "At Breckland Business Park",
+  "about": "Petsworth Dog Salon is at Unit 8, Breckland Business Park, Watton. Call or email to book your dog in.",
+  "about_points": ["Unit 8, Breckland Business Park", "Full grooms from £45", "Puppy package"],
+  "closing_title": "Book your dog in",
+  "closing_text": "Call or email to arrange a time.",
+  "address": "Unit 8, Breckland Business Park, Watton IP25 6JT",
+  "phone": "07414 910713",
+  "email": "petsworth_dog_salon@msn.com",
+  "map_query": "Unit 8, Breckland Business Park, Watton IP25 6JT"
+}

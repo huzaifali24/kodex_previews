@@ -1,0 +1,60 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "klix-hair-studio-canvey-island",
+  "lang": "en",
+  "business_name": "Klix Hair Studio",
+  "city": "Canvey Island",
+  "eyebrow": "Hair salon · High Street, Canvey Island",
+  "niche": "hair salon",
+  "tagline": "Cut, colour and style on Canvey Island",
+  "intro": "Klix Hair Studio is a hair salon on Canvey Island High Street. Cutting, colouring, bridal hair and men's hair, by appointment.",
+  "highlights": [
+    "Cutting and styling",
+    "Colour",
+    "Bridal hair",
+    "Men's hair"
+  ],
+  "services_title": "Services",
+  "services_intro": "Call or email to book an appointment.",
+  "services": [
+    {
+      "title": "Cutting and styling",
+      "text": "Cuts and styling for every length."
+    },
+    {
+      "title": "Hair colouring",
+      "text": "Colour services for a fresh look."
+    },
+    {
+      "title": "Bridal hair",
+      "text": "Wedding hair packages for the big day."
+    },
+    {
+      "title": "Men's hair",
+      "text": "Men's cuts and styling."
+    }
+  ],
+  "about_title": "Your salon on the High Street",
+  "about": "Klix Hair Studio is at 104 High Street, Canvey Island. Call or email to arrange an appointment.",
+  "about_points": [
+    "104 High Street",
+    "By appointment",
+    "Canvey Island"
+  ],
+  "closing_title": "Book your appointment",
+  "closing_text": "Call or email to arrange a time that suits you.",
+  "address": "104 High Street, Canvey Island SS8 7SH",
+  "phone": "01702 555710",
+  "email": "klixhairsalon1234@hotmail.com",
+  "map_query": "Klix Hair Studio, 104 High Street, Canvey Island SS8 7SH",
+  "photos": {
+    "hero": "salon/1633681926022-84c23e8cb2d6-1600.jpg",
+    "about": "salon/1781450090585-1a511b7066d9-1600.jpg",
+    "closing": "salon/1633681926019-03bd9325ec20-1600.jpg",
+    "gallery": [
+      "salon/1760862652442-e8ff7ebdd2f8-1600.jpg",
+      "salon/1626379501846-0df4067b8bb9-1600.jpg"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "m-and-e-cleaning-service-liverpool",
+  "lang": "en",
+  "business_name": "M&E Cleaning Service Liverpool",
+  "city": "Liverpool",
+  "eyebrow": "Cleaning · Liverpool",
+  "niche": "domestic cleaning",
+  "tagline": "Cleaning for homes and companies in Liverpool",
+  "intro": "General cleaning, deep cleans, after-building cleans and more across Liverpool, with prices listed up front.",
+  "highlights": [
+    "From £15 an hour",
+    "Deep cleans",
+    "After-building cleans",
+    "Carpets and ovens"
+  ],
+  "services_title": "Cleaning services",
+  "services_intro": "Hourly work has a two-hour minimum.",
+  "services": [
+    {
+      "title": "General cleaning",
+      "text": "Regular cleaning for your home, charged by the hour.",
+      "price": "From £15 an hour"
+    },
+    {
+      "title": "Deep clean",
+      "text": "A thorough clean of the whole property. Priced by size, from a studio to four bedrooms.",
+      "price": "From £129"
+    },
+    {
+      "title": "After-building clean",
+      "text": "Dust and debris cleared after building work.",
+      "price": "From £24 an hour"
+    },
+    {
+      "title": "One-off clean",
+      "text": "A single visit when you need it, for homes and for companies.",
+      "price": "From £20"
+    },
+    {
+      "title": "Oven clean",
+      "text": "Ovens cleaned back to a good finish.",
+      "price": "£45"
+    },
+    {
+      "title": "Carpet and mattress cleaning",
+      "text": "Carpets, plus single and double mattresses.",
+      "price": "Carpets from £25 an hour"
+    }
+  ],
+  "about_title": "Cleaning across Liverpool",
+  "about": "M&E Cleaning Service Liverpool offers independent, professional cleaning for homes and companies. Get in touch to book a visit.",
+  "about_points": [
+    "Prices listed up front",
+    "Homes and companies",
+    "Open Monday, Tuesday, Thursday, Friday and Sunday"
+  ],
+  "closing_title": "Book a clean",
+  "closing_text": "Call or email to arrange your clean.",
+  "hours": [
+    [
+      "Monday, Tuesday, Thursday, Friday, Sunday",
+      "9:00 - 17:00"
+    ],
+    [
+      "Wednesday and Saturday",
+      "Closed"
+    ]
+  ],
+  "phone": "07307 152008",
+  "email": "m.ecleaningservicesliverpool@outlook.com",
+  "map_query": "Liverpool"
+}

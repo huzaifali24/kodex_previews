@@ -1,0 +1,61 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "jr-window-cleaning-cholsey",
+  "lang": "en",
+  "business_name": "JR Window Cleaning Oxfordshire",
+  "city": "Cholsey",
+  "eyebrow": "Window cleaning · Cholsey and Wallingford",
+  "niche": "domestic cleaning",
+  "tagline": "Clear windows in Cholsey and Wallingford",
+  "intro": "JR Window Cleaning covers windows, conservatory roofs, gutters and solar panels in Oxfordshire. Ask for a quote.",
+  "highlights": [
+    "Window cleaning",
+    "Conservatory roofs",
+    "Gutters",
+    "Solar panels"
+  ],
+  "services_title": "What we clean",
+  "services_intro": "Call, message on WhatsApp or email for a quote.",
+  "services": [
+    {
+      "title": "Window cleaning",
+      "text": "Windows cleaned for homes and other properties."
+    },
+    {
+      "title": "Conservatory roof cleaning",
+      "text": "Moss and grime cleaned from conservatory roofs."
+    },
+    {
+      "title": "Gutter cleaning",
+      "text": "Gutters cleared so water runs away properly."
+    },
+    {
+      "title": "Solar panel cleaning",
+      "text": "Solar panels cleaned to keep them clear of dirt."
+    }
+  ],
+  "about_title": "Local to Cholsey",
+  "about": "JR Window Cleaning Oxfordshire is based in Cholsey, near Wallingford. Contact the business with your address and what you need cleaned, and you will get a quote.",
+  "about_points": [
+    "Based in Cholsey",
+    "Monday to Friday, 9am to 5pm",
+    "WhatsApp quotes"
+  ],
+  "closing_title": "Get a quote",
+  "closing_text": "Call, message on WhatsApp or email to ask for a quote.",
+  "hours": [
+    [
+      "Monday to Friday",
+      "9:00 - 17:00"
+    ],
+    [
+      "Saturday and Sunday",
+      "Closed"
+    ]
+  ],
+  "phone": "07714 242305",
+  "whatsapp": "447714242305",
+  "email": "Asher102@hotmail.com",
+  "map_query": "Cholsey, Wallingford OX10"
+}
