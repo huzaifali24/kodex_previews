@@ -1,0 +1,18 @@
+{
+ "anchor":"organic","accent":"sage","slug":"ashleys-mobile-pet-services-sarnia","lang":"en",
+ "business_name":"Ashley's Mobile Pet Services","city":"Sarnia","niche":"pet grooming",
+ "eyebrow":"Mobile pet services in Sarnia",
+ "tagline":"Pet care in the comfort of your home",
+ "intro":"Ashley's Mobile Pet Services brings pet services to your door in Sarnia. Call 519-381-7177 or email to arrange a visit.",
+ "services":[
+  {"title":"Mobile grooming","text":"Grooming for your pet at home, without a trip to a salon."},
+  {"title":"Home visits","text":"Pet services offered where your pet already feels settled."},
+  {"title":"Booking","text":"Call or email with your pet's details to ask about a time."}
+ ],
+ "about_title":"A local Sarnia pet service",
+ "about":"Ashley Fleming started Ashley's Mobile Pet Services in Sarnia in 2024. Services are offered in the comfort of your own home.",
+ "about_points":["At your home","Sarnia, Ontario","Established 2024"],
+ "closing_title":"Arrange a visit",
+ "closing_text":"Call or email to tell Ashley about your pet and what you need.",
+ "phone":"519-381-7177","email":"ashmobpetgroom@gmail.com"
+}
