@@ -1,0 +1,28 @@
+{
+  "anchor": "organic", "accent": "terracotta",
+  "slug": "tappezzeria-bertelli-firenze", "lang": "it",
+  "business_name": "Tappezzeria Bertelli", "city": "Firenze",
+  "eyebrow": "Tappezzeria artigiana in Via degli Artisti",
+  "niche": "tailor",
+  "tagline": "Tende e divani su misura a Firenze",
+  "intro": "Lavorazioni artigianali per la casa e il lavoro: tende, imbottiti e coperture da esterno, con sopralluogo gratuito.",
+  "highlights": ["Sopralluogo gratuito", "Su misura", "Ritiro e consegna a domicilio"],
+  "services_title": "Cosa realizziamo",
+  "services": [
+    {"title": "Tende da interni", "text": "Confezionate con rifiniture e montature scelte insieme a voi."},
+    {"title": "Divani, poltrone e sedie", "text": "Rivestimento e riparazione di divani, poltrone, pouf, sedie e letti imbottiti."},
+    {"title": "Tende da sole e pergole", "text": "Tende, pergole, gazebo e ombrelloni, manuali o motorizzati, e sostituzione dei teli."},
+    {"title": "Zanzariere e tende tecniche", "text": "Installazione di nuovi impianti e riparazione di quelli esistenti."},
+    {"title": "Tessili su misura", "text": "Cuscini, coperte, trapunte, tovaglie e fodere cuciti in laboratorio."}
+  ],
+  "about": "La Tappezzeria Bertelli risale agli inizi del Novecento ed è stata tramandata di generazione in generazione. Oggi è Paolo, la terza generazione, a portare avanti il laboratorio.",
+  "about_points": ["Lavoro artigianale", "Trasporto e installazione", "Anche fuori provincia"],
+  "closing_title": "Avete un divano o una finestra da sistemare?",
+  "closing_text": "Chiamate lo 055 583995 per concordare un sopralluogo gratuito.",
+  "hours": [["Lunedì - Venerdì", "9:00 - 12:30, 15:00 - 19:00"]],
+  "address": "Via degli Artisti 43/R, 50132 Firenze",
+  "phone": "055 583995",
+  "email": "info@tappezzeriabertelli.it",
+  "revamp": true,
+  "current_url": "https://www.tappezzeriabertelli.it/"
+}

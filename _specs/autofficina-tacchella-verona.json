@@ -1,0 +1,27 @@
+{
+  "anchor": "swiss", "accent": "red",
+  "slug": "autofficina-tacchella-verona", "lang": "it",
+  "business_name": "Autofficina Tacchella", "city": "Verona",
+  "eyebrow": "Autofficina in Via Locchi",
+  "niche": "auto",
+  "tagline": "Meccanica ed elettrauto per ogni marca",
+  "intro": "Centro assistenza a Verona per riparazioni meccaniche ed elettroniche e per la preparazione alla revisione.",
+  "highlights": ["Tutte le marche", "Auto e scooter", "Via Locchi 14"],
+  "services_title": "I nostri servizi",
+  "services": [
+    {"title": "Tagliandi", "text": "Manutenzione periodica per auto di qualsiasi marca."},
+    {"title": "Revisioni", "text": "Preparazione e controlli per la revisione del veicolo."},
+    {"title": "Riparazioni meccaniche", "text": "Motore, freni, ammortizzatori, scarichi e cambio."},
+    {"title": "Elettrauto e batterie", "text": "Impianto elettrico, elettronica di bordo e servizio batterie."},
+    {"title": "Scooter", "text": "Riparazioni anche per gli scooter."}
+  ],
+  "about": "Autofficina Tacchella & C. è un centro assistenza di Verona per interventi meccanici ed elettronici su veicoli di qualsiasi marca.",
+  "about_points": ["Meccanica ed elettronica", "Messa a punto del motore", "Freni e ammortizzatori"],
+  "closing_title": "La vostra auto ha bisogno di un controllo?",
+  "closing_text": "Chiamate lo 045 8340692.",
+  "address": "Via Locchi 14, 37121 Verona",
+  "phone": "045 8340692",
+  "email": "info@autofficinatacchella.com",
+  "revamp": true,
+  "current_url": "https://autofficinatacchella.com/"
+}

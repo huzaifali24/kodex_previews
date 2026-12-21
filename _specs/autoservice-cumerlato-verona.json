@@ -1,0 +1,28 @@
+{
+  "anchor": "industrial", "accent": "lime",
+  "slug": "autoservice-cumerlato-verona", "lang": "it",
+  "business_name": "Autoservice Cumerlato", "city": "Verona",
+  "eyebrow": "Autofficina in Strada Bresciana",
+  "niche": "auto",
+  "tagline": "Officina, gomme ed elettrauto a Verona",
+  "intro": "Loris Cumerlato e i figli Michele e Manuel seguono la vostra auto: meccanica, pneumatici, impianti elettrici ed elettronica.",
+  "highlights": ["Meccanica", "Gommista", "Impianti GPL"],
+  "services_title": "Cosa facciamo",
+  "services": [
+    {"title": "Officina meccanica", "text": "Manutenzione e riparazione dell'auto, compresa la sostituzione del piantone sterzo."},
+    {"title": "Gommista", "text": "Servizio pneumatici per la vostra vettura."},
+    {"title": "Elettrauto ed elettronica", "text": "Riparazioni elettriche, riparazioni elettroniche e servosterzo elettrico."},
+    {"title": "Centraline motore", "text": "Programmazione delle centraline elettroniche."},
+    {"title": "Impianti GPL", "text": "Interventi sugli impianti a GPL."},
+    {"title": "Antifurti e ganci traino", "text": "Installazione di antifurti, sistemi satellitari e ganci traino."}
+  ],
+  "about": "Autoservice è l'officina di Loris Cumerlato, che la porta avanti con i figli Michele e Manuel. Negli anni si è specializzata in diversi campi, dalla meccanica all'elettronica.",
+  "about_points": ["Conduzione familiare", "Meccanica ed elettronica", "Pneumatici"],
+  "closing_title": "Volete prendere un appuntamento?",
+  "closing_text": "Chiamate lo 045 8510883.",
+  "address": "Strada Bresciana 73, 37139 Verona",
+  "phone": "045 8510883",
+  "email": "cumerlato.loris@tiscali.it",
+  "revamp": true,
+  "current_url": "https://autoservicecumerlato.it/"
+}
