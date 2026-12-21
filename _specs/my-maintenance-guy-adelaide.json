@@ -1,0 +1,31 @@
+{
+ "anchor": "industrial",
+ "accent": "lime",
+ "slug": "my-maintenance-guy-adelaide",
+ "lang": "en",
+ "business_name": "My Maintenance Guy",
+ "city": "Adelaide",
+ "niche": "painting",
+ "eyebrow": "Home maintenance · Adelaide, SA",
+ "tagline": "Home maintenance and repairs across Adelaide",
+ "intro": "Carpentry, painting, outdoor work and garden care for Adelaide homes, all from one number.",
+ "highlights": ["Carpentry", "Painting", "Outdoor work", "Garden care"],
+ "services_title": "Jobs we take on",
+ "services_intro": "Call or email to describe the job.",
+ "services": [
+  {"title": "Carpentry", "text": "Security doors, pergolas, fence repairs and gyprock repairs."},
+  {"title": "Painting", "text": "Painting for the inside and outside of your home."},
+  {"title": "Outdoor work", "text": "Pressure washing, gutter and solar panel cleaning, paving, concreting and artificial grass."},
+  {"title": "Building and maintenance", "text": "Light fittings, CCTV and alarms, and air conditioning."},
+  {"title": "Garden care", "text": "Lawn mowing, tree pruning, weed spraying and rubbish removal."}
+ ],
+ "about_title": "About",
+ "about": "My Maintenance Guy is a home maintenance service in Adelaide. One call covers carpentry, painting, outdoor jobs and garden care, so you do not need a different contact for each task.",
+ "about_points": ["Adelaide, SA", "One number for many jobs"],
+ "closing_title": "Describe your job",
+ "closing_text": "Call or send an email with what needs doing.",
+ "address": "Adelaide, South Australia",
+ "phone": "0490 410 096",
+ "email": "mymaintenanceguy1@gmail.com",
+ "map_query": "Adelaide SA"
+}

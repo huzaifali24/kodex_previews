@@ -1,0 +1,29 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "cottage-clean-moss-vale",
+ "lang": "en",
+ "business_name": "Cottage Clean",
+ "city": "Moss Vale",
+ "niche": "domestic cleaning",
+ "eyebrow": "Cleaning · Moss Vale, NSW",
+ "tagline": "Holiday cottage and home cleaning in Moss Vale",
+ "intro": "Cleaning for holiday cottages, bed and breakfasts and family homes in the Southern Highlands.",
+ "highlights": ["Holiday cottages", "Bed and breakfasts", "End of lease", "References available"],
+ "services_title": "Services",
+ "services_intro": "Call or email to talk about what you need cleaned.",
+ "services": [
+  {"title": "Holiday cottage cleaning", "text": "Turnover cleans for holiday cottages and bed and breakfasts."},
+  {"title": "Regular home cleaning", "text": "A regular clean for your home, with references available."},
+  {"title": "End of lease cleaning", "text": "A thorough clean when you move out."}
+ ],
+ "about_title": "About",
+ "about": "Cottage Clean is based in Moss Vale and cleans holiday cottages, bed and breakfasts and homes. Gida Darling is the contact, and references are available for regular home cleaning.",
+ "about_points": ["Based in Moss Vale", "References available"],
+ "closing_title": "Book a clean",
+ "closing_text": "Call or send an email to arrange a clean.",
+ "address": "Moss Vale, NSW 2577",
+ "phone": "0409 240 553",
+ "email": "gidadarling@gmail.com",
+ "map_query": "Moss Vale NSW 2577"
+}

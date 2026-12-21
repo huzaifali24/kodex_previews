@@ -1,0 +1,30 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "sunny-days-lawn-services-maryland",
+ "lang": "en",
+ "business_name": "Sunny Days Lawn Services",
+ "city": "Maryland",
+ "niche": "garden",
+ "eyebrow": "Lawn mowing and gardening · Maryland, NSW",
+ "tagline": "Lawn mowing and gardening around Maryland",
+ "intro": "Lawn care and gardening for homes and businesses in the Newcastle and Lake Macquarie area, with free quotes.",
+ "highlights": ["Open 7 days", "Free quotes", "Homes and businesses"],
+ "services_title": "What we do",
+ "services_intro": "Call or email for a free quote.",
+ "services": [
+  {"title": "Lawn mowing", "text": "Regular mowing for residential and commercial properties."},
+  {"title": "Gardening", "text": "General garden care to keep your property looking tidy."},
+  {"title": "Custom lawn care", "text": "Tell us what your lawn needs and we will work out a plan."},
+  {"title": "Free quotes", "text": "A quote before any work starts, at no cost."}
+ ],
+ "about_title": "About",
+ "about": "Sunny Days Lawn Services looks after lawns and gardens for residential and commercial clients around Maryland, Newcastle and Lake Macquarie. It is open seven days, so you can book a time that suits you.",
+ "about_points": ["Residential and commercial", "Open 7 days", "Free quotes"],
+ "closing_title": "Get a free quote",
+ "closing_text": "Call or send an email and tell us about your lawn.",
+ "address": "Maryland, NSW 2287",
+ "phone": "0424 108 161",
+ "email": "sunnylawns98@gmail.com",
+ "map_query": "Maryland NSW 2287"
+}
