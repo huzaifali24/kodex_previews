@@ -1,0 +1,25 @@
+{
+ "anchor": "organic", "accent": "moss", "slug": "the-groomery-gloucester", "lang": "en",
+ "business_name": "The Groomery", "city": "Gloucester", "niche": "dog grooming",
+ "eyebrow": "Dog grooming salon · Coney Hill, Gloucester",
+ "tagline": "Dog grooming in Coney Hill, Gloucester",
+ "intro": "A dog grooming salon on Stanway Road for all breeds, sizes and styles, with collection and drop-off available.",
+ "highlights": ["All breeds and sizes", "Collection and drop-off", "Certified groomer"],
+ "services_title": "What we offer",
+ "services_intro": "Call to ask about prices and book a visit.",
+ "services": [
+  {"title": "Dog grooming", "text": "Grooming for every breed, size and style."},
+  {"title": "Collection and drop-off", "text": "Ask by phone and we can collect your dog and bring them home."},
+  {"title": "Out of hours", "text": "Times outside normal opening hours can be arranged on request."}
+ ],
+ "about_title": "Your local grooming salon",
+ "about": "The Groomery is a dog grooming salon with a certified dog groomer, based at 1A Stanway Road in Coney Hill. Dogs come from Gloucester, Cheltenham and Stroud.",
+ "about_points": ["Gloucester", "Cheltenham", "Stroud"],
+ "closing_title": "Book a groom",
+ "closing_text": "Call or email with your dog's breed and size.",
+ "hours": [["Monday to Friday", "9:00 to 17:00"], ["Outside these hours", "On request"]],
+ "address": "1A Stanway Road, Coney Hill, Gloucester",
+ "phone": "07934 753288",
+ "email": "thegroomerygloucester@gmail.com",
+ "map_query": "The Groomery, 1A Stanway Road, Coney Hill, Gloucester"
+}

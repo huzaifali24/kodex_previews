@@ -1,0 +1,26 @@
+{
+ "anchor": "industrial", "accent": "amber", "slug": "the-town-barber-falmouth", "lang": "en",
+ "business_name": "The Town Barber", "city": "Falmouth", "niche": "barber",
+ "eyebrow": "Barber shop · Killigrew Street, Falmouth",
+ "tagline": "Cuts, fades and beards on Killigrew Street",
+ "intro": "The Town Barber is a barber shop at 25 Killigrew Street, Falmouth, open Monday to Saturday.",
+ "highlights": ["Gents cuts", "Skin fades", "Beard trims", "Juniors and seniors"],
+ "services_title": "Services",
+ "services_intro": "Ask in the shop for current prices.",
+ "services": [
+  {"title": "Gents cut", "text": "A classic cut, finished the way you like it."},
+  {"title": "Skin fade", "text": "A close fade blended into the length on top."},
+  {"title": "Cut and beard", "text": "Haircut and beard trim in one visit."},
+  {"title": "Junior and senior cuts", "text": "Cuts for younger and older customers."},
+  {"title": "Clipper cut and flat top", "text": "Grade 1 to 3 clipper cuts, flat tops and patterns on request."}
+ ],
+ "about_title": "Your barber in town",
+ "about": "You will find The Town Barber at 25 Killigrew Street in Falmouth. The shop opens early on Saturdays, from 8am.",
+ "about_points": ["25 Killigrew Street", "Saturdays from 8am", "Falmouth"],
+ "closing_title": "Drop in",
+ "closing_text": "Come to the shop on Killigrew Street, or email with a question.",
+ "hours": [["Monday to Thursday", "9:00 to 17:30"], ["Friday", "9:00 to 18:00"], ["Saturday", "8:00 to 14:00"], ["Sunday", "Closed"]],
+ "address": "25 Killigrew Street, Falmouth TR11 3PN",
+ "email": "townbarberfal@gmail.com",
+ "map_query": "The Town Barber, 25 Killigrew Street, Falmouth TR11 3PN"
+}
