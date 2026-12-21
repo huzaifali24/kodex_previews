@@ -1,0 +1,69 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "dough-and-joe-cresco",
+ "lang": "en",
+ "business_name": "Dough & Joe",
+ "city": "Cresco, IA",
+ "niche": "bakery",
+ "eyebrow": "Bakery and coffee house, Cresco",
+ "tagline": "Fresh doughnuts and coffee on Elm Street",
+ "intro": "A family-owned bakery and coffee house in downtown Cresco. Doughnuts, pastries, breads and cakes, with coffee and espresso drinks to go with them.",
+ "highlights": [
+  "Doughnuts",
+  "Breads and cakes",
+  "Espresso drinks",
+  "Family owned"
+ ],
+ "services_title": "From the counter",
+ "services": [
+  {
+   "title": "Doughnuts",
+   "text": "Raised doughnuts, doughnut holes and cream-filled long johns."
+  },
+  {
+   "title": "Cookies and pastries",
+   "text": "Cookies, pastries and muffins for the morning or the afternoon."
+  },
+  {
+   "title": "Breads and buns",
+   "text": "Fresh breads and buns to take home."
+  },
+  {
+   "title": "Cakes",
+   "text": "Cakes for birthdays and celebrations, including photo cakes."
+  },
+  {
+   "title": "Coffee",
+   "text": "Specialty coffees, espresso, chai and hot cider, plus whole bean coffee to go."
+  }
+ ],
+ "about_title": "About Dough & Joe",
+ "about": "Dough & Joe is a family-owned bakery and coffee house at 114 N Elm St in Cresco. Stop in for a doughnut and a cup of coffee, pick up bread for home, or call ahead about a cake.",
+ "closing_title": "Come in early",
+ "closing_text": "Call 563-547-2811 to ask about cakes and larger orders.",
+ "hours": [
+  [
+   "Tuesday to Saturday",
+   "Opens 7 AM"
+  ],
+  [
+   "Sunday and Monday",
+   "Closed"
+  ]
+ ],
+ "address": "114 N Elm St, Cresco, IA 52136",
+ "phone": "563-547-2811",
+ "email": "doughandjoe@iowatelecom.net",
+ "map_query": "Dough & Joe, 114 N Elm St, Cresco, IA 52136",
+ "photos": {
+  "hero": "bakery/1568254183919-78a4f43a2877-1600.jpg",
+  "about": "bakery/1517686469429-8bdb88b9f907-1600.jpg",
+  "closing": "bakery/1509440159596-0249088772ff-1600.jpg",
+  "gallery": [
+   "bakery/1711672284661-bd70e38f31b2-1600.jpg",
+   "bakery/1534432182912-63863115e106-1600.jpg",
+   "cafe/1453614512568-c4024d13c247-1600.jpg"
+  ]
+ }
+}

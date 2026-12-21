@@ -1,0 +1,59 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "grami-caffe-malverne",
+ "lang": "en",
+ "business_name": "GRAMI Caffé",
+ "city": "Malverne, NY",
+ "niche": "cafe",
+ "eyebrow": "22A Church Street, Malverne",
+ "tagline": "Greek pies, pastries and coffee in Malverne",
+ "intro": "A family-owned café on Church Street serving breakfast, lunch and dessert, with Greek, American and Italian favorites.",
+ "highlights": [
+  "Savory pies",
+  "Greek pastries",
+  "Freddo espresso",
+  "Family owned"
+ ],
+ "services_title": "On the menu",
+ "services": [
+  {
+   "title": "Savory pies",
+   "text": "Spinach, ham and cheese, and potato pies."
+  },
+  {
+   "title": "Greek sweets",
+   "text": "Galaktoboureko, ekmek kataifi and cheesecake baklava."
+  },
+  {
+   "title": "Bakery case",
+   "text": "Almond croissants and cookies."
+  },
+  {
+   "title": "Coffee",
+   "text": "Freddo espresso and cappuccino, frappé and iced biscolatto."
+  },
+  {
+   "title": "Greek yogurt",
+   "text": "Build your own Greek yogurt bowl."
+  }
+ ],
+ "about_title": "About GRAMI",
+ "about": "GRAMI Caffé is run by Monica and Andreas Theodoropoulos and opened in Malverne in June 2025. Sit down inside or outside, or pick up coffee and something sweet on your way.",
+ "closing_title": "Stop by Church Street",
+ "closing_text": "Call (516) 788-0385 to ask about what is in the case today.",
+ "address": "22A Church St, Malverne, NY 11565",
+ "phone": "(516) 788-0385",
+ "email": "gramicaffe@gmail.com",
+ "map_query": "GRAMI Caffe, 22A Church St, Malverne, NY 11565",
+ "photos": {
+  "hero": "cafe/1567880905822-56f8e06fe630-1600.jpg",
+  "about": "cafe/1728761390316-935ffeb3fbcc-1600.jpg",
+  "closing": "bakery/1583338917451-face2751d8d5-1600.jpg",
+  "gallery": [
+   "bakery/1568254183919-78a4f43a2877-1600.jpg",
+   "cafe/1453614512568-c4024d13c247-1600.jpg",
+   "bakery/1534432182912-63863115e106-1600.jpg"
+  ]
+ }
+}

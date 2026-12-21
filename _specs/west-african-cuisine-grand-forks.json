@@ -1,0 +1,62 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "west-african-cuisine-grand-forks",
+ "lang": "en",
+ "business_name": "West African Cuisine",
+ "city": "Grand Forks, ND",
+ "niche": "cafe",
+ "eyebrow": "Family-owned restaurant, Grand Forks",
+ "tagline": "Jollof, suya and fufu in Grand Forks",
+ "intro": "Home-style West African food, from jollof rice and suya skewers to soups served with fufu. Vegetarian options are available on request.",
+ "highlights": [
+  "Jollof rice",
+  "Suya skewers",
+  "Soups and fufu",
+  "Vegetarian on request"
+ ],
+ "services_title": "What we cook",
+ "services": [
+  {
+   "title": "Jollof rice",
+   "text": "Rice cooked in a spiced tomato base, a West African favorite."
+  },
+  {
+   "title": "Suya",
+   "text": "Grilled skewers with a bold spice blend."
+  },
+  {
+   "title": "Soups and fufu",
+   "text": "Egusi soup and palm butter soup, served with fufu."
+  },
+  {
+   "title": "Stews",
+   "text": "Peanut stew, cassava leaf and palava sauce with rice or fufu."
+  },
+  {
+   "title": "Attieke and couscous",
+   "text": "Lighter sides of cassava couscous and couscous."
+  },
+  {
+   "title": "Kala",
+   "text": "A sweet fried treat to finish."
+  }
+ ],
+ "about_title": "About the kitchen",
+ "about": "West African Cuisine is a family-owned restaurant in Grand Forks. If a dish is new to you, ask us about it and we will help you choose.",
+ "closing_title": "Hungry for something new?",
+ "closing_text": "Call (701) 213-8699 to ask about today's dishes.",
+ "phone": "(701) 213-8699",
+ "email": "westafricancuisine2020@gmail.com",
+ "map_query": "West African Cuisine, Grand Forks, ND",
+ "photos": {
+  "hero": "cafe/1538333581680-29dd4752ddf2-1600.jpg",
+  "about": "cafe/1728761390316-935ffeb3fbcc-1600.jpg",
+  "closing": "cafe/1770739538932-433941c1267e-1600.jpg",
+  "gallery": [
+   "cafe/1780039584176-399d8676f9c8-1600.jpg",
+   "cafe/1511081692775-05d0f180a065-1600.jpg",
+   "cafe/1770739539412-d9e1021429cf-1600.jpg"
+  ]
+ }
+}
