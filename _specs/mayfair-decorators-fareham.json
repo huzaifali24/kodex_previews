@@ -1,0 +1,56 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "mayfair-decorators-fareham",
+ "lang": "en",
+ "business_name": "Mayfair Decorators",
+ "city": "Fareham",
+ "niche": "painting",
+ "eyebrow": "Painter and decorator · Fareham",
+ "tagline": "Painting and decorating in Fareham",
+ "intro": "Interior and exterior painting, wallpapering and timber restoration, with a free quote.",
+ "highlights": [
+  "Free quotes",
+  "25 years' experience",
+  "Checkatrade member",
+  "Interior and exterior"
+ ],
+ "services_title": "Services",
+ "services_intro": "Other jobs are available on request.",
+ "services": [
+  {
+   "title": "Interior painting",
+   "text": "Walls, ceilings and woodwork finished cleanly, room by room."
+  },
+  {
+   "title": "Exterior painting",
+   "text": "Outside paintwork for doors, frames and fascias."
+  },
+  {
+   "title": "Wallpapering",
+   "text": "Hanging and papering for feature walls or whole rooms."
+  },
+  {
+   "title": "Timber resin repairs and restoration",
+   "text": "Damaged timber repaired and restored before painting."
+  },
+  {
+   "title": "Door and window stripping",
+   "text": "Old paint stripped from wooden doors and windows, then repainted."
+  }
+ ],
+ "about_title": "Decorating from Fareham",
+ "about": "Mayfair Decorators is run by William, who has 25 years of experience in the trade. The aim is a friendly, reliable and efficient service, and he is a Checkatrade member.",
+ "about_points": [
+  "25 years' experience",
+  "Checkatrade member",
+  "Free quote",
+  "Based in Fareham"
+ ],
+ "closing_title": "Get a free quote",
+ "closing_text": "Call or email with a short description of the job.",
+ "phone": "07722 265824",
+ "email": "mayfairdecorators@live.co.uk",
+ "address": "8 Solent View, Fareham PO16 8HE",
+ "map_query": "8 Solent View, Fareham PO16 8HE"
+}

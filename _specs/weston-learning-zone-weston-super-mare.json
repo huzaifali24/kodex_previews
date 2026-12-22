@@ -1,0 +1,50 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "weston-learning-zone-weston-super-mare",
+ "lang": "en",
+ "business_name": "Weston Learning Zone",
+ "city": "Weston-super-Mare",
+ "niche": "tutoring",
+ "eyebrow": "Tuition · Weston-super-Mare",
+ "tagline": "Maths, English and science tuition",
+ "intro": "One-to-one and small group lessons with a qualified teacher, up to GCSE level.",
+ "highlights": [
+  "One-to-one",
+  "Small groups",
+  "Up to GCSE",
+  "Home education courses"
+ ],
+ "services_title": "Lessons",
+ "services_intro": "Individual slots are currently full, and a wait list is open.",
+ "services": [
+  {
+   "title": "One-to-one tuition",
+   "text": "Individual lessons in maths, English and science, up to GCSE.",
+   "price": "£30 per hour"
+  },
+  {
+   "title": "Small group lessons",
+   "text": "Group lessons with a qualified teacher.",
+   "price": "£5 per person per hour"
+  },
+  {
+   "title": "Home education courses",
+   "text": "Group courses in English and maths for home-educated learners, at KS2 and GCSE."
+  }
+ ],
+ "about_title": "Lessons with a qualified teacher",
+ "about": "Weston Learning Zone offers tuition for children and young people in Weston-super-Mare, led by a qualified teacher. Lessons cover maths, English and science, and there are courses for home-educated learners.",
+ "about_points": [
+  "Qualified teacher",
+  "Maths, English and science",
+  "Weston-super-Mare",
+  "Wait list open"
+ ],
+ "closing_title": "Join the wait list",
+ "closing_text": "Email or call to ask about a place.",
+ "address": "27 Whitecross Road, Weston-super-Mare",
+ "phone": "07761 042567",
+ "email": "weston.learning.zone@gmail.com",
+ "map_query": "27 Whitecross Road, Weston-super-Mare"
+}

@@ -1,0 +1,80 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "luxury-hair-by-lisa-turner-liverpool",
+ "lang": "en",
+ "business_name": "Luxury Hair By Lisa Turner",
+ "city": "Garston, Liverpool",
+ "niche": "salon",
+ "eyebrow": "Hair salon · Garston, Liverpool",
+ "tagline": "One-to-one hair care in Garston",
+ "intro": "A small hair salon on Seddon Road, with a speciality in natural curly hair.",
+ "highlights": [
+  "Curly cutting",
+  "Colour",
+  "Blow dries",
+  "Children's cuts"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "All prices are starting prices.",
+ "services": [
+  {
+   "title": "Cutting",
+   "text": "Dry cut from £20, or cut and blow dry from £38.",
+   "price": "from £20"
+  },
+  {
+   "title": "Curly cutting",
+   "text": "Curly cut and diffuse dry from £68 for new clients, £58 for regulars.",
+   "price": "from £58"
+  },
+  {
+   "title": "Colour",
+   "text": "Roots from £65, full head colour from £75, highlights and balayage on request.",
+   "price": "from £65"
+  },
+  {
+   "title": "Styling",
+   "text": "Blow dry from £28.50, and hair up from £38.",
+   "price": "from £28.50"
+  },
+  {
+   "title": "Children's cuts",
+   "text": "Dry cut from £12 for 15 minutes.",
+   "price": "from £12"
+  },
+  {
+   "title": "Perms and smoothing",
+   "text": "Perm from £105, and smoothing treatments by quotation.",
+   "price": "from £105"
+  }
+ ],
+ "about_title": "A small salon, one chair at a time",
+ "about": "Luxury Hair By Lisa Turner is at 4 Seddon Road in Garston. Lisa has over 22 years of hairdressing and barbering experience and specialises in natural curly hair. Appointments are recommended, and a 50% booking fee secures your slot.",
+ "about_points": [
+  "4 Seddon Road, Garston",
+  "Curly hair speciality",
+  "22 years' experience",
+  "Appointments recommended"
+ ],
+ "closing_title": "Book your appointment",
+ "closing_text": "Call the salon during opening hours. Opening days can vary around staff holidays.",
+ "hours": [
+  [
+   "Thursday",
+   "10:00 to 17:00"
+  ],
+  [
+   "Friday",
+   "10:00 to 18:00"
+  ],
+  [
+   "Saturday",
+   "9:30 to 15:00"
+  ]
+ ],
+ "address": "4 Seddon Road, Garston, Liverpool L19 2LJ",
+ "phone": "0151 427 9858",
+ "email": "luxuryhairbylisaturner@hotmail.com",
+ "map_query": "4 Seddon Road, Garston, Liverpool L19 2LJ"
+}
