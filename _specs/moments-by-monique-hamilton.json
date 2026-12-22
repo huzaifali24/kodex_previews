@@ -1,0 +1,18 @@
+{
+ "anchor":"swiss","accent":"red","slug":"moments-by-monique-hamilton","lang":"en",
+ "business_name":"Moments by Monique","city":"Hamilton","niche":"photography",
+ "eyebrow":"Street and fine art photography, Hamilton",
+ "tagline":"Humanist street photography from Hamilton",
+ "intro":"Moments by Monique is the work of Monique Campbell, a Hamilton street and fine art photographer. See the work, book a talk or a photo walk, or ask about a framed print.",
+ "services":[
+  {"title":"Framed photos and prints","text":"Framed photographs and prints of street and fine art images."},
+  {"title":"Camera club talks","text":"Talks on street photography for camera clubs across Canada."},
+  {"title":"Photo walks","text":"Guided photo walks for anyone who wants to see the street differently."}
+ ],
+ "about_title":"About Moments by Monique",
+ "about":"Monique Campbell is a Hamilton-based humanist street and fine art photographer. She gives camera club talks across Canada, leads photo walks and sells framed photos and prints.",
+ "about_points":["Hamilton, Ontario","Street and fine art","Talks, walks and prints"],
+ "closing_title":"Get in touch",
+ "closing_text":"Email Monique about a talk, a photo walk or a print.",
+ "phone":"905-745-4569","email":"moments.by.moniquecampbell@gmail.com"
+}

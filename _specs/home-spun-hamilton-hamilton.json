@@ -1,0 +1,18 @@
+{
+ "anchor":"lofi","accent":"riso","slug":"home-spun-hamilton-hamilton","lang":"en",
+ "business_name":"Home Spun Hamilton","city":"Hamilton","niche":"tailor",
+ "eyebrow":"Handmade at home in Hamilton",
+ "tagline":"Sewn and crafted by hand in Hamilton",
+ "intro":"Home Spun Hamilton makes sewn and crafted creations at home, every item by one pair of hands. Message to ask about what is available.",
+ "services":[
+  {"title":"Handmade sewn goods","text":"Items sewn and crafted by the owner at home in Hamilton."},
+  {"title":"Made with care","text":"Every item is made with love and care, to share with the people you give it to."},
+  {"title":"Ask about an item","text":"Get in touch by email, Facebook or Instagram to ask what is available."}
+ ],
+ "about_title":"A self-run Hamilton maker",
+ "about":"Home Spun Hamilton is a self-run business. The owner crafts every item at home in Hamilton, with the aim of sharing love and care through sewn and crafted creations.",
+ "about_points":["Made at home","Hamilton, Ontario","Sewn and crafted by hand"],
+ "closing_title":"Say hello",
+ "closing_text":"Email to ask about a creation or what is in stock.",
+ "email":"homespun_hamilton@yahoo.com"
+}

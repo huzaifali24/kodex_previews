@@ -1,0 +1,19 @@
+{
+ "anchor":"industrial","accent":"amber","slug":"wilson-made-ontario","lang":"en",
+ "business_name":"Wilson Made","city":"Ontario","niche":"woodwork",
+ "eyebrow":"Custom woodwork",
+ "tagline":"Custom woodwork, made to order",
+ "intro":"Wilson Made builds custom woodwork: furniture, children's toys, vendor displays, home decor and more. Email to talk about what you need.",
+ "services":[
+  {"title":"Furniture","text":"Custom furniture made to suit your space."},
+  {"title":"Children's toys","text":"Wooden toys made by hand."},
+  {"title":"Vendor displays","text":"Displays for markets and craft shows."},
+  {"title":"Home decor","text":"Wooden pieces for around the house, and more on request."}
+ ],
+ "about_title":"About Wilson Made",
+ "about":"Wilson Made is a woman-led custom woodwork business, listed in the YWCA Hamilton women-led business directory. It makes furniture, children's toys, vendor displays, home decor and more.",
+ "about_points":["Custom made","Furniture and toys","Vendor displays and decor"],
+ "closing_title":"Start a project",
+ "closing_text":"Email with what you have in mind.",
+ "email":"awilsonmade@outlook.com"
+}
