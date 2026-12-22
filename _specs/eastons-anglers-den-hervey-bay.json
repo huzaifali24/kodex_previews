@@ -1,0 +1,30 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "eastons-anglers-den-hervey-bay",
+ "lang": "en",
+ "business_name": "Eastons' Anglers Den",
+ "city": "Hervey Bay",
+ "niche": "generic",
+ "eyebrow": "Bait and tackle · Hervey Bay, QLD",
+ "tagline": "Bait and tackle, open every day of the year",
+ "intro": "Your local bait and tackle shop on Pier Street, Hervey Bay, open from 6am seven days a week.",
+ "highlights": ["Open 365 days", "From 6am", "Pier Street"],
+ "services_title": "In store",
+ "services_intro": "Call in or phone ahead before you head out.",
+ "services": [
+  {"title": "Bait", "text": "Bait for your next session on the water."},
+  {"title": "Tackle", "text": "Tackle to get you rigged and fishing."},
+  {"title": "Open every day", "text": "Open Monday to Sunday, 6am to 5pm, all year."}
+ ],
+ "about_title": "About",
+ "about": "Eastons' Anglers Den is a bait and tackle shop in Hervey Bay under new owners. It opens at 6am, seven days a week, so you can stop in before first light.",
+ "about_points": ["Bait and tackle", "Open 6am to 5pm", "365 days a year"],
+ "closing_title": "Visit the shop",
+ "closing_text": "Come in or give us a call.",
+ "hours": [["Monday to Sunday", "6am to 5pm"]],
+ "address": "Shop 6, 15 Pier Street, Hervey Bay QLD 4655",
+ "phone": "0478 814 268",
+ "email": "eastons.anglers.den@gmail.com",
+ "map_query": "15 Pier Street Hervey Bay QLD 4655"
+}

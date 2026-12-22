@@ -1,0 +1,32 @@
+{
+ "anchor": "organic",
+ "accent": "sage",
+ "slug": "on-the-table-therapies-atherton",
+ "lang": "en",
+ "business_name": "On The Table Therapies",
+ "city": "Atherton",
+ "niche": "physio",
+ "eyebrow": "Bodywork and movement therapy · Atherton, QLD",
+ "tagline": "Hands-on bodywork and movement in Atherton",
+ "intro": "Remedial massage, Bowen therapy, structural integration and somatic movement sessions, with decades of experience behind each treatment.",
+ "highlights": ["Remedial massage", "Bowen therapy", "Structural integration", "Somatic movement"],
+ "services_title": "Treatments",
+ "services_intro": "Call to book an appointment.",
+ "services": [
+  {"title": "Remedial massage", "text": "Soft tissue work for chronic and acute muscle and joint complaints, and for keeping tissue supple."},
+  {"title": "Bowen therapy", "text": "Light, gentle movements over the skin to help balance the body and ease common musculoskeletal problems."},
+  {"title": "Structural integration", "text": "Bodywork for long-standing issues linked to alignment, movement and tight connective tissue."},
+  {"title": "Structural bodywork", "text": "A hands-on approach to how the body holds and moves itself."},
+  {"title": "Clinical somatics and dance-movement therapy", "text": "Expressive movement and somatic routines to support pain management and emotional wellbeing."}
+ ],
+ "about_title": "About",
+ "about": "On The Table Therapies is run by Christie, who has practised remedial massage since 1994. She is a certified Anatomy Trains Structural Integration practitioner and a Bowtech-trained Bowen therapist, working from Pink Street in Atherton.",
+ "about_points": ["Remedial massage since 1994", "Certified structural integration practitioner", "Bowtech-trained Bowen therapist"],
+ "closing_title": "Book a session",
+ "closing_text": "Call or email to make an appointment.",
+ "hours": [["Monday", "Closed"], ["Tuesday to Thursday", "9:30am to 5pm"], ["Friday", "9:30am to 12:30pm"], ["Saturday and Sunday", "Closed"]],
+ "address": "25 Pink Street, Atherton QLD 4883",
+ "phone": "0459 547 681",
+ "email": "christietonks@hotmail.com",
+ "map_query": "25 Pink Street Atherton QLD 4883"
+}

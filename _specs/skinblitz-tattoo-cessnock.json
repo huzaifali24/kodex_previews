@@ -1,0 +1,31 @@
+{
+ "anchor": "industrial",
+ "accent": "red",
+ "slug": "skinblitz-tattoo-cessnock",
+ "lang": "en",
+ "business_name": "Skinblitz Tattoo",
+ "city": "Cessnock",
+ "niche": "generic",
+ "eyebrow": "Tattoo, piercing and laser removal · Cessnock, NSW",
+ "tagline": "Tattoos in every style, Cessnock",
+ "intro": "Tattooing, cover-ups, body piercing and laser tattoo removal on Vincent Street in the Hunter Valley. Walk-ins welcome.",
+ "highlights": ["Walk-ins welcome", "Tuesday to Saturday", "18+ with photo ID"],
+ "services_title": "What we do",
+ "services_intro": "Contact your artist directly to book.",
+ "services": [
+  {"title": "Tattooing", "text": "Japanese bodysuits, traditional, realism, geometric, dotwork, minimalist and lettering.", "price": "From $100"},
+  {"title": "Cover-ups", "text": "Rework an old tattoo into something you like."},
+  {"title": "Body piercing", "text": "Professional piercing.", "price": "From $50"},
+  {"title": "Laser tattoo removal", "text": "Fade or remove tattoos you no longer want.", "price": "From $80"}
+ ],
+ "about_title": "About",
+ "about": "Skinblitz Tattoo is a Cessnock studio led by owner and tattooist Jim Matthews, with a team of artists working across many styles. Deposits secure bookings, valid photo ID is required, and customers must be 18 or over.",
+ "about_points": ["Walk-ins accepted", "Hourly rates $150 to $170", "Afterpay with selected artists"],
+ "closing_title": "Book your tattoo",
+ "closing_text": "Call ahead if you are travelling, or email to book.",
+ "hours": [["Tuesday to Saturday", "10am to 5pm"], ["Sunday and Monday", "By appointment"]],
+ "address": "174 Vincent Street, Cessnock NSW 2325",
+ "phone": "(02) 4991 6541",
+ "email": "skinblitz@outlook.com",
+ "map_query": "174 Vincent Street Cessnock NSW 2325"
+}
