@@ -1,0 +1,46 @@
+{
+  "anchor": "organic",
+  "accent": "clay",
+  "slug": "eatmore-home-baked-goods-sanborn",
+  "lang": "en",
+  "business_name": "Eatmore Home Baked Goods",
+  "city": "Sanborn, ND",
+  "niche": "bakery",
+  "tagline": "Hand-rolled date cookies and buttermilk donuts",
+  "intro": "A state-licensed home kitchen in Sanborn, North Dakota, baking date-filled cookies and buttermilk donuts, and putting up pickles and canned goods.",
+  "highlights": [
+    "Date-filled cookies",
+    "Buttermilk donuts",
+    "Canned goods",
+    "Pride of Dakota"
+  ],
+  "services_title": "What comes out of the kitchen",
+  "services": [
+    {
+      "title": "Date-filled cookies",
+      "text": "Hand-rolled cookies with a date filling."
+    },
+    {
+      "title": "Buttermilk donuts",
+      "text": "Donuts made with buttermilk, baked for markets and shows."
+    },
+    {
+      "title": "Pickles and dilly beans",
+      "text": "Canned pickles and dilly beans from the same home kitchen."
+    },
+    {
+      "title": "Sauerkraut and beet pickles",
+      "text": "More canned goods to round out a pantry or a gift basket."
+    },
+    {
+      "title": "Wholesale",
+      "text": "Listed as available for wholesale orders. Get in touch to ask."
+    }
+  ],
+  "about_title": "About Eatmore",
+  "about": "Carla and Cliff Diemert run Eatmore Home Baked Goods from a state-licensed home kitchen in Sanborn, North Dakota. You can find their products at the Valley City farmers market, at craft and trade shows around the state, and at Minn Dak Market. They are a Pride of Dakota member.",
+  "closing_title": "Ask about an order",
+  "closing_text": "Call 701-840-3224 or email cdiemert@ictc.com to ask about cookies, donuts or canned goods.",
+  "phone": "701-840-3224",
+  "email": "cdiemert@ictc.com"
+}

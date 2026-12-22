@@ -1,0 +1,42 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "susie-qs-craft-emporium-mandan",
+  "lang": "en",
+  "business_name": "Susie Q's Craft Emporium",
+  "city": "Mandan, ND",
+  "niche": "generic",
+  "tagline": "North Dakota-made gifts on Main Street, Mandan",
+  "intro": "Susie Q's CE and the Dakota Store, at 411 West Main Street in Mandan, stocks products from North Dakota makers.",
+  "highlights": [
+    "Dakota Store",
+    "Pride of Dakota",
+    "Main Street, Mandan"
+  ],
+  "services_title": "On the shelves",
+  "services": [
+    {
+      "title": "Soap, bath and gifts",
+      "text": "Soap, spa and bath products and gifts from North Dakota makers such as Billie's Soap & Spa Products and Punky's Bath & Gift Shop."
+    },
+    {
+      "title": "Coffee and food",
+      "text": "Local food and drink, including Coal Country Coffee and Dakota Don's Artisan Waffles."
+    },
+    {
+      "title": "Handmade and crafts",
+      "text": "Handmade items from makers such as HayThere Designs and T's Tangles."
+    },
+    {
+      "title": "Pride of Dakota products",
+      "text": "Products from 16 Pride of Dakota companies in all."
+    }
+  ],
+  "about_title": "About Susie Q's",
+  "about": "Susie Q's CE and the Dakota Store is a retailer at 411 West Main Street in Mandan, North Dakota, run by Sue Hoffman. It sells products from Pride of Dakota companies, the state's program for North Dakota-made goods.",
+  "closing_title": "Visit or get in touch",
+  "closing_text": "Find us at 411 West Main Street, Mandan, call (701) 751-0568 or email susieqscraftemporium@gmail.com.",
+  "address": "411 West Main Street, Mandan, ND 58554",
+  "phone": "(701) 751-0568",
+  "email": "susieqscraftemporium@gmail.com"
+}

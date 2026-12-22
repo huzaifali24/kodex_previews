@@ -1,0 +1,38 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "the-bake-shop-dickinson",
+  "lang": "en",
+  "business_name": "The Bake Shop",
+  "city": "Dickinson, ND",
+  "niche": "bakery",
+  "tagline": "Hand-crafted home baking in Dickinson",
+  "intro": "A home bakery in Dickinson, North Dakota, making decorated cookies and custom orders under North Dakota's Cottage Food Law.",
+  "highlights": [
+    "Decorated cookies",
+    "Custom orders",
+    "Cottage Food Law",
+    "Pride of Dakota"
+  ],
+  "services_title": "What's baked",
+  "services": [
+    {
+      "title": "Decorated sugar cookies",
+      "text": "Sugar cookies finished with royal icing."
+    },
+    {
+      "title": "Custom orders",
+      "text": "Tell us the occasion and we will quote your order."
+    },
+    {
+      "title": "Pickup and delivery",
+      "text": "Ask when you order about pickup or delivery."
+    }
+  ],
+  "about_title": "About The Bake Shop",
+  "about": "The Bake Shop is a hand-crafted in-home bakery in Dickinson, North Dakota. It started in 2023 under North Dakota's Cottage Food Law, built on a personal love of baking, with an eye on quality, craftsmanship and food safety. It is a Pride of Dakota member.",
+  "closing_title": "Start an order",
+  "closing_text": "Call 864-561-3562 or email thebakeshop701@yahoo.com to ask about cookies and custom orders. Cookies are usually ordered with about three days' notice.",
+  "phone": "864-561-3562",
+  "email": "thebakeshop701@yahoo.com"
+}

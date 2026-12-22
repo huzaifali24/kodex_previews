@@ -1,0 +1,37 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "baked-minot",
+  "lang": "en",
+  "business_name": "BAKED",
+  "city": "Minot, ND",
+  "niche": "bakery",
+  "tagline": "Fresh homemade treats from a Minot kitchen",
+  "intro": "A mother-daughter team baking fresh homemade treats at home in Minot, North Dakota, under North Dakota's cottage food law.",
+  "highlights": [
+    "Mother-daughter team",
+    "Homemade",
+    "Pride of Dakota"
+  ],
+  "services_title": "From the oven",
+  "services": [
+    {
+      "title": "Fresh homemade treats",
+      "text": "Baked at home and made to order. Ask what is coming out of the oven."
+    },
+    {
+      "title": "Baked for the community",
+      "text": "It began with baking for rummage sales and grew from loyal customers."
+    },
+    {
+      "title": "Order direct",
+      "text": "Call or email to ask about an order."
+    }
+  ],
+  "about_title": "About BAKED",
+  "about": "BAKED is a mother-daughter baking team in Minot, North Dakota. They started by baking for rummage sales, gained loyal customers and decided to make it a career. Everything is baked at home under North Dakota's cottage law, and they are a Pride of Dakota member.",
+  "closing_title": "Ask about an order",
+  "closing_text": "Call 701-421-0205 or email baked.in.the.nodak@gmail.com to ask about an order.",
+  "phone": "701-421-0205",
+  "email": "baked.in.the.nodak@gmail.com"
+}
