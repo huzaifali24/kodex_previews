@@ -1,0 +1,55 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "taba-giardini-borgomanero",
+  "lang": "it",
+  "business_name": "TABA Giardini",
+  "city": "Borgomanero",
+  "eyebrow": "Cura del verde a Borgomanero",
+  "niche": "garden",
+  "tagline": "Prati, siepi e irrigazione a Borgomanero",
+  "intro": "Realizzazione e manutenzione di prati e giardini, potature, aiuole, impianti di irrigazione e progetti per balconi e terrazzi.",
+  "highlights": [
+    "Prati e giardini",
+    "Potature",
+    "Irrigazione"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Prati",
+      "text": "Posa del prato, concimazione e taglio con raccolta o pacciamatura."
+    },
+    {
+      "title": "Potature",
+      "text": "Potatura di alberi, arbusti e piante da frutto."
+    },
+    {
+      "title": "Aiuole e giardini roccioso",
+      "text": "Aiuole, prati fioriti e giardini rocciosi."
+    },
+    {
+      "title": "Balconi, terrazzi e piante da interno",
+      "text": "Progetti di verde per balconi, terrazzi e interni."
+    },
+    {
+      "title": "Impianti di irrigazione",
+      "text": "Installazione, riparazione e manutenzione degli impianti."
+    },
+    {
+      "title": "Trattamenti biologici",
+      "text": "Cura delle malattie delle piante con trattamenti biologici."
+    }
+  ],
+  "about": "TABA Giardini ha sede in Via Piovino a Borgomanero. Offre preventivi per lavori singoli o piani annuali di manutenzione del giardino.",
+  "about_points": [
+    "Lavori singoli",
+    "Piani annuali",
+    "Preventivo su richiesta"
+  ],
+  "closing_title": "Chieda un preventivo",
+  "closing_text": "Chiami o scriva per un lavoro singolo o per la cura annuale del giardino.",
+  "address": "Via Piovino 5A, 28021 Borgomanero (NO)",
+  "phone": "347 076 9224",
+  "email": "tabagiardini@gmail.com"
+}

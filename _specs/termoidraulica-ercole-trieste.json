@@ -1,0 +1,61 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "termoidraulica-ercole-trieste",
+  "lang": "it",
+  "business_name": "Termoidraulica Ercole",
+  "city": "Trieste",
+  "eyebrow": "Termoidraulica a Trieste",
+  "niche": "electrical",
+  "tagline": "Caldaie, impianti e climatizzazione a Trieste",
+  "intro": "Installazione e manutenzione di impianti di riscaldamento e idraulici, caldaie a gas e a condensazione, climatizzazione e refrigerazione.",
+  "highlights": [
+    "Caldaie a gas e a condensazione",
+    "Climatizzazione",
+    "Controlli e collaudi"
+  ],
+  "services_title": "Cosa facciamo",
+  "services": [
+    {
+      "title": "Impianti di riscaldamento e idraulici",
+      "text": "Installazione e manutenzione di impianti termici e idraulici."
+    },
+    {
+      "title": "Caldaie a gas e a condensazione",
+      "text": "Installazione e assistenza di caldaie a gas e a condensazione."
+    },
+    {
+      "title": "Pulizia chimica",
+      "text": "Pulizia chimica di caldaie e impianti."
+    },
+    {
+      "title": "Ispezione delle canne fumarie",
+      "text": "Controllo della canna fumaria con videoispezione."
+    },
+    {
+      "title": "Prova di combustione",
+      "text": "Analisi della combustione della caldaia."
+    },
+    {
+      "title": "Climatizzazione e refrigerazione",
+      "text": "Impianti di aria condizionata e refrigerazione."
+    }
+  ],
+  "about": "Termoidraulica Ercole è un'impresa di impianti termici e idraulici con sede in Via Antonio Canova a Trieste. Per un intervento si fissa prima un appuntamento.",
+  "about_points": [
+    "Riscaldamento e idraulica",
+    "Caldaie e climatizzazione",
+    "Distribuzione del gas"
+  ],
+  "closing_title": "Serve un intervento?",
+  "closing_text": "Chiami o scriva per fissare un appuntamento.",
+  "hours": [
+    [
+      "Orari",
+      "Su appuntamento"
+    ]
+  ],
+  "address": "Via Antonio Canova 25/B, 34125 Trieste",
+  "phone": "040 3720324",
+  "email": "info@ercolesrls.it"
+}

@@ -1,0 +1,46 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "gm-fotostudio-viterbo",
+  "lang": "it",
+  "business_name": "GM Fotostudio",
+  "city": "Viterbo",
+  "eyebrow": "Fotostudio e copisteria a Viterbo",
+  "niche": "generic",
+  "tagline": "Foto, stampe e grafica a Viterbo",
+  "intro": "Studio fotografico, copisteria e grafica pubblicitaria a Viterbo, con ordini online e listino prezzi.",
+  "highlights": [
+    "Studio fotografico",
+    "Copisteria",
+    "Grafica pubblicitaria"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Studio fotografico",
+      "text": "Servizi fotografici in studio."
+    },
+    {
+      "title": "Copisteria",
+      "text": "Fotocopie e stampe."
+    },
+    {
+      "title": "Grafica pubblicitaria",
+      "text": "Progettazione grafica per la pubblicità."
+    },
+    {
+      "title": "Ordini online",
+      "text": "Ordini online e listino prezzi consultabile."
+    }
+  ],
+  "about": "GM Fotostudio è uno studio fotografico con copisteria e servizio di grafica pubblicitaria a Viterbo.",
+  "about_points": [
+    "Foto",
+    "Stampe",
+    "Grafica"
+  ],
+  "closing_title": "Un lavoro da stampare?",
+  "closing_text": "Chiami o scriva per il Suo ordine.",
+  "phone": "0761 092992",
+  "email": "gmfotostudiovt@gmail.com"
+}

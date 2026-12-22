@@ -1,0 +1,74 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "fvm-foto-mario-pianezza",
+  "lang": "it",
+  "business_name": "FVM - Foto Mario",
+  "city": "Pianezza",
+  "eyebrow": "Studio fotografico a Pianezza",
+  "niche": "generic",
+  "tagline": "Foto e video per matrimoni, eventi e aziende",
+  "intro": "Studio fotografico e produzioni video a Pianezza: cerimonie, eventi, fotografia pubblicitaria e riprese professionali.",
+  "highlights": [
+    "Matrimoni e cerimonie",
+    "Video professionali",
+    "Fotolibri e calendari"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Matrimoni e cerimonie",
+      "text": "Servizi fotografici per matrimoni, cerimonie ed eventi."
+    },
+    {
+      "title": "Fotografia pubblicitaria",
+      "text": "Foto e video per la comunicazione delle aziende."
+    },
+    {
+      "title": "Produzioni video",
+      "text": "Riprese e produzione video professionale."
+    },
+    {
+      "title": "Regia per dirette video",
+      "text": "Regia video per eventi in diretta."
+    },
+    {
+      "title": "Audio, video e luci",
+      "text": "Servizi audio, video e illuminazione per eventi."
+    },
+    {
+      "title": "Fotolibri e calendari",
+      "text": "Fotolibri e calendari personalizzati."
+    }
+  ],
+  "about": "FVM - Foto Mario è uno studio fotografico e di produzioni video in Via Amedeo Gioliti a Pianezza, in provincia di Torino.",
+  "about_points": [
+    "Foto e video",
+    "Eventi e cerimonie",
+    "Noleggio attrezzature"
+  ],
+  "closing_title": "Raccontiamo il Suo giorno",
+  "closing_text": "Chiami o passi in studio per parlare del Suo servizio.",
+  "hours": [
+    [
+      "Martedì - Venerdì",
+      "9:00-12:30, 15:00-19:00"
+    ],
+    [
+      "Sabato",
+      "9:00-12:30"
+    ]
+  ],
+  "address": "Via Amedeo Gioliti 2, 10044 Pianezza (TO)",
+  "phone": "011 967 4917",
+  "email": "fvm.sergio@gmail.com",
+  "photos": {
+    "hero": "generic/1768180316485-2c7306ab38ff-1600.jpg",
+    "about": "generic/1775293144429-2553147092b0-1600.jpg",
+    "closing": "generic/1768180316485-2c7306ab38ff-1600.jpg",
+    "gallery": [
+      "generic/1775293144429-2553147092b0-1600.jpg",
+      "generic/1786488219492-741dcdc78721-1600.jpg"
+    ]
+  }
+}

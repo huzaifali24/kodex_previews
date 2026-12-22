@@ -1,0 +1,54 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "green-garden-alessio-ponente-ligure",
+  "lang": "it",
+  "business_name": "Green Garden Alessio",
+  "city": "Ponente ligure",
+  "eyebrow": "Giardini e terrazze nel Ponente ligure",
+  "niche": "garden",
+  "tagline": "Giardini e terrazze curati, dal progetto alla manutenzione",
+  "intro": "Progettazione, realizzazione e cura di giardini e terrazze nel Ponente ligure e in Costa Azzurra.",
+  "highlights": [
+    "Progetto e realizzazione",
+    "Impianti di irrigazione",
+    "Potature e abbattimenti"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Progettazione di giardini e terrazze",
+      "text": "Ideazione e realizzazione di giardini, terrazze e paesaggi."
+    },
+    {
+      "title": "Impianti di irrigazione",
+      "text": "Installazione e gestione degli impianti di irrigazione."
+    },
+    {
+      "title": "Potature e abbattimenti",
+      "text": "Potatura di piante e abbattimento di alberi."
+    },
+    {
+      "title": "Trattamenti",
+      "text": "Trattamenti biologici e fitosanitari."
+    },
+    {
+      "title": "Illuminazione d'ambiente",
+      "text": "Impianti di illuminazione automatizzati per giardini e terrazze."
+    },
+    {
+      "title": "Orti e frutteti",
+      "text": "Cura di orti e frutteti."
+    }
+  ],
+  "about": "Green Garden Alessio si occupa di giardini e terrazze nel Ponente ligure e in Costa Azzurra: dalla progettazione alla cura quotidiana del verde.",
+  "about_points": [
+    "Giardini e terrazze",
+    "Irrigazione",
+    "Potature e trattamenti"
+  ],
+  "closing_title": "Un giardino da curare?",
+  "closing_text": "Chiami o scriva per parlare del Suo giardino.",
+  "phone": "348 329 2526",
+  "email": "greenderigarden@gmail.com"
+}
