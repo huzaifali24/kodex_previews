@@ -1,0 +1,46 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "hattie-ks-west-fargo",
+  "lang": "en",
+  "business_name": "Hattie K's",
+  "city": "West Fargo, ND",
+  "niche": "tailor",
+  "tagline": "Custom embroidered towels and handmade gifts",
+  "intro": "Custom embroidery on dish towels, tea towels and aprons, plus handmade cozies, burp cloths and more, from West Fargo, North Dakota.",
+  "highlights": [
+    "Custom embroidery",
+    "Handmade",
+    "Since 2021",
+    "Pride of Dakota"
+  ],
+  "services_title": "What's made",
+  "services": [
+    {
+      "title": "Custom embroidery",
+      "text": "Dish towels, tea towels and aprons embroidered to order."
+    },
+    {
+      "title": "Bowl, plate and pint cozies",
+      "text": "Handmade cozies for the kitchen and for gifts."
+    },
+    {
+      "title": "Burp cloths",
+      "text": "Handmade burp cloths for new babies."
+    },
+    {
+      "title": "Boo boo bags",
+      "text": "Small handmade bags for little bumps."
+    },
+    {
+      "title": "Jar openers",
+      "text": "Handmade jar openers for everyday use."
+    }
+  ],
+  "about_title": "About Hattie K's",
+  "about": "Hattie K's is a small sewing and embroidery business in West Fargo, North Dakota, in business since fall 2021. It makes custom embroidered kitchen linens and handmade items, and is a Pride of Dakota member.",
+  "closing_title": "Order something",
+  "closing_text": "Call 320-808-9548 or email hattieksewing@gmail.com to ask about a custom order.",
+  "phone": "320-808-9548",
+  "email": "hattieksewing@gmail.com"
+}

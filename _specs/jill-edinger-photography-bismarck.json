@@ -1,0 +1,55 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "jill-edinger-photography-bismarck",
+  "lang": "en",
+  "business_name": "Jill Edinger Photography",
+  "city": "Bismarck, ND",
+  "niche": "garden",
+  "tagline": "North Dakota nature photography, framed or printed",
+  "intro": "Wildlife and landscape photography from North Dakota and beyond, available as prints, framed pieces, metal prints, canvases, calendars and note cards.",
+  "highlights": [
+    "Wildlife",
+    "Landscapes",
+    "Wholesale available",
+    "Pride of Dakota"
+  ],
+  "services_title": "What's available",
+  "services": [
+    {
+      "title": "Printed photos",
+      "text": "North Dakota wildlife and landscape photographs printed to display."
+    },
+    {
+      "title": "Custom framed pieces",
+      "text": "Photographs framed and ready to hang."
+    },
+    {
+      "title": "Metal prints and canvases",
+      "text": "Large-format options for walls at home or in the office."
+    },
+    {
+      "title": "Calendars and note cards",
+      "text": "Smaller gifts that carry the same photography."
+    },
+    {
+      "title": "Wholesale",
+      "text": "Available for retailers; also sold at Sapphire Gallery locations."
+    }
+  ],
+  "about_title": "About Jill Edinger Photography",
+  "about": "Jill Edinger Photography is based in Bismarck, North Dakota, and focuses on nature: wildlife and landscapes across North Dakota and beyond. The work is sold as prints, framed pieces, metal prints, canvases, calendars and note cards, and is a Pride of Dakota member.",
+  "closing_title": "Ask about a print",
+  "closing_text": "Call 701-302-0234 or email jill.edinger@gmail.com to ask about prints, framing or wholesale.",
+  "phone": "701-302-0234",
+  "email": "jill.edinger@gmail.com",
+  "photos": {
+    "hero": "garden/1585320806297-9794b3e4eeae-1600.jpg",
+    "about": "garden/1558904541-efa843a96f01-1600.jpg",
+    "closing": "garden/1585320806297-9794b3e4eeae-1600.jpg",
+    "gallery": [
+      "garden/1558904541-efa843a96f01-1600.jpg",
+      "garden/1585320806297-9794b3e4eeae-1600.jpg"
+    ]
+  }
+}

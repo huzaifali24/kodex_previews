@@ -1,0 +1,47 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "sunshine-boutique-leonard",
+  "lang": "en",
+  "business_name": "Sunshine Boutique",
+  "city": "Leonard, ND",
+  "niche": "gift boutique",
+  "tagline": "Clothing, jewelry, decor and candles in Leonard",
+  "intro": "A boutique on Railroad Avenue in Leonard, North Dakota, with clothing, jewelry and home decor, plus handmade Sunshine Scents candles and wax melts.",
+  "highlights": [
+    "Clothing",
+    "Jewelry",
+    "Home decor",
+    "Handmade candles"
+  ],
+  "services_title": "In the shop",
+  "services": [
+    {
+      "title": "Clothing",
+      "text": "Boutique clothing to browse in the shop."
+    },
+    {
+      "title": "Jewelry",
+      "text": "Jewelry for everyday wear and for gifts."
+    },
+    {
+      "title": "Home decor",
+      "text": "Decor pieces for around the house."
+    },
+    {
+      "title": "Sunshine Scents candles",
+      "text": "Handmade candles, made by the shop."
+    },
+    {
+      "title": "Wax melts",
+      "text": "Handmade wax melts to match the candles."
+    }
+  ],
+  "about_title": "About Sunshine Boutique",
+  "about": "Sunshine Boutique is a shop at 101 Railroad Ave N in Leonard, North Dakota. It sells clothing, jewelry and home decor, makes its own candles and wax melts under the Sunshine Scents name, and is a Pride of Dakota member.",
+  "closing_title": "Get in touch",
+  "closing_text": "Call 701-866-4409 or email sunshineboutique701@yahoo.com to ask what's in the shop.",
+  "address": "101 Railroad Ave N, Leonard, ND 58052",
+  "phone": "701-866-4409",
+  "email": "sunshineboutique701@yahoo.com"
+}
