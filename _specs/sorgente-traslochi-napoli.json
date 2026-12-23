@@ -1,0 +1,53 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "sorgente-traslochi-napoli",
+  "lang": "it",
+  "business_name": "Sorgente Traslochi",
+  "city": "Napoli",
+  "eyebrow": "Traslochi a Napoli",
+  "niche": "generic",
+  "tagline": "Traslochi e trasporti a Napoli, con magazzino",
+  "intro": "Traslochi, trasporti, imballaggi e magazzino a Napoli, con montaggio e smontaggio degli elettrodomestici.",
+  "highlights": [
+    "Traslochi",
+    "Trasporti",
+    "Imballaggi",
+    "Magazzino"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Traslochi",
+      "text": "Traslochi per case e uffici a Napoli."
+    },
+    {
+      "title": "Trasporti",
+      "text": "Trasporto di mobili e merci."
+    },
+    {
+      "title": "Imballaggio e disimballaggio",
+      "text": "Imballaggio prima del trasloco e disimballaggio all'arrivo."
+    },
+    {
+      "title": "Magazzino",
+      "text": "Spazio di deposito per mobili e scatoloni."
+    },
+    {
+      "title": "Elettrodomestici",
+      "text": "Montaggio e smontaggio degli elettrodomestici."
+    }
+  ],
+  "about": "Sorgente Traslochi si occupa di traslochi, trasporti, imballaggi e magazzino a Napoli, in zona Cupa Vicinale dell'Arco.",
+  "about_points": [
+    "Traslochi",
+    "Trasporti",
+    "Imballaggi",
+    "Magazzino"
+  ],
+  "closing_title": "Deve traslocare?",
+  "closing_text": "Chiami o scriva per descrivere il Suo trasloco.",
+  "address": "Via Cupa Vicinale dell'Arco 72, 80144 Napoli",
+  "phone": "347 263 6504",
+  "email": "sorgentetraslochi@gmail.com"
+}

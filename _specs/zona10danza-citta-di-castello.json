@@ -1,0 +1,56 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "zona10danza-citta-di-castello",
+  "lang": "it",
+  "business_name": "ZONA10DANZA",
+  "city": "Città di Castello",
+  "eyebrow": "Scuola di danza a Città di Castello",
+  "niche": "dance",
+  "tagline": "Danza per bambini e adulti a Città di Castello",
+  "intro": "Danza classica, moderna, hip hop, Pilates e yoga a Città di Castello, dai 3 anni in su.",
+  "highlights": [
+    "Danza classica",
+    "Hip hop",
+    "Pilates",
+    "Dynamic Yoga"
+  ],
+  "services_title": "Corsi",
+  "services": [
+    {
+      "title": "Danza classica",
+      "text": "Propedeutica, pre-accademico e accademico, anche sulle punte."
+    },
+    {
+      "title": "Moderna e contemporanea",
+      "text": "Corsi di danza moderna e contemporanea."
+    },
+    {
+      "title": "Hip hop",
+      "text": "Corsi di hip hop."
+    },
+    {
+      "title": "Danza creativa 3-5 anni",
+      "text": "Un primo contatto con la danza per i più piccoli."
+    },
+    {
+      "title": "Danza adulti",
+      "text": "Corsi di danza per adulti."
+    },
+    {
+      "title": "Pilates e Dynamic Yoga",
+      "text": "Corsi di Pilates e di Dynamic Yoga."
+    }
+  ],
+  "about": "ZONA10DANZA è un'associazione sportiva dilettantistica di Città di Castello, affiliata CSEN e iscritta al CONI. Propone danza per tutte le età.",
+  "about_points": [
+    "Dai 3 anni",
+    "Danza e yoga",
+    "Segreteria sempre attiva"
+  ],
+  "closing_title": "Provi una lezione",
+  "closing_text": "Chiami o scriva alla segreteria per informazioni sui corsi.",
+  "address": "Via Achille Grandi 10H/G, 06012 Città di Castello (PG)",
+  "phone": "366 737 9810",
+  "email": "zona10danza@gmail.com"
+}

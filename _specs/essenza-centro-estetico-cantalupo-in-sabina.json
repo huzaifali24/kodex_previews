@@ -1,0 +1,58 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "essenza-centro-estetico-cantalupo-in-sabina",
+  "lang": "it",
+  "business_name": "Essenza Centro Estetico",
+  "city": "Cantalupo in Sabina",
+  "eyebrow": "Centro estetico a Cantalupo in Sabina",
+  "niche": "salon",
+  "tagline": "Cura della pelle e del corpo a Cantalupo in Sabina",
+  "intro": "Centro estetico a Cantalupo in Sabina, con trattamenti viso e corpo e prodotti Comfort Zone. Prenotazione online.",
+  "highlights": [
+    "Trattamenti viso",
+    "Trattamenti corpo",
+    "Prodotti Comfort Zone",
+    "Prenotazione online"
+  ],
+  "services_title": "Trattamenti",
+  "services": [
+    {
+      "title": "Trattamenti viso",
+      "text": "Detersione e cura della pelle del viso."
+    },
+    {
+      "title": "Trattamenti corpo",
+      "text": "Prodotti e trattamenti per la cura del corpo."
+    },
+    {
+      "title": "Prodotti Comfort Zone",
+      "text": "Linea di prodotti per la cura quotidiana della pelle."
+    },
+    {
+      "title": "Prenotazione online",
+      "text": "Prenoti il Suo appuntamento dal telefono."
+    }
+  ],
+  "about": "Essenza Centro Estetico si trova in Corso del Popolo a Cantalupo in Sabina e propone trattamenti per viso e corpo.",
+  "about_points": [
+    "Viso",
+    "Corpo",
+    "Prenotazione online"
+  ],
+  "closing_title": "Prenoti un appuntamento",
+  "closing_text": "Chiami o scriva per scegliere giorno e orario.",
+  "hours": [
+    [
+      "Lunedì",
+      "Chiuso"
+    ],
+    [
+      "Martedì - Sabato",
+      "9:00 - 19:00"
+    ]
+  ],
+  "address": "Corso del Popolo 3, 02040 Cantalupo in Sabina (RI)",
+  "phone": "349 293 8267",
+  "email": "centroesteticoessenza.2018@gmail.com"
+}

@@ -1,0 +1,57 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "free-to-dance-varesotto",
+  "lang": "it",
+  "business_name": "Free to Dance",
+  "city": "Varesotto e Alto Milanese",
+  "eyebrow": "Scuola di ballo a Varese e Legnano",
+  "niche": "dance",
+  "tagline": "Balli latini e liscio nel Varesotto",
+  "intro": "Scuola di ballo federale affiliata FIDESM, con corsi a Cavaria, Caronno Varesino, Legnano, Induno Olona e Gorla Minore.",
+  "highlights": [
+    "Salsa e bachata",
+    "Ballo liscio",
+    "Ballo degli sposi",
+    "Lezioni individuali"
+  ],
+  "services_title": "Corsi",
+  "services": [
+    {
+      "title": "Salsa e bachata",
+      "text": "Corsi di salsa e bachata."
+    },
+    {
+      "title": "Danze latine per ragazzi",
+      "text": "Danze latine per ragazze e ragazzi."
+    },
+    {
+      "title": "Rumba e cha cha",
+      "text": "Corsi di rumba e cha cha."
+    },
+    {
+      "title": "Ballo liscio e balli di gruppo",
+      "text": "Ballo liscio e balli di gruppo."
+    },
+    {
+      "title": "Ballo degli sposi",
+      "text": "Preparazione al primo ballo."
+    },
+    {
+      "title": "Lezioni individuali",
+      "text": "Lezioni individuali e settore agonistico."
+    }
+  ],
+  "about": "Free to Dance è una scuola di ballo federale affiliata FIDESM. Le lezioni si tengono in cinque sedi tra Varese e Legnano.",
+  "about_points": [
+    "Cavaria",
+    "Caronno Varesino",
+    "Legnano",
+    "Induno Olona",
+    "Gorla Minore"
+  ],
+  "closing_title": "Si iscriva a un corso",
+  "closing_text": "Chiami o scriva per sapere dove e quando.",
+  "phone": "331 906 8828",
+  "email": "asdfreetodance@gmail.com"
+}
