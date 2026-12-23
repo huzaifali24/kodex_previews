@@ -1,0 +1,52 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "polidor-srl-palermo",
+  "lang": "it",
+  "business_name": "Polidor Srl",
+  "city": "Palermo",
+  "eyebrow": "Impresa di pulizie a Palermo",
+  "niche": "domestic cleaning",
+  "tagline": "Pulizie, disinfestazione e giardinaggio a Palermo",
+  "intro": "Impresa di pulizie a Palermo per case, ville e locali, con servizi di disinfestazione, derattizzazione e giardinaggio.",
+  "highlights": [
+    "Pulizie ordinarie",
+    "Pulizie straordinarie",
+    "Disinfestazione",
+    "Giardinaggio"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Pulizie ordinarie e straordinarie",
+      "text": "Pulizie periodiche e interventi a fondo."
+    },
+    {
+      "title": "Pavimenti",
+      "text": "Pulizia e lucidatura dei pavimenti."
+    },
+    {
+      "title": "Appartamenti e ville",
+      "text": "Pulizia di appartamenti e ville."
+    },
+    {
+      "title": "Disinfestazione e derattizzazione",
+      "text": "Interventi contro insetti e roditori."
+    },
+    {
+      "title": "Giardinaggio",
+      "text": "Cura del verde."
+    }
+  ],
+  "about": "Polidor Srl è un'impresa di pulizie con sede in Via Carella a Palermo.",
+  "about_points": [
+    "Pulizie",
+    "Disinfestazione",
+    "Giardinaggio"
+  ],
+  "closing_title": "Le serve un preventivo?",
+  "closing_text": "Chiami o scriva per descrivere l'intervento.",
+  "address": "Via Carella 5, 90139 Palermo",
+  "phone": "091 324122",
+  "email": "polidorsrl@gmail.com"
+}
