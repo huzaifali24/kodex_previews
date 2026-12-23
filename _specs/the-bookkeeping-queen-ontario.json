@@ -1,0 +1,18 @@
+{
+ "anchor":"swiss","accent":"blue","slug":"the-bookkeeping-queen-ontario","lang":"en",
+ "business_name":"The Bookkeeping Queen","city":"Ontario","niche":"bookkeeping",
+ "eyebrow":"Bookkeeping for small and medium-sized businesses",
+ "tagline":"Bookkeeping for small and medium-sized businesses",
+ "intro":"The Bookkeeping Queen keeps the books for small and medium-sized businesses. Email to talk about what your business needs.",
+ "services":[
+  {"title":"Small business bookkeeping","text":"Bookkeeping for small businesses."},
+  {"title":"Medium-sized business bookkeeping","text":"Bookkeeping for medium-sized businesses."},
+  {"title":"Ask about your books","text":"Email to talk through what your business needs."}
+ ],
+ "about_title":"About The Bookkeeping Queen",
+ "about":"The Bookkeeping Queen is a woman-led bookkeeping business, listed in the YWCA Hamilton women-led business directory. It serves small to medium-sized businesses.",
+ "about_points":["Women-led","Small and medium-sized businesses","Bookkeeping"],
+ "closing_title":"Get in touch",
+ "closing_text":"Email to ask about bookkeeping for your business.",
+ "email":"thebookkeepingqueen@outlook.com"
+}

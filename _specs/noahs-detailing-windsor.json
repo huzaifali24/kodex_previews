@@ -1,0 +1,55 @@
+{
+ "anchor": "industrial",
+ "accent": "lime",
+ "slug": "noahs-detailing-windsor",
+ "lang": "en",
+ "business_name": "Noah's Detailing Windsor",
+ "city": "Windsor",
+ "niche": "auto",
+ "eyebrow": "Mobile car detailing, Windsor and Essex County",
+ "tagline": "Mobile car detailing across Windsor-Essex",
+ "intro": "Noah's Detailing Windsor cleans and restores your car at your location in Windsor and Essex County. Pick a package, then call or email to book.",
+ "services": [
+  {
+   "title": "Exterior Wash Package",
+   "text": "An exterior wash, about 1.5 to 2 hours.",
+   "price": "from $120"
+  },
+  {
+   "title": "Premium Package",
+   "text": "A deeper clean inside and out, about 2 to 3 hours.",
+   "price": "from $170"
+  },
+  {
+   "title": "Factory Reset",
+   "text": "The full detail, about 3 to 4 hours, with free salt removal.",
+   "price": "from $250"
+  },
+  {
+   "title": "Paint correction and scratch removal",
+   "text": "Work on paint that has lost its shine or picked up scratches."
+  },
+  {
+   "title": "Headlight restoration",
+   "text": "Cloudy headlights cleaned up and restored."
+  },
+  {
+   "title": "Ceramic coating",
+   "text": "A ceramic coating to protect the finish."
+  }
+ ],
+ "about_title": "Detailing that comes to you",
+ "about": "Noah's Detailing Windsor is a mobile detailing service for Windsor and Essex County. Prices start at the figures shown and vary with the size and condition of the vehicle.",
+ "about_points": [
+  "Mobile, at your location",
+  "Windsor and Essex County",
+  "Prices vary by vehicle size and condition"
+ ],
+ "closing_title": "Book a detail",
+ "closing_text": "Call or email with your vehicle and the package you want.",
+ "phone": "(226) 260-7552",
+ "email": "noahrocetes1@gmail.com",
+ "photos": {
+  "hero": "auto/1613214149922-f1809c99b414-1600.jpg"
+ }
+}

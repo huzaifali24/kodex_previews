@@ -1,0 +1,18 @@
+{
+ "anchor":"organic","accent":"terracotta","slug":"inspirations-event-planning-ontario","lang":"en",
+ "business_name":"Inspirations Event Planning","city":"Ontario","niche":"event planning",
+ "eyebrow":"Event planning for every age",
+ "tagline":"Event planning for children, teens and adults",
+ "intro":"Inspirations Event Planning plans events for children, adolescents and adults, with a focus on well-being and empowerment. Call or email to talk about your event.",
+ "services":[
+  {"title":"Children's events","text":"Events planned for children."},
+  {"title":"Events for adolescents","text":"Events planned for teens and young people."},
+  {"title":"Adult events","text":"Events planned for adults."}
+ ],
+ "about_title":"About Inspirations Event Planning",
+ "about":"Inspirations Event Planning is a woman-led business, listed in the YWCA Hamilton women-led business directory. Its events focus on well-being and empowerment.",
+ "about_points":["Women-led","All ages","Well-being and empowerment"],
+ "closing_title":"Plan your event",
+ "closing_text":"Call or email to tell Inspirations about the event you have in mind.",
+ "phone":"905-902-2982","email":"inspirationsep@gmail.com"
+}
