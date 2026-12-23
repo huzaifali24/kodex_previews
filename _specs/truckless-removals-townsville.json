@@ -1,0 +1,55 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "truckless-removals-townsville",
+  "lang": "en",
+  "business_name": "Truckless Removals",
+  "city": "Townsville",
+  "niche": "generic",
+  "eyebrow": "Removals and labour \u00b7 Townsville, QLD",
+  "tagline": "Furniture removals and labour in Townsville",
+  "intro": "Hands for moving day and heavy lifting jobs, from furniture and packing to the shopping that has to go upstairs.",
+  "highlights": [
+    "Furniture removals",
+    "On-site labour",
+    "Packing",
+    "Contact 24/7"
+  ],
+  "services_title": "What we help with",
+  "services_intro": "Call or email to describe the job.",
+  "services": [
+    {
+      "title": "Furniture removals",
+      "text": "Moving furniture and household items around Townsville."
+    },
+    {
+      "title": "On-site labour",
+      "text": "Extra people to load, carry and shift things where you need them."
+    },
+    {
+      "title": "Manual handling",
+      "text": "Awkward jobs such as taking shopping upstairs or moving a piano."
+    },
+    {
+      "title": "Packing",
+      "text": "Help boxing up and wrapping your belongings before a move."
+    }
+  ],
+  "about_title": "About",
+  "about": "Truckless Removals is a Townsville service for people who need strong hands rather than a full truck and crew. Get in touch at any hour and say what needs moving.",
+  "about_points": [
+    "Townsville, QLD",
+    "Contact any time, day or night"
+  ],
+  "closing_title": "Tell us what needs moving",
+  "closing_text": "Call or send an email with the job and the address.",
+  "address": "Townsville, Queensland",
+  "phone": "0473 068 489",
+  "email": "trucklessremovals@gmail.com",
+  "map_query": "Townsville QLD",
+  "photos": {
+    "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+    "about": "domestic-cleaning/1581578731548-c64695cc6952-1600.jpg",
+    "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+  }
+}

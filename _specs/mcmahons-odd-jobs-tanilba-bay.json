@@ -1,0 +1,58 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "mcmahons-odd-jobs-tanilba-bay",
+  "lang": "en",
+  "business_name": "McMahons Odd Jobs",
+  "city": "Tanilba Bay",
+  "niche": "garden",
+  "eyebrow": "Odd jobs \u00b7 Tanilba Bay, Port Stephens",
+  "tagline": "Odd jobs and tidy-ups around Port Stephens",
+  "intro": "Pressure cleaning, gutters, gardening, waste removal and the household jobs that never get done.",
+  "highlights": [
+    "Pressure cleaning",
+    "Gutter cleaning",
+    "Gardening",
+    "Waste removal"
+  ],
+  "services_title": "Jobs we take on",
+  "services_intro": "If it is not on the list, ask.",
+  "services": [
+    {
+      "title": "Pick up and delivery",
+      "text": "Collecting and delivering items around Port Stephens."
+    },
+    {
+      "title": "Pressure cleaning",
+      "text": "Bring driveways, paths and outdoor areas back to a clean finish."
+    },
+    {
+      "title": "Gutter cleaning",
+      "text": "Clear leaves and debris from your gutters."
+    },
+    {
+      "title": "Gardening",
+      "text": "General garden tidying and green waste clean-ups."
+    },
+    {
+      "title": "Waste removal",
+      "text": "Furniture, mattresses, green waste and other household items taken away."
+    },
+    {
+      "title": "Household tasks",
+      "text": "The small jobs around the house that you would rather not do yourself."
+    }
+  ],
+  "about_title": "About",
+  "about": "McMahons Odd Jobs is based in Tanilba Bay and looks after homes across Port Stephens and nearby areas. The list of jobs is not fixed, so if you have something that needs doing, get in touch.",
+  "about_points": [
+    "Tanilba Bay, NSW",
+    "Port Stephens and surrounds"
+  ],
+  "closing_title": "Describe your job",
+  "closing_text": "Call or send an email with what needs doing.",
+  "address": "Tanilba Bay NSW 2319",
+  "phone": "0461 381 720",
+  "email": "admin@mcmahonsoddjobs.com",
+  "map_query": "Tanilba Bay NSW 2319"
+}
