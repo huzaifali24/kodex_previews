@@ -1,0 +1,96 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "by-ells-newport-isle-of-wight",
+ "lang": "en",
+ "business_name": "By Ells",
+ "city": "Newport, Isle of Wight",
+ "niche": "salon",
+ "eyebrow": "Hair, nails and lashes · Newport, Isle of Wight",
+ "tagline": "Hair, nails and lashes in Newport",
+ "intro": "A hair, nail and lash salon on Albany Road in Newport, Isle of Wight.",
+ "highlights": [
+  "Hair cuts and colour",
+  "Manicures and gel",
+  "Brows and lashes",
+  "Open Wednesday to Saturday"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "Prices start from the amounts shown. A £10 deposit holds your booking.",
+ "services": [
+  {
+   "title": "Hair cutting",
+   "text": "Men's cuts and women's cuts with blow dry.",
+   "price": "from £20"
+  },
+  {
+   "title": "Hair colour",
+   "text": "From toner to full highlights with a cut and blow dry.",
+   "price": "from £25"
+  },
+  {
+   "title": "Manicures",
+   "text": "Manicures, gel polish and gel overlays.",
+   "price": "from £15"
+  },
+  {
+   "title": "Pedicures",
+   "text": "Pedicures.",
+   "price": "from £30"
+  },
+  {
+   "title": "Brows",
+   "text": "Brow wax and brow tint.",
+   "price": "from £11"
+  },
+  {
+   "title": "Lashes",
+   "text": "Lash tint and Korean lash lift.",
+   "price": "from £14"
+  }
+ ],
+ "about_title": "Your salon on Albany Road",
+ "about": "By Ells is a hair, nail and lash salon at Albany Road, Newport. It is open Wednesday to Saturday, with a late evening on Thursday and Friday.",
+ "about_points": [
+  "Newport, PO30",
+  "Albany Road",
+  "Wednesday to Saturday"
+ ],
+ "closing_title": "Book an appointment",
+ "closing_text": "Call or email to book. A £10 deposit is taken at booking.",
+ "hours": [
+  [
+   "Wednesday",
+   "9:00 to 18:00"
+  ],
+  [
+   "Thursday",
+   "10:00 to 20:00"
+  ],
+  [
+   "Friday",
+   "13:00 to 20:00"
+  ],
+  [
+   "Saturday",
+   "10:00 to 16:00"
+  ],
+  [
+   "Sunday to Tuesday",
+   "Closed"
+  ]
+ ],
+ "address": "Albany Road, Newport, PO30 5JA",
+ "phone": "07428 415142",
+ "email": "byellsiow@yahoo.com",
+ "map_query": "Albany Road, Newport, PO30 5JA",
+ "photos": {
+  "hero": "salon/1760862652442-e8ff7ebdd2f8-1600.jpg",
+  "about": "salon/1626379501846-0df4067b8bb9-1600.jpg",
+  "closing": "salon/1781450090585-1a511b7066d9-1600.jpg",
+  "gallery": [
+   "salon/1619607146034-5a05296c8f9a-1600.jpg",
+   "salon/1633681926022-84c23e8cb2d6-1600.jpg"
+  ]
+ }
+}

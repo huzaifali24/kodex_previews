@@ -1,0 +1,75 @@
+{
+ "anchor": "swiss",
+ "accent": "red",
+ "slug": "makeup-by-annie-barnet",
+ "lang": "en",
+ "business_name": "Makeup by Annie",
+ "city": "Barnet",
+ "niche": "salon",
+ "eyebrow": "Mobile makeup and hair · Barnet, London and Hertfordshire",
+ "tagline": "Bridal and event makeup, at your door",
+ "intro": "A mobile makeup, hair and beauty service based in Barnet, covering London and Hertfordshire.",
+ "highlights": [
+  "Bridal makeup and hair",
+  "Lashes and brows",
+  "Facials and skin treatments",
+  "Early and late appointments"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "Prices start from the amounts shown.",
+ "services": [
+  {
+   "title": "Makeup",
+   "text": "Non-bridal makeup, bridal makeup, a bridal trial and one-to-one makeup lessons.",
+   "price": "from £90"
+  },
+  {
+   "title": "Hair",
+   "text": "Hair styling for events and for brides.",
+   "price": "from £70"
+  },
+  {
+   "title": "Lashes",
+   "text": "Classic and Russian full sets, plus lash lift and tint.",
+   "price": "from £65"
+  },
+  {
+   "title": "Brows",
+   "text": "Brow wax, brow lamination and HD brows.",
+   "price": "from £15"
+  },
+  {
+   "title": "Facials",
+   "text": "A range of facial treatments, from sculpting facials to skin boosters.",
+   "price": "from £100"
+  },
+  {
+   "title": "Skin treatments",
+   "text": "Microneedling and chemical peels.",
+   "price": "from £80"
+  }
+ ],
+ "about_title": "Based in Barnet, working across London and Hertfordshire",
+ "about": "Makeup by Annie is a mobile beauty business based in Barnet. Annie covers London and Hertfordshire, and early or late appointments are available on request for an out-of-hours fee of £15.",
+ "about_points": [
+  "Barnet, EN5",
+  "London",
+  "Hertfordshire"
+ ],
+ "closing_title": "Book Annie",
+ "closing_text": "Call, message on WhatsApp or email to check a date.",
+ "address": "Barnet, EN5 2NY",
+ "phone": "07457 411710",
+ "whatsapp": "447457411710",
+ "email": "dawesanniemae@gmail.com",
+ "map_query": "Barnet EN5 2NY",
+ "photos": {
+  "hero": "salon/1626379501846-0df4067b8bb9-1600.jpg",
+  "about": "salon/1619607146034-5a05296c8f9a-1600.jpg",
+  "closing": "salon/1760862652442-e8ff7ebdd2f8-1600.jpg",
+  "gallery": [
+   "salon/1781450090585-1a511b7066d9-1600.jpg",
+   "salon/1619607146034-5a05296c8f9a-1600.jpg"
+  ]
+ }
+}

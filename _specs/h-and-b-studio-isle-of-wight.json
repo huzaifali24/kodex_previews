@@ -1,0 +1,68 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "h-and-b-studio-isle-of-wight",
+ "lang": "en",
+ "business_name": "h&b studio",
+ "city": "Isle of Wight",
+ "niche": "salon",
+ "eyebrow": "Hair, brows and nails · Isle of Wight",
+ "tagline": "Hair, brows, lashes and nails in one studio",
+ "intro": "A beauty and hair studio on the Isle of Wight with a clear price list and online booking.",
+ "highlights": [
+  "Cuts and colour",
+  "Brows and lashes",
+  "Gel nails",
+  "Waxing"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "A patch test is free.",
+ "services": [
+  {
+   "title": "Cutting and styling",
+   "text": "Dry cut, wet cut, wash cut and finish, restyles and gents cuts.",
+   "price": "from £18"
+  },
+  {
+   "title": "Colour",
+   "text": "Root tint, full head tint, ombre, foils and toner.",
+   "price": "from £22.50"
+  },
+  {
+   "title": "Brows and lashes",
+   "text": "Brow wax and tint, lash tint, lash lift and brow lamination.",
+   "price": "from £10"
+  },
+  {
+   "title": "Nails",
+   "text": "Gel overlays, gel extensions, infills, removals and nail art.",
+   "price": "from £29"
+  },
+  {
+   "title": "Waxing",
+   "text": "Lip and chin waxing.",
+   "price": "from £10"
+  }
+ ],
+ "about_title": "One studio for hair and beauty",
+ "about": "h&b studio is a hair and beauty studio on the Isle of Wight. Prices for every treatment are published up front, and patch tests cost nothing.",
+ "about_points": [
+  "Isle of Wight",
+  "Prices listed up front",
+  "Free patch tests"
+ ],
+ "closing_title": "Book a treatment",
+ "closing_text": "Call or email to book your appointment.",
+ "phone": "07730 480007",
+ "email": "habstudio25@gmail.com",
+ "map_query": "Isle of Wight",
+ "photos": {
+  "hero": "salon/1633681926022-84c23e8cb2d6-1600.jpg",
+  "about": "salon/1619607146034-5a05296c8f9a-1600.jpg",
+  "closing": "salon/1626379501846-0df4067b8bb9-1600.jpg",
+  "gallery": [
+   "salon/1781450090585-1a511b7066d9-1600.jpg",
+   "salon/1760862652442-e8ff7ebdd2f8-1600.jpg"
+  ]
+ }
+}
