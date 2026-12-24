@@ -1,0 +1,74 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "g-and-d-handyman-leicester",
+ "lang": "en",
+ "business_name": "G&D Handyman",
+ "city": "Leicester",
+ "niche": "generic",
+ "eyebrow": "Handyman · Leicester and Leicestershire",
+ "tagline": "Handyman jobs done in Leicester",
+ "intro": "Plumbing and electrical call-outs, painting, flooring, cleaning, lawn mowing and furniture assembly, with labour prices listed up front.",
+ "highlights": [
+  "Prices listed",
+  "Plumbing and electrical",
+  "Painting and flooring",
+  "Furniture assembly"
+ ],
+ "services_title": "Jobs and labour prices",
+ "services_intro": "Prices are for labour only.",
+ "services": [
+  {
+   "title": "Emergency plumbing and electrical",
+   "text": "Call-out for urgent plumbing and electrical jobs.",
+   "price": "From £50 per hour"
+  },
+  {
+   "title": "Painting and decorating",
+   "text": "Painting and decorating for rooms in your home.",
+   "price": "From £3 per m²"
+  },
+  {
+   "title": "Flooring",
+   "text": "Laminate, tile and carpet fitting. Laminate from £11, tile from £15 and carpet from £7 per m².",
+   "price": "From £7 per m²"
+  },
+  {
+   "title": "End-of-tenancy cleaning",
+   "text": "Cleaning for moving out or handing a property back.",
+   "price": "From £40 per room"
+  },
+  {
+   "title": "Lawn mowing",
+   "text": "Lawns cut, with rubbish removal available for an extra charge.",
+   "price": "From £2.50 per m²"
+  },
+  {
+   "title": "Furniture assembly",
+   "text": "Flat-pack furniture put together, small or large items.",
+   "price": "From £15 for small items"
+  }
+ ],
+ "about_title": "Handyman work around Leicester",
+ "about": "G&D Handyman covers jobs around the home in Leicester and Leicestershire. The prices on this page are for labour only.",
+ "about_points": [
+  "Labour-only prices listed",
+  "Leicester and Leicestershire",
+  "Plumbing, painting, flooring and more"
+ ],
+ "closing_title": "Ask about a job",
+ "closing_text": "Call or email with a short description of the job.",
+ "phone": "07438 241611",
+ "email": "Dandumitru6914@gmail.com",
+ "address": "Empire Road, Leicester LE3 5HE",
+ "map_query": "Empire Road, Leicester LE3 5HE",
+ "photos": {
+  "hero": "painting/1562259949-e8e7689d7828-1600.jpg",
+  "about": "electrical/1635335874521-7987db781153-1600.jpg",
+  "closing": "garden/1416879595882-3373a0480b5b-1600.jpg",
+  "gallery": [
+   "painting/1525909002-1b05e0c869d8-1600.jpg",
+   "electrical/1507494924047-60b8ee826ca9-1600.jpg"
+  ]
+ }
+}

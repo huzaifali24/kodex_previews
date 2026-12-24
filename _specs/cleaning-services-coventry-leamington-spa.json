@@ -1,0 +1,51 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "cleaning-services-coventry-leamington-spa",
+ "lang": "en",
+ "business_name": "Cleaning Services Coventry Ltd",
+ "city": "Coventry",
+ "niche": "domestic cleaning",
+ "eyebrow": "Cleaning company · Coventry and surrounding areas",
+ "tagline": "Home and office cleaning across Coventry",
+ "intro": "Home cleaning, office cleaning, end-of-tenancy cleaning and deep cleaning for Coventry and the surrounding areas.",
+ "highlights": [
+  "Home cleaning",
+  "Office cleaning",
+  "End of tenancy",
+  "Deep cleaning"
+ ],
+ "services_title": "Cleaning services",
+ "services_intro": "Tell us what needs cleaning and when.",
+ "services": [
+  {
+   "title": "Home cleaning",
+   "text": "Regular cleaning to keep your home tidy and fresh."
+  },
+  {
+   "title": "Office cleaning",
+   "text": "Cleaning for offices, so the workplace is ready each day."
+  },
+  {
+   "title": "End-of-tenancy cleaning",
+   "text": "A thorough clean for moving out or handing a property back."
+  },
+  {
+   "title": "Deep cleaning",
+   "text": "A detailed one-off clean for kitchens, bathrooms and every room."
+  }
+ ],
+ "about_title": "A registered company in Coventry",
+ "about": "Cleaning Services Coventry Limited is a registered private limited company. It covers Coventry and the surrounding areas, with home, office, end-of-tenancy and deep cleaning.",
+ "about_points": [
+  "Registered limited company",
+  "Coventry and surrounding areas",
+  "Homes and offices"
+ ],
+ "closing_title": "Ask for a cleaning quote",
+ "closing_text": "Call or email with the type of clean you need and your address.",
+ "phone": "07970 346549",
+ "email": "cleaning.servicescoventry@hotmail.com",
+ "address": "49 Chesham Street, Leamington Spa CV31 1JS",
+ "map_query": "49 Chesham Street, Leamington Spa CV31 1JS"
+}

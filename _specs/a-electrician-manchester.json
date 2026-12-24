@@ -1,0 +1,49 @@
+{
+ "anchor": "organic",
+ "accent": "clay",
+ "slug": "a-electrician-manchester",
+ "lang": "en",
+ "business_name": "A Electrician",
+ "city": "Manchester",
+ "niche": "electrical",
+ "eyebrow": "Electrician · Manchester",
+ "tagline": "Electrical work in Manchester",
+ "intro": "Full rewiring, new circuit installation and fuse board upgrades for homes in Manchester.",
+ "highlights": [
+  "Full rewiring",
+  "New circuits",
+  "Fuse board upgrades"
+ ],
+ "services_title": "Electrical services",
+ "services_intro": "Call to ask about your job.",
+ "services": [
+  {
+   "title": "Full rewiring",
+   "text": "Complete rewiring for a home."
+  },
+  {
+   "title": "New circuit installation",
+   "text": "New circuits added where you need them."
+  },
+  {
+   "title": "Fuse board upgrades",
+   "text": "Old fuse boards replaced with an upgraded board."
+  },
+  {
+   "title": "Other electrical work",
+   "text": "Ask about any other electrical job."
+  }
+ ],
+ "about_title": "Electrician in Manchester",
+ "about": "A Electrician carries out electrical work in Manchester, from full rewiring and new circuits to fuse board upgrades.",
+ "about_points": [
+  "Based in Manchester",
+  "Rewiring, circuits and fuse boards"
+ ],
+ "closing_title": "Ask about an electrical job",
+ "closing_text": "Call or email with a short description of the work.",
+ "phone": "07782 504962",
+ "email": "m.o.p99@hotmail.co.uk",
+ "address": "31 Goldsworthy Road, Manchester M41 8TY",
+ "map_query": "31 Goldsworthy Road, Manchester M41 8TY"
+}
