@@ -1,0 +1,55 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "green-and-handy-byron-shire",
+  "lang": "en",
+  "business_name": "Green & Handy",
+  "city": "Byron Shire",
+  "niche": "garden",
+  "eyebrow": "Gardening and landscaping \u00b7 Broken Head to South Golden Beach",
+  "tagline": "Garden care from Broken Head to South Golden Beach",
+  "intro": "Regular mowing, hedging and garden upkeep for homes and commercial properties in the Broken Head and South Golden Beach area.",
+  "highlights": [
+    "Garden maintenance",
+    "Mowing",
+    "Hedging and trimming",
+    "Free quote"
+  ],
+  "services_title": "What we look after",
+  "services_intro": "Request a free quote and tell us about the garden.",
+  "services": [
+    {
+      "title": "Garden maintenance",
+      "text": "Weekly, fortnightly or monthly visits covering lawns, garden beds, weeds and pruning."
+    },
+    {
+      "title": "Mowing",
+      "text": "Lawn mowing and edging to keep the grass tidy all year."
+    },
+    {
+      "title": "Hedging and trimming",
+      "text": "Hedges, shrubs and fruit trees cut back and shaped."
+    },
+    {
+      "title": "Planting",
+      "text": "New plants and garden beds for a fresh look."
+    },
+    {
+      "title": "Commercial gardens",
+      "text": "Upkeep for strata properties, holiday accommodation, offices and schools."
+    }
+  ],
+  "about_title": "About",
+  "about": "Green & Handy is a gardening and landscaping team servicing the coast from Broken Head to South Golden Beach. Tell them what the garden needs and they will quote it.",
+  "about_points": [
+    "Broken Head to South Golden Beach",
+    "Free quotes",
+    "Homes and commercial properties"
+  ],
+  "closing_title": "Ask for a free quote",
+  "closing_text": "Call or email with your address and what needs doing.",
+  "address": "Broken Head to South Golden Beach, NSW",
+  "phone": "0400 871 574",
+  "email": "greenandhandyteam@gmail.com",
+  "map_query": "Byron Bay NSW"
+}
