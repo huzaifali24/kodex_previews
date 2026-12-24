@@ -1,0 +1,62 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "km-bookkeeping-and-admin-prince-albert",
+ "lang": "en",
+ "business_name": "KM Bookkeeping & Admin",
+ "city": "Prince Albert",
+ "niche": "generic",
+ "eyebrow": "Bookkeeping and payroll, Prince Albert and all of Saskatchewan",
+ "tagline": "Bookkeeping and payroll for Saskatchewan businesses",
+ "intro": "CRA reporting, payroll and day-to-day bookkeeping, in person in Prince Albert or remotely anywhere in Saskatchewan. Send a message and get a reply within 24 hours.",
+ "highlights": [
+  "GST/PST returns",
+  "Payroll",
+  "Bank reconciliations",
+  "In person or remote"
+ ],
+ "services_title": "What we handle",
+ "services": [
+  {
+   "title": "CRA reporting",
+   "text": "GST and PST returns, source deductions and T4s filed on time."
+  },
+  {
+   "title": "Payroll management",
+   "text": "Payroll setup, Records of Employment and year-end reporting."
+  },
+  {
+   "title": "Financial reporting",
+   "text": "Clear reports so you can see where the business stands."
+  },
+  {
+   "title": "Bank reconciliations",
+   "text": "Your accounts matched to your books, month after month."
+  },
+  {
+   "title": "Year-end tax prep support",
+   "text": "Your records organised and ready for your tax preparer."
+  },
+  {
+   "title": "Start-up and catch-up bookkeeping",
+   "text": "New books set up, or a backlog brought up to date."
+  }
+ ],
+ "about_title": "Based in Prince Albert, serving Saskatchewan",
+ "about": "KM Bookkeeping & Admin looks after the paperwork behind a small business: CRA filings, payroll and the books. Work is done in person or remotely, anywhere in Saskatchewan.",
+ "about_points": [
+  "Prince Albert, SK",
+  "Serving all of Saskatchewan",
+  "In person or remote",
+  "Reply within 24 hours"
+ ],
+ "closing_title": "Get your books in order",
+ "closing_text": "Call or email to talk through what you need.",
+ "phone": "1-306-420-7011",
+ "email": "airrongebooks@gmail.com",
+ "photos": {
+  "hero": "tutoring/1454165804606-c3d57bc86b40-1600.jpg",
+  "about": "tutoring/1653276071161-379c70560951-1600.jpg",
+  "closing": "tutoring/1501504905252-473c47e087f8-1600.jpg"
+ }
+}

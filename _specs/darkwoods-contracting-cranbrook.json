@@ -1,0 +1,57 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "darkwoods-contracting-cranbrook",
+ "lang": "en",
+ "business_name": "Darkwoods Contracting",
+ "city": "Cranbrook",
+ "niche": "garden",
+ "eyebrow": "Lawn care in Cranbrook, BC",
+ "tagline": "Lawn care in Cranbrook, done properly",
+ "intro": "Mowing, trimming, hedging and the heavier lawn jobs, from Darkwoods Contracting. Call or email to book your yard.",
+ "highlights": [
+  "Mowing",
+  "Hedging",
+  "Aerating",
+  "Stump grinding"
+ ],
+ "services_title": "Lawn care services",
+ "services": [
+  {
+   "title": "Mowing",
+   "text": "Regular mowing to keep the lawn tidy."
+  },
+  {
+   "title": "Weed whacking",
+   "text": "Trimmed edges along fences, beds and borders."
+  },
+  {
+   "title": "Hedging",
+   "text": "Hedges cut back and shaped."
+  },
+  {
+   "title": "Dethatching",
+   "text": "Built-up thatch raked out so the lawn can breathe."
+  },
+  {
+   "title": "Aerating",
+   "text": "Aeration to help the lawn take in water and air."
+  },
+  {
+   "title": "Stump grinding",
+   "text": "Old stumps ground down and cleared from the yard."
+  }
+ ],
+ "about_title": "Local lawn care",
+ "about": "Darkwoods Contracting is a lawn care business in Cranbrook, British Columbia. It covers everyday mowing and trimming as well as dethatching, aerating and stump grinding.",
+ "about_points": [
+  "Cranbrook, BC",
+  "Mowing to stump grinding",
+  "Call or email to book"
+ ],
+ "closing_title": "Book your lawn care",
+ "closing_text": "Call or email with your address and the work you need.",
+ "address": "143 Whins, Cranbrook, BC V1C 0B4",
+ "phone": "(250) 420-1828",
+ "email": "DarkwoodsContracting40@gmail.com"
+}

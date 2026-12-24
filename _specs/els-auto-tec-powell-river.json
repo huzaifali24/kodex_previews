@@ -1,0 +1,42 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "els-auto-tec-powell-river",
+ "lang": "en",
+ "business_name": "Els Auto Tec Ltd",
+ "city": "Powell River",
+ "niche": "auto",
+ "eyebrow": "Repair shop, Powell River, BC",
+ "tagline": "Auto repair in Powell River, all makes and models",
+ "intro": "Els Auto Tec is a repair shop on Alberni Street in Powell River. Call or email about your vehicle.",
+ "highlights": [
+  "All makes and models",
+  "Powell River, BC"
+ ],
+ "services_title": "The shop",
+ "services": [
+  {
+   "title": "Repairs for all makes and models",
+   "text": "Bring in your vehicle, whatever the make or model."
+  },
+  {
+   "title": "Call the shop",
+   "text": "Phone (604) 485-7003 to ask about your vehicle."
+  },
+  {
+   "title": "Email us",
+   "text": "Send a message with your vehicle and the problem."
+  }
+ ],
+ "about_title": "A repair shop in Powell River",
+ "about": "Els Auto Tec Ltd is a repair shop at 7050 Alberni Street in Powell River, British Columbia, working on all makes and models.",
+ "about_points": [
+  "7050 Alberni Street",
+  "All makes and models"
+ ],
+ "closing_title": "Book a repair",
+ "closing_text": "Call or email with your vehicle and what it needs.",
+ "address": "7050 Alberni Street, Powell River, BC V8A 2C3",
+ "phone": "(604) 485-7003",
+ "email": "elsautotec@yahoo.ca"
+}
