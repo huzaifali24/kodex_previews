@@ -1,0 +1,46 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "divine-treasures-belfield",
+  "lang": "en",
+  "business_name": "Divine Treasures",
+  "city": "Belfield, ND",
+  "niche": "generic",
+  "tagline": "Spa-style candles and bath products from Belfield",
+  "intro": "Divine Treasures makes soy candles, wax melts, room sprays and bath products in Belfield, North Dakota, along with rope art and custom tumblers.",
+  "highlights": [
+    "Soy candles",
+    "Wax melts",
+    "Bath products",
+    "Custom tumblers"
+  ],
+  "services_title": "What Divine Treasures makes",
+  "services": [
+    {
+      "title": "Candles",
+      "text": "Dough bowl soy candles, jar candles and statement candles."
+    },
+    {
+      "title": "Wax melts and diffusers",
+      "text": "Wax melts, car diffusers and reed diffusers."
+    },
+    {
+      "title": "Room and linen sprays",
+      "text": "Sprays for rooms, bedding and linens."
+    },
+    {
+      "title": "Spa and bath",
+      "text": "Shower steamers, tub treats and hard lotion bars."
+    },
+    {
+      "title": "Rope art and tumblers",
+      "text": "Rope art, sublimation tumblers and other sublimation gifts."
+    }
+  ],
+  "about_title": "About Divine Treasures",
+  "about": "Divine Treasures is a North Dakota maker in Belfield and a Pride of Dakota member. Its products are sold at Faith Expressions Christian Store and Market Society, and it is available for wholesale.",
+  "closing_title": "Get in touch",
+  "closing_text": "Call 701-260-0118 or email divinetreasures111@gmail.com to ask about candles, spa products or gifts.",
+  "phone": "701-260-0118",
+  "email": "divinetreasures111@gmail.com"
+}

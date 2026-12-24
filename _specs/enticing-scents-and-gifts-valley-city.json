@@ -1,0 +1,42 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "enticing-scents-and-gifts-valley-city",
+  "lang": "en",
+  "business_name": "Enticing Scents and Gifts",
+  "city": "Valley City, ND",
+  "niche": "generic",
+  "tagline": "Gifts from North Dakota makers in Valley City",
+  "intro": "Enticing Scents and Gifts is a gift shop on North Central Avenue in Valley City, North Dakota, with products from local makers.",
+  "highlights": [
+    "Gift shop",
+    "Local makers",
+    "Pride of Dakota"
+  ],
+  "services_title": "In the shop",
+  "services": [
+    {
+      "title": "Papas Candles and Gifts",
+      "text": "Waterless snow globes and sand candles made in Valley City."
+    },
+    {
+      "title": "Loepp Family Crafts",
+      "text": "Handmade items from Loepp Family Crafts."
+    },
+    {
+      "title": "Mares Creations",
+      "text": "Handmade items from Mares Creations."
+    },
+    {
+      "title": "Enticing Scents and Gifts",
+      "text": "The shop's own products, alongside the makers it carries."
+    }
+  ],
+  "about_title": "About Enticing Scents and Gifts",
+  "about": "Enticing Scents and Gifts is a shop at 200 North Central Ave in Valley City, North Dakota, and a Pride of Dakota retailer. It sells its own products together with those of Papas Candles and Gifts, Loepp Family Crafts and Mares Creations.",
+  "closing_title": "Get in touch",
+  "closing_text": "Call (701) 880-0328 or email enticingscentsandgifts@yahoo.com to ask what is in the shop.",
+  "address": "200 North Central Ave, Valley City, ND 58072",
+  "phone": "(701) 880-0328",
+  "email": "enticingscentsandgifts@yahoo.com"
+}
