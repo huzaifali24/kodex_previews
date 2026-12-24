@@ -1,0 +1,55 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "cognetti-global-service-torino",
+  "lang": "it",
+  "business_name": "Cognetti Global Service",
+  "city": "Torino",
+  "eyebrow": "Manutenzione casa a Torino",
+  "niche": "electrical",
+  "tagline": "Impianti e manutenzione casa a Torino",
+  "intro": "Elettricista, idraulico, caldaie, serrature e piccole ristrutturazioni: un unico riferimento per la manutenzione di casa.",
+  "highlights": [
+    "Elettrico",
+    "Idraulico",
+    "Caldaie e clima",
+    "Pronto intervento"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Impianti elettrici",
+      "text": "Ricerca guasti, riparazioni e rifacimento impianti."
+    },
+    {
+      "title": "Idraulica",
+      "text": "Perdite, sanitari e box doccia."
+    },
+    {
+      "title": "Caldaie e climatizzatori",
+      "text": "Installazione, riparazione e manutenzione di caldaie; installazione di climatizzatori."
+    },
+    {
+      "title": "Serrature e ferro battuto",
+      "text": "Apertura porte, sostituzione serrature, inferriate e grate."
+    },
+    {
+      "title": "Tinteggiatura e ristrutturazioni",
+      "text": "Imbiancatura e ristrutturazioni chiavi in mano."
+    },
+    {
+      "title": "Piccoli lavori",
+      "text": "Tapparelle, montaggio mobili, mensole e prese."
+    }
+  ],
+  "about": "Cognetti Global Service ha sede in Via Rubiana a Torino e si occupa di manutenzione della casa. Per le emergenze è indicato un numero di pronto intervento attivo 7 giorni su 7.",
+  "about_points": [
+    "Via Rubiana 12/d",
+    "Pronto intervento 7/7"
+  ],
+  "closing_title": "Serve un intervento?",
+  "closing_text": "Chiami l'ufficio o il numero di pronto intervento.",
+  "address": "Via Rubiana 12/d, Torino",
+  "phone": "011 780 2823",
+  "email": "info.cognettiglobalservice@gmail.com"
+}

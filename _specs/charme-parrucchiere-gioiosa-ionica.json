@@ -1,0 +1,53 @@
+{
+  "anchor": "swiss",
+  "accent": "red",
+  "slug": "charme-parrucchiere-gioiosa-ionica",
+  "lang": "it",
+  "business_name": "Charme Parrucchiere",
+  "city": "Gioiosa Ionica",
+  "eyebrow": "Parrucchiere a Gioiosa Ionica",
+  "niche": "hair salon",
+  "tagline": "Acconciature donna a Gioiosa Ionica",
+  "intro": "Parrucchiere e centro estetico in Piazza Aldo Moro, per clienti di Gioiosa Ionica, Locri e Siderno.",
+  "highlights": [
+    "Taglio",
+    "Colore e colpi di sole",
+    "Acconciature da sposa",
+    "Estetica"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Taglio e piega",
+      "text": "Taglio e piega con steam styler L'Oréal."
+    },
+    {
+      "title": "Colore e colpi di sole",
+      "text": "Colore e schiariture per capelli."
+    },
+    {
+      "title": "Acconciature da sposa",
+      "text": "Acconciature per il giorno del matrimonio."
+    },
+    {
+      "title": "Estetica",
+      "text": "Trattamenti di estetica in salone."
+    }
+  ],
+  "about": "Charme Parrucchiere si trova in Piazza Aldo Moro a Gioiosa Ionica e serve anche Locri e Siderno. Si consiglia di prenotare ogni giorno.",
+  "about_points": [
+    "Piazza Aldo Moro 10",
+    "Si consiglia di prenotare"
+  ],
+  "hours": [
+    [
+      "Martedì - Sabato",
+      "08:00 - 12:00 e 15:00 - 19:00"
+    ]
+  ],
+  "closing_title": "Prenoti il Suo appuntamento",
+  "closing_text": "Chiami per prenotare: si consiglia di farlo ogni giorno.",
+  "address": "Piazza Aldo Moro 10, 89042 Gioiosa Ionica (RC)",
+  "phone": "0964 51211",
+  "email": "charmeparrucchieregioiosa@gmail.com"
+}

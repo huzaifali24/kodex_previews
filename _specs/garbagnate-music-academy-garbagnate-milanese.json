@@ -1,0 +1,47 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "garbagnate-music-academy-garbagnate-milanese",
+  "lang": "it",
+  "business_name": "Garbagnate Music Academy",
+  "city": "Garbagnate Milanese",
+  "eyebrow": "Scuola di musica moderna",
+  "niche": "music school",
+  "tagline": "Scuola di musica moderna a Garbagnate",
+  "intro": "Corsi di jazz, classica e pop/rock con preparazione agli esami Trinity College London e London College of Music.",
+  "highlights": [
+    "Jazz",
+    "Classica",
+    "Pop/Rock",
+    "Dal 2019"
+  ],
+  "services_title": "Corsi",
+  "services": [
+    {
+      "title": "Jazz",
+      "text": "Preparazione agli esami Trinity College London."
+    },
+    {
+      "title": "Classica",
+      "text": "Preparazione agli esami Trinity College London."
+    },
+    {
+      "title": "Pop/Rock",
+      "text": "Preparazione agli esami Trinity College London."
+    },
+    {
+      "title": "Percorso universitario",
+      "text": "Esami London College of Music tramite la University of West London, con sede d'esame al CDPM di Bergamo."
+    }
+  ],
+  "about": "Garbagnate Music Academy è una scuola di musica moderna nata nel 2019 a Garbagnate Milanese, in Via Bolzano.",
+  "about_points": [
+    "Via Bolzano 55",
+    "Fondata nel 2019"
+  ],
+  "closing_title": "Chieda informazioni sui corsi",
+  "closing_text": "Chiami o scriva per conoscere i corsi e gli orari.",
+  "address": "Via Bolzano 55, Garbagnate Milanese",
+  "phone": "02 9902 1231",
+  "email": "garbagnatemusicacademy@gmail.com"
+}

@@ -1,0 +1,52 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "la-riviera-pulizie-bagno-di-gavorrano",
+  "lang": "it",
+  "business_name": "La Riviera Pulizie",
+  "city": "Bagno di Gavorrano",
+  "eyebrow": "Impresa di pulizie in provincia di Grosseto",
+  "niche": "domestic cleaning",
+  "tagline": "Pulizie professionali a Gavorrano e dintorni",
+  "intro": "Pulizie di fondo di case, uffici, condomini e strutture ricettive a Gavorrano, Castiglione della Pescaia e in provincia di Grosseto.",
+  "highlights": [
+    "Case e condomini",
+    "Uffici e negozi",
+    "Hotel e B&B",
+    "Magazzini"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Pulizie di fondo",
+      "text": "Pulizia approfondita di ambienti residenziali e industriali, interni ed esterni."
+    },
+    {
+      "title": "Condomini e aree comuni",
+      "text": "Pulizia di parti comuni, giardini e garage condominiali."
+    },
+    {
+      "title": "Uffici e negozi",
+      "text": "Pulizia e sanificazione di uffici, negozi, parrucchieri e farmacie."
+    },
+    {
+      "title": "Hotel, B&B e ostelli",
+      "text": "Pulizia e sanificazione di strutture ricettive."
+    },
+    {
+      "title": "Supermercati e magazzini",
+      "text": "Pulizia di punti vendita, magazzini e depositi."
+    }
+  ],
+  "about": "La Riviera Srl è un'impresa di pulizie con sede in Via della Dogana a Bagno di Gavorrano. Lavora a Gavorrano, a Castiglione della Pescaia e in tutta la provincia di Grosseto.",
+  "about_points": [
+    "Interni ed esterni",
+    "Privati e aziende",
+    "Sanificazione"
+  ],
+  "closing_title": "Le serve un preventivo?",
+  "closing_text": "Chiami o scriva per descrivere l'ambiente da pulire.",
+  "address": "Via della Dogana 32, 58023 Bagno di Gavorrano (GR)",
+  "phone": "393 580 0288",
+  "email": "lanuovariviera20@gmail.com"
+}

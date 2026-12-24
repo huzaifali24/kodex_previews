@@ -1,0 +1,53 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "parrucchiera-lui-e-lei-san-savino",
+  "lang": "it",
+  "business_name": "Parrucchiera Lui & Lei da Cristina",
+  "city": "San Savino",
+  "eyebrow": "Parrucchiera a San Savino (Rimini)",
+  "niche": "hair salon",
+  "tagline": "Taglio, colore e piega a San Savino",
+  "intro": "Salone di parrucchiera in Via Roma, a San Savino di Rimini: tagli, colore e pieghe su appuntamento.",
+  "highlights": [
+    "Taglio",
+    "Colore",
+    "Piega",
+    "Colore senza ammoniaca"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Taglio",
+      "text": "Scalato, sfilato, corto o pieno, secondo il Suo stile."
+    },
+    {
+      "title": "Colore",
+      "text": "Colore totale, ritocco della ricrescita e colore senza ammoniaca."
+    },
+    {
+      "title": "Piega",
+      "text": "Piega per capelli corti, medi e lunghi."
+    }
+  ],
+  "about": "Parrucchiera Lui & Lei da Cristina si trova in Via Roma a San Savino, nel Rimini. Il salone è aperto la mattina e il pomeriggio, dal martedì al sabato.",
+  "about_points": [
+    "Via Roma 956",
+    "Chiuso domenica e lunedì"
+  ],
+  "hours": [
+    [
+      "Martedì - Sabato",
+      "08:30 - 12:00 e 15:00 - 19:30"
+    ],
+    [
+      "Domenica e lunedì",
+      "Chiuso"
+    ]
+  ],
+  "closing_title": "Prenoti il Suo appuntamento",
+  "closing_text": "Chiami o scriva per fissare taglio, colore o piega.",
+  "address": "Via Roma 956, 47854 San Savino (RN)",
+  "phone": "334 234 1007",
+  "email": "parrucchieraluielei@gmail.com"
+}
