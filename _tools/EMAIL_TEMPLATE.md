@@ -20,3 +20,6 @@ Rules
 - Keep the copy short and human. The design carries the polish; do not add extra images, extra buttons or a second link block.
 - One image only (the preview screenshot) and no tracking pixels. The legal footer and opt-out line are never removed.
 - Text-only fallbacks are not used any more, except when the image URL does not load: then send the same layout without the image row.
+
+## Branding (set 2026-12-26)
+The template uses the KodeX brand: black header band with the logo (`https://huzaifali24.github.io/kodex_previews/brand/kodex_logo.png`, white and neon green #32FF00), a neon green rule, a neon green button with black text, and a black footer band. Do not change these colours or swap the logo. The logo URL is fixed (not a placeholder); never inline it as base64.

@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="{{LANG}}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{SUBJECT}}</title></head>
-<body style="margin:0;padding:0;background:#f3efe8;">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f3efe8;">{{PREHEADER}}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3efe8;"><tr><td align="center" style="padding:28px 12px;">
+<html lang="{{LANG}}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>{{SUBJECT}}</title></head>
+<body style="margin:0;padding:0;background:#0b0b0b;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#0b0b0b;">{{PREHEADER}}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0b0b0b;"><tr><td align="center" style="padding:28px 12px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;">
-  <tr><td style="padding:22px 32px;border-bottom:1px solid #111111;font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#111111;">
-    <span style="font-weight:700;">KodeX Solution</span><span style="float:right;color:#777777;">{{LABEL}}</span></td></tr>
-  <tr><td style="padding:40px 32px 8px 32px;font-family:Georgia,'Times New Roman',serif;font-size:32px;line-height:38px;color:#111111;">{{HEADLINE}}</td></tr>
+  <!-- Brand header: black band, KodeX logo, neon green rule -->
+  <tr><td style="background:#000000;padding:22px 32px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td align="left" valign="middle"><a href="https://www.kodexsolution.com"><img src="https://huzaifali24.github.io/kodex_previews/brand/kodex_logo.png" width="150" alt="KodeX Solution" style="display:block;width:150px;height:auto;border:0;"></a></td>
+      <td align="right" valign="middle" style="font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#32ff00;">{{LABEL}}</td>
+    </tr></table></td></tr>
+  <tr><td style="background:#32ff00;height:4px;line-height:4px;font-size:0;">&nbsp;</td></tr>
+  <tr><td style="padding:40px 32px 8px 32px;font-family:Georgia,'Times New Roman',serif;font-size:32px;line-height:38px;color:#0b0b0b;">{{HEADLINE}}</td></tr>
   <tr><td style="padding:12px 32px 4px 32px;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#333333;">{{BODY}}</td></tr>
-  <tr><td style="padding:20px 32px 8px 32px;"><a href="{{PREVIEW_URL}}" style="text-decoration:none;"><img src="{{IMAGE_URL}}" width="536" alt="{{IMAGE_ALT}}" style="display:block;width:100%;max-width:536px;height:auto;border:1px solid #e4dfd6;"></a></td></tr>
-  <tr><td align="center" style="padding:24px 32px 8px 32px;"><a href="{{PREVIEW_URL}}" style="display:inline-block;background:#111111;color:#ffffff;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:16px 34px;">{{BUTTON_TEXT}}</a></td></tr>
+  <tr><td style="padding:20px 32px 8px 32px;"><a href="{{PREVIEW_URL}}" style="text-decoration:none;"><img src="{{IMAGE_URL}}" width="536" alt="{{IMAGE_ALT}}" style="display:block;width:100%;max-width:536px;height:auto;border:1px solid #0b0b0b;"></a></td></tr>
+  <tr><td align="center" style="padding:24px 32px 8px 32px;"><a href="{{PREVIEW_URL}}" style="display:inline-block;background:#32ff00;color:#000000;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:16px 34px;border:2px solid #000000;">{{BUTTON_TEXT}}</a></td></tr>
   <tr><td align="center" style="padding:14px 32px 28px 32px;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#777777;">{{PRICE_LINE}}</td></tr>
-  <tr><td style="padding:0 32px 28px 32px;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#333333;">{{CLOSING_QUESTION}}<br><br><span style="font-family:Georgia,serif;font-style:italic;">Huzaifa Ali</span><br><span style="font-size:13px;color:#777777;">KodeX Solution &middot; <a href="https://www.kodexsolution.com" style="color:#777777;">www.kodexsolution.com</a></span></td></tr>
-  <tr><td style="padding:20px 32px;border-top:1px solid #e4dfd6;font-family:Helvetica,Arial,sans-serif;font-size:11px;line-height:17px;color:#999999;">{{FOOTER}}</td></tr>
+  <tr><td style="padding:0 32px 28px 32px;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#333333;">{{CLOSING_QUESTION}}<br><br><span style="font-family:Georgia,serif;font-style:italic;">Huzaifa Ali</span><br><span style="font-size:13px;color:#777777;">KodeX Solution &middot; <a href="https://www.kodexsolution.com" style="color:#0b0b0b;font-weight:700;">www.kodexsolution.com</a></span></td></tr>
+  <!-- Brand footer: black band, neon rule on top -->
+  <tr><td style="background:#32ff00;height:4px;line-height:4px;font-size:0;">&nbsp;</td></tr>
+  <tr><td style="background:#000000;padding:22px 32px;font-family:Helvetica,Arial,sans-serif;font-size:11px;line-height:17px;color:#9a9a9a;">{{FOOTER}}</td></tr>
 </table></td></tr></table></body></html>
