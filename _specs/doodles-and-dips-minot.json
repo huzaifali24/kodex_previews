@@ -1,0 +1,25 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "doodles-and-dips-minot",
+  "lang": "en",
+  "business_name": "Doodles and Dips",
+  "city": "Minot, ND",
+  "niche": "generic",
+  "tagline": "Dry dip mixes made in Minot, North Dakota",
+  "intro": "Dry dip mixes from a Pride of Dakota member in Minot, ready to stir into a party spread or a gift basket.",
+  "highlights": ["Dry dip mixes", "Wholesale available", "Pride of Dakota"],
+  "services_title": "What you can get",
+  "services": [
+    {"title": "Dry dip mixes", "text": "The specialty: dip mixes you prepare at home."},
+    {"title": "Wholesale", "text": "Listed as available for wholesale orders. Get in touch to ask."},
+    {"title": "In local shops", "text": "Sold at Arrowhead Plaza Drug and Prairie Creek, both Pride of Dakota retailers."}
+  ],
+  "about_title": "About Doodles and Dips",
+  "about": "Doodles and Dips is a Pride of Dakota member since 2026. The owner previously ran the Home Sweet Home gift shop in Minot and started a dry dip mix business after retiring.",
+  "closing_title": "Ask about a mix",
+  "closing_text": "Call 701-240-7928 or email mjohn@srt.com to ask about dip mixes or wholesale.",
+  "address": "1415 32nd Ave SW, Minot, ND 58701",
+  "phone": "701-240-7928",
+  "email": "mjohn@srt.com"
+}

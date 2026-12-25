@@ -1,0 +1,28 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "moonlite-crafters-larimore",
+  "lang": "en",
+  "business_name": "Moonlite Crafters",
+  "city": "Larimore, ND",
+  "niche": "generic",
+  "tagline": "Family-made mittens, towels and keepsakes from Larimore",
+  "intro": "Handmade items from a family company in Larimore, North Dakota: recycled sweater mittens, fleece blankets, kitchen towels, bottle cap keepsakes and more.",
+  "highlights": ["Recycled sweater mittens", "Fleece blankets", "Personalized bulbs", "Pride of Dakota"],
+  "services_title": "What the family makes",
+  "services": [
+    {"title": "Recycled sweater mittens", "text": "Mittens made from recycled sweaters, in adult and child sizes."},
+    {"title": "Fleece blankets", "text": "Fleece blankets finished with braided borders."},
+    {"title": "Hanging kitchen towels", "text": "Handmade towels to hang in the kitchen."},
+    {"title": "Bottle cap keepsakes", "text": "Magnets, key chains, lanyards, pins and necklaces made with bottle caps."},
+    {"title": "Personalized gifts", "text": "Personalized Christmas bulbs, mugs and tumblers."},
+    {"title": "For the dog", "text": "Cat and dog bandanas, and a handmade fleece sniffle ball that holds treats and washes in the machine."}
+  ],
+  "about_title": "About Moonlite Crafters",
+  "about": "Moonlite Crafters started in 2014 as various handmade items made by family members, based in Larimore, North Dakota. It is a Pride of Dakota member in the Artisans and Gifts category.",
+  "closing_title": "Ask about an item",
+  "closing_text": "Call 218-779-6680 or email phaugen@gra.midco.net to ask about mittens, blankets, towels or a personalized gift.",
+  "address": "1578 36th St NE, Larimore, ND 58251",
+  "phone": "218-779-6680",
+  "email": "phaugen@gra.midco.net"
+}

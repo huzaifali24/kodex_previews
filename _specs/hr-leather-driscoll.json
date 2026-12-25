@@ -1,0 +1,25 @@
+{
+  "anchor": "industrial",
+  "accent": "amber",
+  "slug": "hr-leather-driscoll",
+  "lang": "en",
+  "business_name": "HR Leather",
+  "city": "Driscoll, ND",
+  "niche": "generic",
+  "tagline": "Custom leather chaps made in North Dakota",
+  "intro": "Handcrafted leather chaps and custom leather goods from Driscoll, North Dakota, plus custom caps with leather patches.",
+  "highlights": ["Custom chaps", "Leather goods", "Leather-patch caps", "Pride of Dakota"],
+  "services_title": "What gets made",
+  "services": [
+    {"title": "Custom leather chaps", "text": "Chaps made by hand, tailored to the customer's design."},
+    {"title": "Custom leather goods", "text": "Other handcrafted leather pieces, made to order."},
+    {"title": "Custom caps", "text": "Caps with leather patches."}
+  ],
+  "about_title": "About HR Leather",
+  "about": "HR Leather, LLC began with an apprenticeship under a local leather craftsman. It focuses on custom chaps and is expanding into other handcrafted leather goods, with an emphasis on American-made quality. It is a Pride of Dakota member in Artisans and Gifts.",
+  "closing_title": "Ask about a custom order",
+  "closing_text": "Call 701-989-9095 or email heartriverleather@protonmail.com to ask about chaps or custom leather work.",
+  "address": "39069 149th Ave NE, Driscoll, ND 58532",
+  "phone": "701-989-9095",
+  "email": "heartriverleather@protonmail.com"
+}
