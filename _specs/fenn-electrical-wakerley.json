@@ -1,0 +1,57 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "fenn-electrical-wakerley",
+ "lang": "en",
+ "business_name": "Fenn Electrical",
+ "city": "Wakerley",
+ "niche": "electrical",
+ "eyebrow": "Electrician \u00b7 Brisbane, Gold Coast and South East Queensland",
+ "tagline": "Residential and commercial electrical work in SEQ",
+ "intro": "From power points and lighting to switchboards and fit-outs, across Brisbane, the Gold Coast and South East Queensland.",
+ "highlights": [
+  "Residential",
+  "Commercial",
+  "Brisbane and Gold Coast"
+ ],
+ "services_title": "Electrical services",
+ "services_intro": "Tell us about the job and we will get back to you.",
+ "services": [
+  {
+   "title": "New builds and renovations",
+   "text": "Electrical work for new homes and renovations."
+  },
+  {
+   "title": "Lighting and power",
+   "text": "LED upgrades, power points, ceiling fans and lights."
+  },
+  {
+   "title": "Safety",
+   "text": "Smoke alarms, switchboard upgrades, and test and tag."
+  },
+  {
+   "title": "TV, data and AV",
+   "text": "TV, data and audio-visual wiring."
+  },
+  {
+   "title": "Commercial",
+   "text": "Fit-outs, lighting design upgrades, security and intercom systems, and flood lighting."
+  }
+ ],
+ "about_title": "About",
+ "about": "Fenn Electrical is an electrical contractor based in Wakerley, serving homes and businesses across Brisbane, the Gold Coast and South East Queensland.",
+ "about_points": [
+  "Residential and commercial",
+  "Brisbane, Gold Coast, SEQ",
+  "Based in Wakerley"
+ ],
+ "closing_title": "Get an electrician",
+ "closing_text": "Call or email with the details of your job.",
+ "address": "Wakerley, QLD",
+ "phone": "0469 118 228",
+ "email": "fennelectrical@gmail.com",
+ "map_query": "Wakerley QLD",
+ "photos": {
+  "hero": "electrical/1635335874521-7987db781153-1600.jpg"
+ }
+}

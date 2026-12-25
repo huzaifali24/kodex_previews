@@ -1,0 +1,46 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "michael-tn-electrical-forest-lake",
+ "lang": "en",
+ "business_name": "Michael TN Electrical",
+ "city": "Forest Lake",
+ "niche": "electrical",
+ "eyebrow": "Electrical, air conditioning and solar \u00b7 Forest Lake, QLD",
+ "tagline": "Electrical, air conditioning and solar in one call",
+ "intro": "Electrical repairs, air conditioning installs and solar systems from Forest Lake, QLD.",
+ "highlights": [
+  "Electrical",
+  "Air conditioning",
+  "Solar"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Call or email to talk through your job.",
+ "services": [
+  {
+   "title": "Electrical",
+   "text": "Power and lighting, hot water repairs, safety switches, and TV and data points."
+  },
+  {
+   "title": "Air conditioning",
+   "text": "Split and ducted systems: installation, servicing, repairs and upgrades."
+  },
+  {
+   "title": "Solar power",
+   "text": "Solar installation from 3kW to 6kW systems, plus repairs and upgrades."
+  }
+ ],
+ "about_title": "About",
+ "about": "Michael TN Electrical covers electrical work, air conditioning and solar power for homes around Forest Lake, QLD, so one electrician can look after all three.",
+ "about_points": [
+  "Electrical",
+  "Air conditioning",
+  "Solar 3kW to 6kW"
+ ],
+ "closing_title": "Book an electrician",
+ "closing_text": "Call or email and tell us what you need.",
+ "address": "Forest Lake, QLD 4078",
+ "phone": "0432 613 331",
+ "email": "miketn.electrical@gmail.com",
+ "map_query": "Forest Lake QLD 4078"
+}

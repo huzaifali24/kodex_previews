@@ -1,0 +1,65 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "plumbing-jack-geilston-bay",
+ "lang": "en",
+ "business_name": "Plumbing Jack",
+ "city": "Geilston Bay",
+ "niche": "plumber",
+ "eyebrow": "Plumbing \u00b7 Hobart's Eastern Shore, Tasmania",
+ "tagline": "Family plumbing for Hobart's Eastern Shore",
+ "intro": "Maintenance, new housing and renovation plumbing, with free and obligation-free quotes.",
+ "highlights": [
+  "Family owned since 2009",
+  "Free quotes",
+  "Mon to Fri, weekends by appointment"
+ ],
+ "services_title": "Plumbing services",
+ "services_intro": "Call for a free, obligation-free quote.",
+ "services": [
+  {
+   "title": "Maintenance",
+   "text": "Leaking toilet cisterns, burst pipes, leaking taps, noisy pipes and blocked drains."
+  },
+  {
+   "title": "Hot water",
+   "text": "Hot water cylinder repairs and replacements."
+  },
+  {
+   "title": "New housing",
+   "text": "Hot and cold water, drains and fit-out for new builds."
+  },
+  {
+   "title": "Renovations",
+   "text": "Plumbing for kitchen, bathroom and laundry renovations."
+  }
+ ],
+ "about_title": "About",
+ "about": "Plumbing Jack is a family owned plumbing business, operating since 2009 on Hobart's Eastern Shore. Whether it is a dripping tap or a full renovation, you get a free quote before any work starts.",
+ "about_points": [
+  "Family owned since 2009",
+  "Free, obligation-free quotes",
+  "Hobart's Eastern Shore"
+ ],
+ "closing_title": "Need a plumber?",
+ "closing_text": "Call or email for a free quote.",
+ "hours": [
+  [
+   "Monday to Friday",
+   "8am to 4pm"
+  ],
+  [
+   "Weekends",
+   "By appointment"
+  ]
+ ],
+ "address": "Geilston Bay, TAS 7015",
+ "phone": "0447 578 957",
+ "email": "plumbing.jack@hotmail.com",
+ "map_query": "Geilston Bay TAS 7015",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "electrical/1507494924047-60b8ee826ca9-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ }
+}

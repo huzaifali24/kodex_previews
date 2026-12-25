@@ -1,0 +1,48 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "jolenes-pet-styling-narangba",
+ "lang": "en",
+ "business_name": "Jolene's Pet Styling",
+ "city": "Narangba",
+ "niche": "dog grooming",
+ "eyebrow": "Professional dog grooming \u00b7 Narangba, QLD",
+ "tagline": "One-on-one dog grooming in Narangba",
+ "intro": "Professional grooming, one dog at a time, by appointment.",
+ "highlights": [
+  "One-on-one grooming",
+  "Poodle specialist",
+  "By appointment"
+ ],
+ "services_title": "Grooming",
+ "services_intro": "Phone or message for prices and to book.",
+ "services": [
+  {
+   "title": "Dog grooming",
+   "text": "One-on-one grooming for your dog, by appointment."
+  },
+  {
+   "title": "Poodle styling",
+   "text": "Jolene specialises in Poodles and competes in grooming competitions."
+  }
+ ],
+ "about_title": "About",
+ "about": "Jolene's Pet Styling offers professional dog grooming in Narangba. Jolene works with one dog at a time and specialises in Poodles.",
+ "about_points": [
+  "One-on-one",
+  "Poodle specialist",
+  "Appointments Tuesday to Friday"
+ ],
+ "closing_title": "Book a groom",
+ "closing_text": "Phone or message to ask about prices and book a time.",
+ "hours": [
+  [
+   "Tuesday to Friday",
+   "9am to 3pm, by appointment"
+  ]
+ ],
+ "address": "Narangba, QLD 4504",
+ "phone": "0400 390 977",
+ "email": "jolene_turnbull@hotmail.com",
+ "map_query": "Narangba QLD 4504"
+}

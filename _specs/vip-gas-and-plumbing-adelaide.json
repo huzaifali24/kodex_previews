@@ -1,0 +1,55 @@
+{
+ "anchor": "industrial",
+ "accent": "green",
+ "slug": "vip-gas-and-plumbing-adelaide",
+ "lang": "en",
+ "business_name": "VIP Gas and Plumbing",
+ "city": "Adelaide",
+ "niche": "plumber",
+ "eyebrow": "Plumbing and gas \u00b7 Adelaide, SA",
+ "tagline": "Plumbing and gas fitting across Adelaide",
+ "intro": "Residential plumbing, gas work and emergency call-outs in all areas of Adelaide.",
+ "highlights": [
+  "All areas in Adelaide",
+  "Gas work",
+  "Emergency plumbing"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Call or email to book a job or ask for a quote.",
+ "services": [
+  {
+   "title": "Plumbing maintenance",
+   "text": "Repairs and maintenance for homes across Adelaide."
+  },
+  {
+   "title": "Renovations",
+   "text": "Toilets, taps and sinks installed and replaced."
+  },
+  {
+   "title": "Gas work",
+   "text": "Stove installation, heater replacement, BBQ gas installation and gas leak repairs."
+  },
+  {
+   "title": "Emergency plumbing",
+   "text": "Urgent jobs when something goes wrong."
+  }
+ ],
+ "about_title": "About",
+ "about": "VIP Gas and Plumbing looks after residential plumbing and gas jobs in all areas of Adelaide, from tap replacements to gas heater installs and emergency call-outs.",
+ "about_points": [
+  "All areas in Adelaide",
+  "Plumbing and gas",
+  "Emergency jobs"
+ ],
+ "closing_title": "Book a plumber",
+ "closing_text": "Call or email and tell us what needs fixing.",
+ "address": "Adelaide, SA",
+ "phone": "0406 544 301",
+ "email": "vipplumbingandgas@gmail.com",
+ "map_query": "Adelaide SA",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "electrical/1507494924047-60b8ee826ca9-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ }
+}
