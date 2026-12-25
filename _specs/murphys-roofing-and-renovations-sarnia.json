@@ -1,0 +1,61 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "murphys-roofing-and-renovations-sarnia",
+ "lang": "en",
+ "business_name": "Murphy's Roofing and Renovations",
+ "city": "Sarnia",
+ "niche": "generic",
+ "eyebrow": "Roofing and renovations in Sarnia, ON",
+ "tagline": "Roofing and renovations in Sarnia, ON",
+ "intro": "Murphy's Roofing and Renovations does exterior and interior work for Sarnia homes. Free quotes: call or email.",
+ "highlights": [
+  "Free quotes",
+  "Windows and doors",
+  "Decks",
+  "Siding"
+ ],
+ "services_title": "Services",
+ "services": [
+  {
+   "title": "Windows and doors",
+   "text": "Window and door replacement and installation."
+  },
+  {
+   "title": "Kitchen and bath",
+   "text": "Kitchen and bathroom renovations."
+  },
+  {
+   "title": "Flooring and framing",
+   "text": "Flooring and framing work."
+  },
+  {
+   "title": "Decks",
+   "text": "Deck building and repair."
+  },
+  {
+   "title": "Soffit, fascia and eaves",
+   "text": "Soffit, fascia and eavestrough work."
+  },
+  {
+   "title": "Siding and chimney repair",
+   "text": "Siding installation and chimney repair."
+  }
+ ],
+ "about_title": "Renovations in Sarnia",
+ "about": "Murphy's Roofing and Renovations is a Sarnia, Ontario business listed in the Sarnia-Lambton business directory, established in 2010. It covers exterior work such as siding, decks and eaves, and interior jobs like kitchens, baths and floors.",
+ "about_points": [
+  "Sarnia, ON",
+  "Established 2010",
+  "Free quotes"
+ ],
+ "closing_title": "Get a free quote",
+ "closing_text": "Call or email with your address and the work you have in mind.",
+ "phone": "226-886-3595",
+ "email": "dylan.murphy1981@gmail.com",
+ "photos": {
+  "hero": "painting/1562259949-e8e7689d7828-1600.jpg",
+  "about": "painting/1525909002-1b05e0c869d8-1600.jpg",
+  "closing": "painting/1562259949-e8e7689d7828-1600.jpg"
+ }
+}

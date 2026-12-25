@@ -1,0 +1,53 @@
+{
+ "anchor": "industrial",
+ "accent": "red",
+ "slug": "firstchoice-roofing-peace-river",
+ "lang": "en",
+ "business_name": "FirstChoice Roofing Co.",
+ "city": "Peace River",
+ "niche": "generic",
+ "eyebrow": "Roofing in Peace River, AB",
+ "tagline": "Roofing for Peace River homes and businesses",
+ "intro": "FirstChoice Roofing Co. does commercial and residential roofing and construction in Peace River, plus snow removal. Call or email for your job.",
+ "highlights": [
+  "Residential roofing",
+  "Commercial roofing",
+  "Construction",
+  "Snow removal"
+ ],
+ "services_title": "What we do",
+ "services": [
+  {
+   "title": "Residential roofing",
+   "text": "Roofing work for homes in Peace River."
+  },
+  {
+   "title": "Commercial roofing",
+   "text": "Roofing for commercial buildings."
+  },
+  {
+   "title": "Construction",
+   "text": "Construction work alongside the roofing jobs."
+  },
+  {
+   "title": "Snow removal",
+   "text": "Snow clearing through the winter months."
+  }
+ ],
+ "about_title": "Roofing in Peace River",
+ "about": "FirstChoice Roofing Co. is a roofing and construction business in Peace River, Alberta. It takes on both commercial and residential roofing and offers snow removal too.",
+ "about_points": [
+  "Peace River, AB",
+  "Commercial and residential",
+  "Call or email for a quote"
+ ],
+ "closing_title": "Ask about your roof",
+ "closing_text": "Call or email with your address and what the roof needs.",
+ "phone": "780-625-2029",
+ "email": "1choiceroofing@gmail.com",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ }
+}

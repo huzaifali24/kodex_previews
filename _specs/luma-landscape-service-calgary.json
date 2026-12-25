@@ -1,0 +1,56 @@
+{
+ "anchor": "organic",
+ "accent": "sage",
+ "slug": "luma-landscape-service-calgary",
+ "lang": "en",
+ "business_name": "LUMA Landscape Service",
+ "city": "Calgary",
+ "niche": "garden",
+ "eyebrow": "Landscaping and snow removal in Calgary, AB",
+ "tagline": "Lawn care and snow removal across Calgary",
+ "intro": "Year-round yard work from LUMA Landscape Service: mowing and trimming in summer, snow and ice clearing in winter. Send a request by email or call.",
+ "highlights": [
+  "Lawn mowing",
+  "Leaf removal",
+  "Snow removal",
+  "Ice checks"
+ ],
+ "services_title": "Services through the year",
+ "services": [
+  {
+   "title": "Lawn mowing and edging",
+   "text": "Regular mowing, weeding and edge trimming to keep the yard tidy."
+  },
+  {
+   "title": "Bush and branch work",
+   "text": "Bush trimming and branch removal, plus shrub and tree trimming."
+  },
+  {
+   "title": "Landscape design",
+   "text": "Planning for beds and yard layouts."
+  },
+  {
+   "title": "Leaf and gravel cleanup",
+   "text": "Leaf removal in fall and gravel cleanup in spring."
+  },
+  {
+   "title": "Snow removal",
+   "text": "Snow cleared from driveways and walkways through the winter."
+  },
+  {
+   "title": "Ice removal and ice checks",
+   "text": "Regular ice checks and ice removal so paths stay safe to walk."
+  }
+ ],
+ "about_title": "Local yard care",
+ "about": "LUMA Landscape Service is a landscaping business in Calgary, Alberta. It looks after yards through all four seasons, from spring cleanup and summer trimming to fall leaf removal and winter snow and ice work.",
+ "about_points": [
+  "Calgary, AB",
+  "Four seasons of yard work",
+  "Request a visit by email"
+ ],
+ "closing_title": "Request yard care",
+ "closing_text": "Email or call with your address and the work you need.",
+ "phone": "403-973-7160",
+ "email": "lumalandscapingservice@gmail.com"
+}

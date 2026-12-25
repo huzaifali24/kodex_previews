@@ -1,0 +1,53 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "proper-d-management-and-construction-peace-river",
+ "lang": "en",
+ "business_name": "Proper-D Management & Construction",
+ "city": "Peace River",
+ "niche": "garden",
+ "eyebrow": "Property maintenance in Peace River, AB",
+ "tagline": "Property maintenance and renovations in Peace River",
+ "intro": "Proper-D Management & Construction handles landscaping, hardscaping, home renovations and snow removal for homes and businesses in Peace River.",
+ "highlights": [
+  "Landscaping",
+  "Hardscaping",
+  "Renovations",
+  "Snow removal"
+ ],
+ "services_title": "Services",
+ "services": [
+  {
+   "title": "Landscaping and lawn care",
+   "text": "Lawn care and maintenance, seasonal yard work for residential and commercial properties."
+  },
+  {
+   "title": "Hardscaping",
+   "text": "Retaining walls, fences and decks."
+  },
+  {
+   "title": "Home renovations",
+   "text": "Renovation work for homes."
+  },
+  {
+   "title": "Skid steer work",
+   "text": "Skid steer jobs for yards and building sites."
+  },
+  {
+   "title": "Snow removal",
+   "text": "Commercial and residential snow removal in winter."
+  }
+ ],
+ "about_title": "Property care in Peace River",
+ "about": "Proper-D Management & Construction is a property maintenance and construction business at 10107-100 Street in Peace River, Alberta. It serves residential and commercial customers.",
+ "about_points": [
+  "10107-100 Street, Peace River",
+  "Residential and commercial",
+  "Call or email to book"
+ ],
+ "closing_title": "Get a job done",
+ "closing_text": "Call or email with your address and the work you need.",
+ "address": "10107-100 Street, Peace River, AB T8S 1S2",
+ "phone": "(780) 617-2336",
+ "email": "properdpr@gmail.com"
+}
