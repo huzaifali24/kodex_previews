@@ -1,0 +1,56 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "fast-impianti-arezzo",
+  "lang": "it",
+  "business_name": "Fast Impianti",
+  "city": "Arezzo",
+  "eyebrow": "Impianti ad Arezzo e provincia",
+  "niche": "electrical",
+  "tagline": "Impianti idraulici, elettrici e di climatizzazione ad Arezzo",
+  "intro": "Impianti per case e aziende ad Arezzo e provincia: idraulica, riscaldamento e raffrescamento, climatizzazione, energie rinnovabili e impianti elettrici.",
+  "highlights": [
+    "Idraulica",
+    "Climatizzazione",
+    "Energie rinnovabili",
+    "Impianti elettrici"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Ricerca perdite d'acqua",
+      "text": "Individuazione delle perdite negli impianti idraulici."
+    },
+    {
+      "title": "Bagni e impianti idraulici",
+      "text": "Realizzazione di bagni, tubazioni e disotturazione degli scarichi."
+    },
+    {
+      "title": "Gas e depurazione dell'acqua",
+      "text": "Tubazioni del gas e impianti di depurazione dell'acqua."
+    },
+    {
+      "title": "Climatizzazione e riscaldamento",
+      "text": "Condizionatori e impianti di riscaldamento e raffrescamento a pavimento, a parete e a soffitto."
+    },
+    {
+      "title": "Energie rinnovabili",
+      "text": "Caldaie a pellet, pompe di calore, fotovoltaico e solare termico."
+    },
+    {
+      "title": "Impianti elettrici e TV",
+      "text": "Impianti elettrici e impianti TV e satellitari."
+    }
+  ],
+  "about": "Fast Impianti S.r.l. lavora ad Arezzo e provincia, con sede in località Vitiano. Si occupa di impianti idraulici, elettrici e di climatizzazione per abitazioni e aziende.",
+  "about_points": [
+    "Sede in località Vitiano, Arezzo",
+    "Case e aziende",
+    "Arezzo e provincia"
+  ],
+  "closing_title": "Ha bisogno di un impianto?",
+  "closing_text": "Chiami o scriva a Fast Impianti per descrivere il lavoro da fare.",
+  "address": "Località Vitiano 8, Arezzo (AR)",
+  "phone": "335 578 8459",
+  "email": "fastimpianti20@gmail.com"
+}

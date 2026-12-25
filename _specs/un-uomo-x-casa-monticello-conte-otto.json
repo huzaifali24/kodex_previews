@@ -1,0 +1,56 @@
+{
+  "anchor": "organic",
+  "accent": "moss",
+  "slug": "un-uomo-x-casa-monticello-conte-otto",
+  "lang": "it",
+  "business_name": "Un uomo x casa",
+  "city": "Monticello Conte Otto",
+  "eyebrow": "Tuttofare a Vicenza e provincia",
+  "niche": "garden",
+  "tagline": "Giardinaggio e piccoli lavori di casa a Vicenza",
+  "intro": "Andrea Traforetti si occupa di giardinaggio, tinteggiature, traslochi e sgomberi e lavori in casa a Vicenza e provincia.",
+  "highlights": [
+    "Giardinaggio",
+    "Tinteggiature",
+    "Traslochi e sgomberi",
+    "Lavori in casa"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Giardinaggio",
+      "text": "Taglio di prato e siepi, progettazione del giardino, irrigazione e trattamenti antizanzare."
+    },
+    {
+      "title": "Tinteggiature e opere murarie",
+      "text": "Tinteggiature e piccole opere murarie."
+    },
+    {
+      "title": "Traslochi e sgomberi",
+      "text": "Traslochi e sgomberi di case e locali."
+    },
+    {
+      "title": "Lavori edili",
+      "text": "Lavori edili e lavori vari in casa."
+    },
+    {
+      "title": "Mobili, porte e finestre",
+      "text": "Lavori su mobili, pavimenti, porte e finestre."
+    },
+    {
+      "title": "Impianti",
+      "text": "Lavori su impianti idraulici ed elettrici."
+    }
+  ],
+  "about": "Un uomo x casa è il servizio di Andrea Traforetti a Monticello Conte Otto, per chi cerca una persona sola a cui affidare giardino, tinteggiature e piccoli lavori in casa.",
+  "about_points": [
+    "Monticello Conte Otto (VI)",
+    "Vicenza e provincia",
+    "Un unico referente"
+  ],
+  "closing_title": "Ha un lavoro da affidare?",
+  "closing_text": "Chiami o scriva per descrivere cosa serve in casa o in giardino.",
+  "address": "Via Bosco 19/c, 36010 Monticello Conte Otto (VI)",
+  "phone": "328 864 8634",
+  "email": "andreatraforetti@gmail.com"
+}

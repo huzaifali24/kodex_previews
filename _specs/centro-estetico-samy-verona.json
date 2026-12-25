@@ -1,0 +1,56 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "centro-estetico-samy-verona",
+  "lang": "it",
+  "business_name": "Centro Estetico Samy",
+  "city": "Verona",
+  "eyebrow": "Centro estetico a Verona",
+  "niche": "salon",
+  "tagline": "Depilazione per donna e uomo a Verona",
+  "intro": "Centro estetico in via Golosine a Verona, con trattamenti di depilazione per donna e per uomo.",
+  "highlights": [
+    "Depilazione donna",
+    "Depilazione uomo",
+    "Aperto anche il sabato"
+  ],
+  "services_title": "Trattamenti",
+  "services": [
+    {
+      "title": "Depilazione donna",
+      "text": "Trattamenti di depilazione per lei."
+    },
+    {
+      "title": "Depilazione uomo",
+      "text": "Trattamenti di depilazione per lui."
+    },
+    {
+      "title": "Prenotazione",
+      "text": "Telefoni o scriva al centro per fissare un appuntamento."
+    }
+  ],
+  "about": "Il Centro Estetico Samy si trova in via Golosine 129 a Verona ed è aperto dal lunedì al sabato.",
+  "about_points": [
+    "Via Golosine 129, Verona",
+    "Aperto dal lunedì al sabato"
+  ],
+  "hours": [
+    [
+      "Lunedì - venerdì",
+      "9:00-20:00"
+    ],
+    [
+      "Sabato",
+      "9:00-19:00"
+    ],
+    [
+      "Domenica",
+      "Chiuso"
+    ]
+  ],
+  "closing_title": "Vuole prenotare?",
+  "closing_text": "Chiami o scriva al centro per fissare un appuntamento.",
+  "address": "Via Golosine 129, Verona",
+  "phone": "345 258 6544",
+  "email": "centroesteticosamyvr@gmail.com"
+}

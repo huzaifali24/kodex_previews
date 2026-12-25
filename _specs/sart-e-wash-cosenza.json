@@ -1,0 +1,42 @@
+{
+  "anchor": "industrial",
+  "accent": "lime",
+  "slug": "sart-e-wash-cosenza",
+  "lang": "it",
+  "business_name": "Sart. & Wash",
+  "city": "Cosenza",
+  "eyebrow": "Sartoria e lavanderia a Cosenza",
+  "niche": "laundry",
+  "tagline": "Sartoria e lavanderia a Cosenza, in un solo posto",
+  "intro": "Lavanderia e sartoria in traversa corso Mazzini a Cosenza, per lavare e sistemare i capi in un unico passaggio.",
+  "highlights": [
+    "Lavanderia",
+    "Sartoria",
+    "Servizi di igiene"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Lavaggio e lavanderia",
+      "text": "Lavaggio e servizi di lavanderia per i capi di tutti i giorni."
+    },
+    {
+      "title": "Sartoria",
+      "text": "Riparazioni e sistemazioni sartoriali."
+    },
+    {
+      "title": "Servizi di igiene",
+      "text": "Servizi di igiene per i capi, da concordare con il negozio."
+    }
+  ],
+  "about": "Sart. & Wash unisce sartoria e lavanderia in traversa corso G. Mazzini 252 M a Cosenza, con accesso da via Domenico Arturo Veltri.",
+  "about_points": [
+    "Corso Mazzini, Cosenza",
+    "Lavanderia e sartoria insieme"
+  ],
+  "closing_title": "Ha dei capi da lavare o sistemare?",
+  "closing_text": "Passi in negozio o chiami per i dettagli.",
+  "address": "Traversa corso G. Mazzini 252 M, Cosenza",
+  "phone": "351 511 2015",
+  "email": "sartewash@gmail.com"
+}

@@ -1,0 +1,67 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "merceria-e-sartoria-lecce",
+  "lang": "it",
+  "business_name": "Merceria e Sartoria",
+  "city": "Lecce",
+  "eyebrow": "Sartoria e merceria a Lecce",
+  "niche": "tailor",
+  "tagline": "Riparazioni e abiti su misura a Lecce",
+  "intro": "Sartoria e merceria in viale Marconi a Lecce: riparazioni, abiti su misura, ricami e tutto per il cucito.",
+  "highlights": [
+    "Riparazioni",
+    "Su misura",
+    "Ricami",
+    "Merceria"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Riparazioni e modifiche",
+      "text": "Cerniere, orli, bottoni e strass su qualsiasi capo."
+    },
+    {
+      "title": "Abiti su misura",
+      "text": "Capi su misura, anche in pelle."
+    },
+    {
+      "title": "Ricami personalizzati",
+      "text": "Ricami su richiesta."
+    },
+    {
+      "title": "Abbigliamento per bambini",
+      "text": "Abbigliamento per bambini e neonati."
+    },
+    {
+      "title": "Tessuti per la casa",
+      "text": "Articoli e lavori per l'arredamento della casa."
+    },
+    {
+      "title": "Merceria",
+      "text": "Articoli per il cucito e il ricamo."
+    }
+  ],
+  "about": "Merceria e Sartoria si trova in viale Marconi 35 a Lecce. Unisce il laboratorio di sartoria e il negozio di merceria, aperti dal lunedì al sabato.",
+  "about_points": [
+    "Viale Marconi 35, Lecce",
+    "Aperto dal lunedì al sabato",
+    "Anche su WhatsApp"
+  ],
+  "hours": [
+    [
+      "Lunedì - sabato",
+      "9:00-13:00, 16:00-20:00"
+    ],
+    [
+      "Domenica e festivi",
+      "Chiuso"
+    ]
+  ],
+  "closing_title": "Un capo da sistemare?",
+  "closing_text": "Passi in negozio, chiami o scriva su WhatsApp.",
+  "address": "Viale Marconi 35, 73100 Lecce",
+  "phone": "0832 700658",
+  "whatsapp": "393514233120",
+  "email": "merceriaesartoria@gmail.com"
+}
