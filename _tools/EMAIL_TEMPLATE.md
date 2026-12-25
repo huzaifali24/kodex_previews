@@ -1,3 +1,10 @@
+# CURRENT OFFER: CHRISTMAS DEAL (set by Huzaifa on 2026-12-26, valid until 2027-01-05)
+50% off ALL KodeX services. This OVERRIDES every price in any campaign doc, spec file or prompt (including "from $300" style lines and the doc's section 4 price) for every email you write: first emails, follow-ups, close-outs and replies to leads. Use the halved price and always show the original next to it:
+- US: complete site from $150 (usually $300). UK: from £125 (usually £250). Italy: da €175 (di solito €350). Australia: from A$225 (usually A$450). Canada, if ever re-enabled: from CA$200 (usually CA$400).
+- PRICE_LINE example: "Christmas deal: 50% off all services. Complete site from $150 instead of $300, one-time. Offer ends 5 January 2027." Translate for Italian leads (data: "L'offerta termina il 5 gennaio 2027").
+- CTA_TITLE or PILL may mention the deal, for example "Christmas deal: 50% off". Keep the rest of the copy factual; no extra urgency claims, no other discounts, no invented terms.
+- If a lead says yes during the offer period, quote the halved price and tell Huzaifa in the summary. After 2027-01-05, stop mentioning the deal and use the normal price from the doc again.
+
 # KodeX designed email (used by every campaign email)
 
 File: `_tools/email_template.html` (dark KodeX brand, based on Huzaifa's own blank template of 2026-12-26). Replace every `{{PLACEHOLDER}}`. Send the filled html as the html body, and the same words plus the preview link as the text body. All images are hosted at `https://huzaifali24.github.io/kodex_previews/brand/` (logo, 9 work thumbnails): never inline base64. The logo, brand colours (#32FF00 on black), section order, work grid, services grid and stats are fixed; do not edit them.
