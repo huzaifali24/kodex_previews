@@ -1,0 +1,49 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "decades-dance-fitness-glasgow",
+  "lang": "en",
+  "business_name": "Decades Dance Fitness",
+  "city": "Glasgow",
+  "eyebrow": "Dance fitness classes · Netherton and Bearsden, Glasgow",
+  "niche": "dance",
+  "tagline": "Dance fitness classes in Glasgow",
+  "intro": "Decades Dance Fitness runs cardio and low impact dance fitness classes at Netherton Community Centre and Bearsden Hub. £6 a class, or 10 classes for £45.",
+  "highlights": [
+    "£6 per class",
+    "10 classes for £45",
+    "Netherton",
+    "Bearsden Hub"
+  ],
+  "services_title": "Weekly classes",
+  "services_intro": "Classes run in terms. Ask for the next start dates.",
+  "services": [
+    {
+      "title": "Upbeat cardio dance fitness",
+      "text": "Mondays 7.15pm to 8.00pm at Netherton Community Centre.",
+      "price": "£6, or 10 for £45"
+    },
+    {
+      "title": "Low impact dance fitness",
+      "text": "Tuesdays 10.15am to 11.00am and Wednesdays 10.45am to 11.30am at Netherton Community Centre, and Mondays 11.15am to 12.00pm at Bearsden Hub.",
+      "price": "£6, or 10 for £45"
+    },
+    {
+      "title": "Chair-based boogie",
+      "text": "Tuesdays 11.15am to 11.50am at Netherton Community Centre.",
+      "price": "£4, or 10 for £30"
+    }
+  ],
+  "about_title": "Classes in Netherton and Bearsden",
+  "about": "Decades Dance Fitness teaches dance fitness in the north west of Glasgow, at Netherton Community Centre and at Bearsden Hub, 69 Drymen Road. Classes range from upbeat cardio to low impact and seated sessions.",
+  "about_points": [
+    "Netherton Community Centre",
+    "Bearsden Hub, 69 Drymen Road, G61 3QT",
+    "Cardio, low impact and chair-based classes"
+  ],
+  "closing_title": "Join a class",
+  "closing_text": "Email or call to ask about the next term and to reserve a place.",
+  "phone": "07495 935520",
+  "email": "decadesdancefitness@gmail.com",
+  "map_query": "Bearsden Hub, 69 Drymen Road, Bearsden G61 3QT"
+}

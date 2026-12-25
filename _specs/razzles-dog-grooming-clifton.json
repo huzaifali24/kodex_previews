@@ -1,0 +1,52 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "razzles-dog-grooming-clifton",
+  "lang": "en",
+  "business_name": "Razzles Dog Grooming",
+  "city": "Clifton, Nottingham",
+  "eyebrow": "Dog grooming · Clifton, Nottingham",
+  "niche": "pet",
+  "tagline": "One-to-one dog grooming in Clifton",
+  "intro": "Razzles Dog Grooming looks after dogs of all breeds at Monksway in Clifton, Nottingham. Every dog gets a one-to-one groom. Call or text to book.",
+  "highlights": [
+    "All breeds",
+    "One-to-one grooming",
+    "Deshed package from £30",
+    "Clifton, Nottingham"
+  ],
+  "services_title": "Grooming services",
+  "services_intro": "Call or text with your dog's breed and coat and you will get an answer on what they need.",
+  "services": [
+    {
+      "title": "Bath and blow-dry",
+      "text": "A thorough wash and blow-dry for a clean, fluffy coat."
+    },
+    {
+      "title": "Trims and shave-downs",
+      "text": "Trims and shave-downs done to suit your dog's breed and coat."
+    },
+    {
+      "title": "Coat maintenance",
+      "text": "Regular care to keep your dog's coat comfortable and tangle-free."
+    },
+    {
+      "title": "Deshed package",
+      "text": "A deshedding treatment with deshedding mud to cut down on loose hair.",
+      "price": "From £30"
+    }
+  ],
+  "about_title": "Grooming at Monksway",
+  "about": "Razzles Dog Grooming is a dog grooming business in Silverdale, Clifton, set up in August 2025. Dogs of all breeds are groomed one to one, so each dog gets full attention. The salon is at 32 Monksway.",
+  "about_points": [
+    "32 Monksway, Silverdale, Clifton",
+    "All breeds welcome",
+    "One-to-one grooming"
+  ],
+  "closing_title": "Book a groom",
+  "closing_text": "Call or text to book your dog in, or send an email.",
+  "address": "32 Monksway, Silverdale, Clifton, Nottingham",
+  "phone": "07378 531641",
+  "email": "razzlesdoggrooming@gmail.com",
+  "map_query": "32 Monksway, Silverdale, Clifton, Nottingham"
+}

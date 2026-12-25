@@ -1,0 +1,58 @@
+{
+  "anchor": "organic",
+  "accent": "sage",
+  "slug": "paws-up-pet-care-charlton",
+  "lang": "en",
+  "business_name": "Paws Up Pet Care",
+  "city": "Charlton, London",
+  "eyebrow": "Dog walking and pet visits · Charlton, SE London",
+  "niche": "pet",
+  "tagline": "Dog walks and pet visits in Charlton",
+  "intro": "Paws Up Pet Care walks dogs and looks in on pets in Charlton and across South East London. Prices are listed below. Call, text or email to book.",
+  "highlights": [
+    "Group walks from £16",
+    "Solo walks from £20",
+    "Pet visits from £12",
+    "SE London"
+  ],
+  "services_title": "Walks and visits",
+  "services_intro": "Prices for weekdays and weekends are shown.",
+  "services": [
+    {
+      "title": "Group dog walk",
+      "text": "A one-hour walk with up to five dogs. £16 on weekdays, £22 at weekends.",
+      "price": "From £16"
+    },
+    {
+      "title": "Solo dog walk",
+      "text": "A one-hour walk just for your dog. £20 on weekdays, £27 at weekends. A 30-minute walk can be arranged, with limited availability.",
+      "price": "From £20"
+    },
+    {
+      "title": "Pet visits and feeding",
+      "text": "A visit to feed and check on your pet. £12 on weekday days (9am to 4pm), £15 on weekdays out of hours, £17 at weekends.",
+      "price": "From £12"
+    }
+  ],
+  "about_title": "Pet care in Charlton",
+  "about": "Paws Up Pet Care is based in Charlton, South East London. It offers dog walks, in groups or one to one, and visits to feed and look after pets while you are out.",
+  "about_points": [
+    "Charlton, SE London",
+    "Group and solo walks",
+    "Weekday and weekend prices"
+  ],
+  "closing_title": "Book a walk or a visit",
+  "closing_text": "Call, text or email to book.",
+  "phone": "07494 177047",
+  "email": "Pawsupc@gmail.com",
+  "map_query": "Charlton, London SE7",
+  "photos": {
+    "hero": "pet/1782022491533-267c13b410bf-1600.jpg",
+    "about": "pet/1772437883387-8076cf660c65-1600.jpg",
+    "closing": "pet/1709777571247-39ad71a2d86e-1600.jpg",
+    "gallery": [
+      "pet/1588269845464-8993565cac3a-1600.jpg",
+      "pet/1772437883387-8076cf660c65-1600.jpg"
+    ]
+  }
+}
