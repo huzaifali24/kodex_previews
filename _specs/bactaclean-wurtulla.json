@@ -1,0 +1,51 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "bactaclean-wurtulla",
+ "lang": "en",
+ "business_name": "Bactaclean",
+ "city": "Wurtulla",
+ "niche": "domestic cleaning",
+ "eyebrow": "Air-conditioning cleaning · Sunshine Coast",
+ "tagline": "Split system air-conditioning cleaning, Sunshine Coast",
+ "intro": "Indoor coil, fan, drain pan and drain cleaned with environmentally friendly HVAC cleaning products.",
+ "highlights": [
+  "Split systems",
+  "Environmentally friendly products",
+  "Sunshine Coast",
+  "Free price estimate"
+ ],
+ "services_title": "What we clean",
+ "services_intro": "Call for a price estimate.",
+ "services": [
+  {
+   "title": "Indoor coil",
+   "text": "The indoor coil cleaned on split system air conditioners."
+  },
+  {
+   "title": "Fan",
+   "text": "The indoor fan cleaned so air moves freely."
+  },
+  {
+   "title": "Drain pan and drain",
+   "text": "The drain pan and drain cleaned and cleared."
+  },
+  {
+   "title": "Eco-friendly products",
+   "text": "Cleaning done with environmentally friendly HVAC products."
+  }
+ ],
+ "about_title": "About",
+ "about": "Bactaclean is based in Wurtulla on the Sunshine Coast and specialises in split system air-conditioning cleaning. It covers Gympie, the Sunshine Coast and hinterland, Caboolture, Brisbane, Ipswich, Toowoomba, Dalby and Chinchilla.",
+ "about_points": [
+  "Wurtulla, Queensland",
+  "Split system specialists",
+  "Gympie to Toowoomba"
+ ],
+ "closing_title": "Call for a price estimate",
+ "closing_text": "Call or email and tell us about your split system.",
+ "address": "Wurtulla, QLD 4575",
+ "phone": "0456 788 248",
+ "email": "bactaclean@gmail.com",
+ "map_query": "Wurtulla QLD"
+}

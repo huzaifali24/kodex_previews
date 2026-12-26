@@ -1,0 +1,74 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "jayden-pitman-plumbing-and-gas-wodonga",
+ "lang": "en",
+ "business_name": "Jayden Pitman Plumbing & Gas",
+ "city": "Wodonga",
+ "niche": "auto",
+ "eyebrow": "Plumbing and gas · Albury-Wodonga",
+ "tagline": "Plumbing and gasfitting across Albury-Wodonga",
+ "intro": "Residential and commercial plumbing, gasfitting, new homes, renovations and maintenance for Albury-Wodonga and surrounding areas.",
+ "highlights": [
+  "Plumbing",
+  "Gasfitting",
+  "Open 7 days",
+  "Albury-Wodonga"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Call or email with the job and where it is.",
+ "services": [
+  {
+   "title": "Residential and domestic",
+   "text": "Repairs, upgrades and everyday plumbing for the home."
+  },
+  {
+   "title": "New homes and renovations",
+   "text": "Plumbing for new builds, extensions and renovation projects."
+  },
+  {
+   "title": "Gasfitting",
+   "text": "Gas installation and fitting for homes and businesses."
+  },
+  {
+   "title": "Excavations",
+   "text": "Trenching and excavation work for plumbing and drainage jobs."
+  },
+  {
+   "title": "Commercial",
+   "text": "Plumbing for shops, offices and other commercial sites."
+  },
+  {
+   "title": "Maintenance",
+   "text": "Ongoing plumbing maintenance so small problems stay small."
+  }
+ ],
+ "about_title": "About",
+ "about": "Jayden Pitman Plumbing & Gas is a plumbing and gasfitting business based in Wodonga, working across Albury-Wodonga and the surrounding area. Get in touch with the job and they will come back to you.",
+ "about_points": [
+  "Albury-Wodonga and surrounds",
+  "Residential and commercial",
+  "Plumbing and gas"
+ ],
+ "closing_title": "Need a plumber?",
+ "closing_text": "Call or email with what needs doing.",
+ "hours": [
+  [
+   "Monday to Sunday",
+   "7am to 5pm"
+  ]
+ ],
+ "address": "Wodonga, VIC",
+ "phone": "0431 007 784",
+ "email": "jpitmanplumbing@gmail.com",
+ "map_query": "Wodonga VIC",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "auto/1619642751034-765dfdf7c58e-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "gallery": [
+   "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+   "auto/1619642751034-765dfdf7c58e-1600.jpg"
+  ]
+ }
+}

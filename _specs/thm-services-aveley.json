@@ -1,0 +1,59 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "thm-services-aveley",
+ "lang": "en",
+ "business_name": "THM Services",
+ "city": "Aveley",
+ "niche": "painting",
+ "eyebrow": "Handyman and trade services · Aveley WA",
+ "tagline": "Handyman and trade work from Aveley, WA",
+ "intro": "Carpentry, painting, fencing, decking, pergolas and repairs, plus custom 3D printing and laser cutting.",
+ "highlights": [
+  "Carpentry",
+  "Painting",
+  "Decking",
+  "Custom parts"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Send a message with the job and the suburb.",
+ "services": [
+  {
+   "title": "Bathroom work",
+   "text": "Bathroom repairs and updates."
+  },
+  {
+   "title": "Carpentry and painting",
+   "text": "Interior and exterior painting and decorating, fencing, decking and pergolas."
+  },
+  {
+   "title": "Doors and sliders",
+   "text": "Door and slider repairs and fitting."
+  },
+  {
+   "title": "Crack repairs",
+   "text": "Repairs to cracks around doorways and windows."
+  },
+  {
+   "title": "3D printing and laser cutting",
+   "text": "Replacement parts, custom brackets and engraving."
+  },
+  {
+   "title": "Wedding decor hire",
+   "text": "Decor hire for weddings."
+  }
+ ],
+ "about_title": "About",
+ "about": "THM Services is a handyman and trade business in Aveley, WA, started by Terry in 1998 and now run by his son Jared. Customers in Eden Hill and Aveley have left testimonials on the page.",
+ "about_points": [
+  "Aveley, Western Australia",
+  "Family business since 1998",
+  "Trade work and custom parts"
+ ],
+ "closing_title": "Need a hand?",
+ "closing_text": "Call or email with the job.",
+ "address": "Aveley, WA",
+ "phone": "0415 991 497",
+ "email": "thmservices.au@gmail.com",
+ "map_query": "Aveley WA"
+}

@@ -1,0 +1,59 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "robs-handyman-service-newcastle",
+ "lang": "en",
+ "business_name": "Rob's Handyman Service",
+ "city": "Newcastle",
+ "niche": "painting",
+ "eyebrow": "Handyman · Newcastle NSW",
+ "tagline": "Handyman jobs done around Newcastle",
+ "intro": "Maintenance, carpentry, painting, fencing and odd jobs for homes in Newcastle and nearby suburbs.",
+ "highlights": [
+  "Maintenance",
+  "Carpentry",
+  "Painting",
+  "Fencing"
+ ],
+ "services_title": "What gets fixed",
+ "services_intro": "Send a message with the job and the suburb.",
+ "services": [
+  {
+   "title": "Maintenance and odd jobs",
+   "text": "General repairs and the small jobs around the house."
+  },
+  {
+   "title": "Carpentry",
+   "text": "Decks, pergolas, doors and windows."
+  },
+  {
+   "title": "Painting",
+   "text": "Interior and exterior painting, plus plaster and gyprock repairs."
+  },
+  {
+   "title": "Fencing",
+   "text": "Fence repairs and installation."
+  },
+  {
+   "title": "Tiling and gutters",
+   "text": "Tiling work and gutter repairs."
+  },
+  {
+   "title": "Kitchens and assembly",
+   "text": "Kitchen installation, appliance and flatpack assembly."
+  }
+ ],
+ "about_title": "About",
+ "about": "Rob's Handyman Service covers Newcastle and nearby suburbs including Dudley, Charlestown, Redhead, Swansea and Mayfield. Tell Rob what needs doing and he will get back to you.",
+ "about_points": [
+  "Newcastle and nearby suburbs",
+  "Maintenance, carpentry, painting",
+  "Contact any time"
+ ],
+ "closing_title": "Got a job that needs doing?",
+ "closing_text": "Call or email with the job and your suburb.",
+ "address": "Newcastle, NSW",
+ "phone": "0422 729 205",
+ "email": "rrichards27331@hotmail.com",
+ "map_query": "Newcastle NSW"
+}

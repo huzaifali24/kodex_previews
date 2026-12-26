@@ -1,0 +1,58 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "think-rich-mobile-bookkeeping-eleebana",
+ "lang": "en",
+ "business_name": "Think Rich Mobile Bookkeeping",
+ "city": "Eleebana",
+ "niche": "tutoring",
+ "eyebrow": "Mobile bookkeeping · Lake Macquarie",
+ "tagline": "Mobile bookkeeping for Lake Macquarie businesses",
+ "intro": "Bookkeeping in Xero, MYOB and QuickBooks from a registered BAS agent, based in Eleebana on Lake Macquarie.",
+ "highlights": [
+  "Registered BAS Agent",
+  "Xero",
+  "MYOB",
+  "QuickBooks"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Tell us which software you use and what needs sorting.",
+ "services": [
+  {
+   "title": "Bookkeeping",
+   "text": "Day-to-day books kept accurate and up to date."
+  },
+  {
+   "title": "Xero",
+   "text": "Specialist support for businesses running on Xero."
+  },
+  {
+   "title": "MYOB",
+   "text": "Bookkeeping and tidy-ups for MYOB users."
+  },
+  {
+   "title": "QuickBooks",
+   "text": "Bookkeeping and tidy-ups for QuickBooks users."
+  },
+  {
+   "title": "BAS agent services",
+   "text": "Registered BAS Agent help with your business activity statements."
+  }
+ ],
+ "about_title": "About",
+ "about": "Think Rich Mobile Bookkeeping is a mobile bookkeeping service based in Eleebana, on Lake Macquarie. It supports small businesses in Xero, MYOB and QuickBooks and is a registered BAS agent.",
+ "about_points": [
+  "Eleebana, Lake Macquarie",
+  "Registered BAS Agent",
+  "Xero, MYOB and QuickBooks"
+ ],
+ "closing_title": "Get your books sorted",
+ "closing_text": "Call or email and say which software you use.",
+ "address": "Eleebana, Lake Macquarie, NSW",
+ "phone": "0414 806 480",
+ "email": "thinkrichbookkeeping@gmail.com",
+ "map_query": "Eleebana NSW",
+ "photos": {
+  "hero": "tutoring/1454165804606-c3d57bc86b40-1600.jpg"
+ }
+}
