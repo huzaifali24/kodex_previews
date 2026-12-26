@@ -1,0 +1,58 @@
+{
+ "anchor": "organic",
+ "accent": "ochre",
+ "slug": "walkiees-rustington",
+ "lang": "en",
+ "business_name": "Walkiees",
+ "city": "Rustington",
+ "niche": "pet",
+ "eyebrow": "Dog walking · Rustington, Angmering and East Preston",
+ "tagline": "Small group dog walks in Rustington",
+ "intro": "Walkiees, Go-With-Jo, walks dogs in Rustington, Angmering and East Preston. Small group walks and one-to-one walks, with prices listed below.",
+ "highlights": [
+  "Small group walk £15",
+  "One-to-one walk £20",
+  "Fully insured",
+  "DBS checked"
+ ],
+ "services_title": "Walks and prices",
+ "services_intro": "One-hour weekday walks.",
+ "services": [
+  {
+   "title": "Small group walk",
+   "text": "A one-hour weekday walk in a small group. Two dogs from the same home are £25.",
+   "price": "£15"
+  },
+  {
+   "title": "One-to-one walk",
+   "text": "A one-hour weekday walk just for your dog.",
+   "price": "£20"
+  },
+  {
+   "title": "Socialisation",
+   "text": "Time with other dogs as part of a small group walk."
+  }
+ ],
+ "about_title": "Dog walking by Jo",
+ "about": "Walkiees, Go-With-Jo, covers Rustington, Angmering and East Preston. The owner is fully insured, a pet first aider and DBS checked.",
+ "about_points": [
+  "Rustington, Angmering, East Preston",
+  "Fully insured",
+  "Pet first aider",
+  "DBS checked"
+ ],
+ "closing_title": "Book a walk",
+ "closing_text": "Call or email to book.",
+ "phone": "07967 889151",
+ "email": "walkiees@gmail.com",
+ "map_query": "Rustington, West Sussex",
+ "photos": {
+  "hero": "pet/1782022491533-267c13b410bf-1600.jpg",
+  "about": "pet/1709777571247-39ad71a2d86e-1600.jpg",
+  "closing": "pet/1588269845464-8993565cac3a-1600.jpg",
+  "gallery": [
+   "pet/1772437883387-8076cf660c65-1600.jpg",
+   "pet/1709777571247-39ad71a2d86e-1600.jpg"
+  ]
+ }
+}

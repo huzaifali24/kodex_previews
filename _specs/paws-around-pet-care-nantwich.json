@@ -1,0 +1,72 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "paws-around-pet-care-nantwich",
+ "lang": "en",
+ "business_name": "Paws Around Pet Care",
+ "city": "Nantwich",
+ "niche": "pet",
+ "eyebrow": "Dog walking and pet sitting · Nantwich",
+ "tagline": "Dog walking and pet sitting in Nantwich",
+ "intro": "Paws Around Pet Care offers dog walking, pet sitting, puppy sitting and cat visits in Nantwich. Weekdays 8am to 6pm, weekends by request.",
+ "highlights": [
+  "30 minutes £9",
+  "60 minutes £15",
+  "Fully insured",
+  "DBS checked"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "Walk prices are £9 for 30 minutes, £12 for 45 minutes and £15 for 60 minutes, plus £3 for each additional dog. Prices can also be tailored to your needs.",
+ "services": [
+  {
+   "title": "Dog walking",
+   "text": "Walks of 30, 45 or 60 minutes. £3 extra for each additional dog.",
+   "price": "From £9"
+  },
+  {
+   "title": "Pet sitting",
+   "text": "Care for your pets while you are away."
+  },
+  {
+   "title": "Puppy sitting",
+   "text": "Visits and care for puppies."
+  },
+  {
+   "title": "Cat visits",
+   "text": "A visit to feed and check on your cat."
+  }
+ ],
+ "about_title": "Pet care in Nantwich",
+ "about": "Paws Around Pet Care is run by Sharon in Nantwich. It is fully insured and DBS checked, and works Monday to Friday from 8am to 6pm, with weekends available by request.",
+ "about_points": [
+  "Run by Sharon",
+  "Fully insured",
+  "DBS checked",
+  "Mon to Fri, 8am to 6pm"
+ ],
+ "closing_title": "Book a walk or a visit",
+ "closing_text": "Call, WhatsApp or email to book.",
+ "hours": [
+  [
+   "Monday to Friday",
+   "8:00 to 18:00"
+  ],
+  [
+   "Weekends",
+   "By request"
+  ]
+ ],
+ "phone": "07713 901495",
+ "whatsapp": "447713901495",
+ "email": "pawsaround.nantwich@gmail.com",
+ "map_query": "Nantwich, Cheshire",
+ "photos": {
+  "hero": "pet/1772437883387-8076cf660c65-1600.jpg",
+  "about": "pet/1588269845464-8993565cac3a-1600.jpg",
+  "closing": "pet/1782022491533-267c13b410bf-1600.jpg",
+  "gallery": [
+   "pet/1709777571247-39ad71a2d86e-1600.jpg",
+   "pet/1588269845464-8993565cac3a-1600.jpg"
+  ]
+ }
+}

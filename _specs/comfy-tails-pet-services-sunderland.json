@@ -1,0 +1,71 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "comfy-tails-pet-services-sunderland",
+ "lang": "en",
+ "business_name": "Comfy Tails Pet Services",
+ "city": "Sunderland",
+ "niche": "pet",
+ "eyebrow": "Dog walking, boarding and pet visits · Sunderland",
+ "tagline": "Dog walks, boarding and pet visits in Sunderland",
+ "intro": "Comfy Tails Pet Services is run by Anthony and covers the SR1, SR2, SR3 and SR4 postcodes. Call, text or email to book.",
+ "highlights": [
+  "Solo and group walks",
+  "Home boarding £35 a day",
+  "Visits from £10",
+  "SR1 to SR4"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "Prices as listed by Comfy Tails Pet Services.",
+ "services": [
+  {
+   "title": "Solo dog walks",
+   "text": "A walk just for your dog."
+  },
+  {
+   "title": "Group dog walks",
+   "text": "Walks for up to three dogs."
+  },
+  {
+   "title": "Dog home boarding",
+   "text": "Your dog stays in a home. Minimum of 3 days.",
+   "price": "£35 per day"
+  },
+  {
+   "title": "Dog and puppy drop-ins",
+   "text": "A 20-minute visit for your dog or puppy.",
+   "price": "£10"
+  },
+  {
+   "title": "Cat visits",
+   "text": "A 20-minute visit to feed and check on your cat.",
+   "price": "£10"
+  },
+  {
+   "title": "Small animal visits",
+   "text": "A 20-minute visit for small animals.",
+   "price": "£10"
+  }
+ ],
+ "about_title": "Pet care in Sunderland",
+ "about": "Comfy Tails Pet Services is run by Anthony in Sunderland. It offers dog walks, home boarding for dogs and short visits for dogs, cats and small animals across the SR1 to SR4 postcodes.",
+ "about_points": [
+  "Run by Anthony",
+  "SR1, SR2, SR3, SR4",
+  "Walks, boarding and visits"
+ ],
+ "closing_title": "Book a walk or a visit",
+ "closing_text": "Call, text or email to book.",
+ "phone": "07460 428070",
+ "email": "Comfytails.info@gmail.com",
+ "map_query": "Sunderland, Tyne and Wear",
+ "photos": {
+  "hero": "pet/1709777571247-39ad71a2d86e-1600.jpg",
+  "about": "pet/1782022491533-267c13b410bf-1600.jpg",
+  "closing": "pet/1772437883387-8076cf660c65-1600.jpg",
+  "gallery": [
+   "pet/1588269845464-8993565cac3a-1600.jpg",
+   "pet/1772437883387-8076cf660c65-1600.jpg"
+  ]
+ }
+}
