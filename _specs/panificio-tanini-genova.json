@@ -1,0 +1,48 @@
+{
+  "anchor": "lofi",
+  "accent": "riso",
+  "slug": "panificio-tanini-genova",
+  "lang": "it",
+  "business_name": "Panificio Tanini",
+  "city": "Genova",
+  "eyebrow": "Panificio e pasticceria a Genova",
+  "niche": "bakery",
+  "tagline": "Pane, focaccia e pasticceria a Genova",
+  "intro": "Panificio e pasticceria in via Giulio Tanini a Genova: pane, pizza, focaccia e dolci.",
+  "highlights": [
+    "Pane",
+    "Pizza",
+    "Focaccia",
+    "Pasticceria"
+  ],
+  "services_title": "Dal forno",
+  "services": [
+    {
+      "title": "Pane",
+      "text": "Pane tutti i giorni, con varianti diverse nei vari giorni della settimana."
+    },
+    {
+      "title": "Pizza e focaccia",
+      "text": "Pizza e focaccia dal forno."
+    },
+    {
+      "title": "Pasticceria",
+      "text": "Dolci e pasticceria."
+    },
+    {
+      "title": "Pane biologico",
+      "text": "Pane biologico in alcuni giorni della settimana."
+    }
+  ],
+  "about": "Panificio Tanini Pasticceria si trova in via Giulio Tanini 80r a Genova. Prepara pane, pizza, focaccia e pasticceria.",
+  "about_points": [
+    "Via Giulio Tanini 80r, Genova",
+    "Pane, pizza, focaccia",
+    "Pasticceria"
+  ],
+  "closing_title": "Passa a trovarci?",
+  "closing_text": "Chiami il panificio per informazioni e ordinazioni.",
+  "address": "Via Giulio Tanini 80r, Genova",
+  "phone": "010 859 7686",
+  "email": "panificiotanini@gmail.com"
+}

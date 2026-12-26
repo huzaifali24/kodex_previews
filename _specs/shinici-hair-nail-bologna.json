@@ -1,0 +1,57 @@
+{
+  "anchor": "organic",
+  "accent": "terracotta",
+  "slug": "shinici-hair-nail-bologna",
+  "lang": "it",
+  "business_name": "Shinici Hair & Nail",
+  "city": "Bologna",
+  "eyebrow": "Parrucchiere a Bologna",
+  "niche": "salon",
+  "tagline": "Taglio, colore e piega in via San Vitale a Bologna",
+  "intro": "Parrucchiere in via San Vitale a Bologna: tagli donna e uomo, piega, colore e trattamenti.",
+  "highlights": [
+    "Taglio donna e uomo",
+    "Colore",
+    "Piega",
+    "Aperto il sabato"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Taglio donna e piega",
+      "text": "Taglio e piega per lei."
+    },
+    {
+      "title": "Taglio uomo",
+      "text": "Taglio uomo, anche con barba."
+    },
+    {
+      "title": "Colore e schiariture",
+      "text": "Colorazione, shatush, balayage e degradè."
+    },
+    {
+      "title": "Trattamenti",
+      "text": "Stiratura alla cheratina e permanente."
+    }
+  ],
+  "about": "Shinici Hair & Nail si trova in via San Vitale 40/A a Bologna, ed è aperto dal lunedì al sabato con orario continuato.",
+  "about_points": [
+    "Via San Vitale 40/A, Bologna",
+    "Lunedì - sabato, orario continuato"
+  ],
+  "hours": [
+    [
+      "Lunedì - sabato",
+      "9:00-20:00"
+    ],
+    [
+      "Domenica",
+      "Chiuso"
+    ]
+  ],
+  "closing_title": "Vuole prenotare?",
+  "closing_text": "Chiami il salone per fissare un appuntamento.",
+  "address": "Via San Vitale 40/A, 40125 Bologna",
+  "phone": "333 444 7015",
+  "email": "shinicihair.nail@gmail.com"
+}

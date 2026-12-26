@@ -1,0 +1,61 @@
+{
+  "anchor": "industrial",
+  "accent": "green",
+  "slug": "nifra-servizi-bari",
+  "lang": "it",
+  "business_name": "NIFRA servizi",
+  "city": "Bari",
+  "eyebrow": "Sgomberi e traslochi a Bari",
+  "niche": "domestic cleaning",
+  "tagline": "Sgomberi, traslochi e pulizie a Bari e provincia",
+  "intro": "Sgomberi, traslochi, pulizie, facchinaggio, trasporti e disinfestazioni a Bari e provincia.",
+  "highlights": [
+    "Sgomberi",
+    "Traslochi",
+    "Pulizie",
+    "Disinfestazioni"
+  ],
+  "services_title": "Servizi",
+  "services": [
+    {
+      "title": "Sgomberi",
+      "text": "Svuotamento di appartamenti, cantine e locali."
+    },
+    {
+      "title": "Traslochi",
+      "text": "Traslochi a Bari e provincia, e in alcuni casi anche altrove in Italia."
+    },
+    {
+      "title": "Pulizie",
+      "text": "Servizi di pulizia per case e locali."
+    },
+    {
+      "title": "Facchinaggio e trasporti",
+      "text": "Movimentazione e trasporto di mobili e merci."
+    },
+    {
+      "title": "Disinfestazioni",
+      "text": "Interventi di disinfestazione."
+    }
+  ],
+  "about": "NIFRA servizi di Ciro Riccardi ha sede in Strada S. Girolamo a Bari. Lavora a Bari e provincia e, per alcuni lavori, anche in altre zone d'Italia.",
+  "about_points": [
+    "Strada S. Girolamo 61, Bari",
+    "Bari e provincia",
+    "P.IVA 08225740722"
+  ],
+  "closing_title": "Deve sgomberare o traslocare?",
+  "closing_text": "Chiami o scriva a NIFRA servizi per descrivere il lavoro da fare.",
+  "address": "Strada S. Girolamo 61, 70132 Bari",
+  "phone": "389 519 6922",
+  "email": "nifraservizi@gmail.com",
+  "photos": {
+    "hero": "domestic-cleaning/1581578731548-c64695cc6952-1600.jpg",
+    "about": "domestic-cleaning/1563453392212-326f5e854473-1600.jpg",
+    "closing": "domestic-cleaning/1585421514284-efb74c2b69ba-1600.jpg",
+    "gallery": [
+      "domestic-cleaning/1585421514284-efb74c2b69ba-1600.jpg",
+      "domestic-cleaning/1563453392212-326f5e854473-1600.jpg"
+    ]
+  }
+}

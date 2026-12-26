@@ -1,0 +1,52 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "autoscuola-leader-perugia",
+  "lang": "it",
+  "business_name": "Autoscuola Leader",
+  "city": "Ponte Pattoli, Perugia",
+  "eyebrow": "Autoscuola a Ponte Pattoli",
+  "niche": "generic",
+  "tagline": "L'autoscuola di Ponte Pattoli, a Perugia",
+  "intro": "Autoscuola in via del Pino a Ponte Pattoli, aperta dal lunedì al venerdì dalle 16:00 alle 19:30.",
+  "highlights": [
+    "Ponte Pattoli",
+    "Lun-Ven 16:00-19:30",
+    "Telefono 075 694397"
+  ],
+  "services_title": "Per iniziare",
+  "services": [
+    {
+      "title": "Informazioni sui corsi",
+      "text": "Chiami o passi in sede per sapere come iscriversi."
+    },
+    {
+      "title": "Orari di apertura",
+      "text": "Dal lunedì al venerdì dalle 16:00 alle 19:30."
+    },
+    {
+      "title": "Dove siamo",
+      "text": "Via del Pino 80, Ponte Pattoli, Perugia."
+    }
+  ],
+  "about": "Autoscuola Leader si trova in via del Pino 80 a Ponte Pattoli, nel comune di Perugia. La sede è aperta dal lunedì al venerdì nel pomeriggio.",
+  "about_points": [
+    "Via del Pino 80, Ponte Pattoli",
+    "Lunedì - venerdì 16:00-19:30"
+  ],
+  "hours": [
+    [
+      "Lunedì - venerdì",
+      "16:00-19:30"
+    ],
+    [
+      "Sabato",
+      "Chiuso"
+    ]
+  ],
+  "closing_title": "Vuole iscriversi?",
+  "closing_text": "Chiami l'autoscuola o passi in sede negli orari di apertura.",
+  "address": "Via del Pino 80, Ponte Pattoli, Perugia",
+  "phone": "075 694397",
+  "email": "autoscuola.leader@virgilio.it"
+}

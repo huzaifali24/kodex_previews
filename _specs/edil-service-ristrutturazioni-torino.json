@@ -1,0 +1,62 @@
+{
+  "anchor": "swiss",
+  "accent": "orange",
+  "slug": "edil-service-ristrutturazioni-torino",
+  "lang": "it",
+  "business_name": "Edil Service Ristrutturazioni",
+  "city": "Torino",
+  "eyebrow": "Ristrutturazioni a Torino",
+  "niche": "painting",
+  "tagline": "Ristrutturazioni e manutenzioni edili a Torino",
+  "intro": "Ristrutturazione e manutenzione di case, edifici, aziende e pubbliche amministrazioni, con impianti, bagni, pavimenti e serramenti.",
+  "highlights": [
+    "Ristrutturazioni",
+    "Bagni",
+    "Impianti",
+    "Serramenti"
+  ],
+  "services_title": "Lavori",
+  "services": [
+    {
+      "title": "Ristrutturazione bagni",
+      "text": "Rifacimento del bagno, con posa di piastrelle e sanitari."
+    },
+    {
+      "title": "Impianti",
+      "text": "Impianti idraulici, elettrici e di riscaldamento."
+    },
+    {
+      "title": "Pavimenti e rivestimenti",
+      "text": "Posa di pavimenti e piastrelle."
+    },
+    {
+      "title": "Porte e finestre",
+      "text": "Sostituzione e installazione di serramenti."
+    },
+    {
+      "title": "Isolamento",
+      "text": "Interventi di isolamento per case ed edifici."
+    },
+    {
+      "title": "Climatizzazione e caldaie",
+      "text": "Condizionatori, pannelli solari e manutenzione delle caldaie."
+    }
+  ],
+  "about": "Edil Service Ristrutturazioni, di Pilotti Andrea, ha sede in Piazza Crispi a Torino. Esegue ristrutturazioni e manutenzioni per case, edifici, aziende e pubbliche amministrazioni.",
+  "about_points": [
+    "Piazza Crispi 60, Torino",
+    "Case, edifici, aziende e pubbliche amministrazioni",
+    "P.IVA 09902000018"
+  ],
+  "hours": [
+    [
+      "Lunedì - venerdì",
+      "8:00-17:00"
+    ]
+  ],
+  "closing_title": "Deve ristrutturare?",
+  "closing_text": "Chiami o scriva a Edil Service per descrivere il lavoro da fare.",
+  "address": "Piazza Crispi 60, 10155 Torino",
+  "phone": "011 427 8254",
+  "email": "edilservice21@gmail.com"
+}
