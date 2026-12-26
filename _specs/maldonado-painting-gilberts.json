@@ -1,0 +1,48 @@
+{
+ "anchor": "swiss",
+ "accent": "red",
+ "slug": "maldonado-painting-gilberts",
+ "lang": "en",
+ "business_name": "Maldonado Painting",
+ "city": "Gilberts, IL",
+ "niche": "painting",
+ "tagline": "Interior and exterior painting in Gilberts",
+ "intro": "Maldonado Painting offers residential painting, inside and out, plus power washing, in Gilberts, Illinois.",
+ "highlights": [
+  "Residential painting",
+  "Interior",
+  "Exterior",
+  "Power washing"
+ ],
+ "services_title": "Services",
+ "services": [
+  {
+   "title": "Residential painting",
+   "text": "Painting for homes."
+  },
+  {
+   "title": "Interior painting",
+   "text": "Painting for rooms inside your home."
+  },
+  {
+   "title": "Exterior painting",
+   "text": "Painting for the outside of your home."
+  },
+  {
+   "title": "Power washing",
+   "text": "Power washing for exterior surfaces."
+  }
+ ],
+ "about_title": "About Maldonado Painting",
+ "about": "Maldonado Painting is a house painting business in Gilberts, Illinois, covering interior and exterior work and power washing.",
+ "about_points": [
+  "Gilberts, IL",
+  "Interior and exterior",
+  "Power washing"
+ ],
+ "closing_title": "Ask about your painting job",
+ "closing_text": "Call 847-331-9088 or email Maldonadopainting7@gmail.com.",
+ "phone": "847-331-9088",
+ "email": "Maldonadopainting7@gmail.com",
+ "map_query": "Gilberts, IL 60136"
+}

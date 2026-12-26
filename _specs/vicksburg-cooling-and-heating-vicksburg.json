@@ -1,0 +1,52 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "vicksburg-cooling-and-heating-vicksburg",
+ "lang": "en",
+ "business_name": "Vicksburg Cooling & Heating, Inc",
+ "city": "Vicksburg, MS",
+ "niche": "electrical",
+ "tagline": "Air conditioning and heating in Vicksburg",
+ "intro": "Vicksburg Cooling & Heating, Inc repairs and replaces air conditioning and heating systems in Vicksburg, Mississippi.",
+ "highlights": [
+  "AC repair",
+  "Heating repair",
+  "System replacement",
+  "Maintenance"
+ ],
+ "services_title": "Services",
+ "services": [
+  {
+   "title": "Air conditioning repair",
+   "text": "Repairs for AC systems."
+  },
+  {
+   "title": "Heating repair",
+   "text": "Repairs for heating systems."
+  },
+  {
+   "title": "HVAC system replacement",
+   "text": "Replacement of your HVAC system."
+  },
+  {
+   "title": "Preventive maintenance",
+   "text": "Regular maintenance for your system."
+  }
+ ],
+ "about_title": "About Vicksburg Cooling & Heating",
+ "about": "Vicksburg Cooling & Heating, Inc is an HVAC company on Mt. Alban Road in Vicksburg, Mississippi. Call to talk through a repair or a replacement, or text to reach the office.",
+ "about_points": [
+  "4397 Mt. Alban Rd.",
+  "Call (601) 636-3193",
+  "Text (601) 456-2081"
+ ],
+ "closing_title": "Talk to us about your system",
+ "closing_text": "Call (601) 636-3193, text (601) 456-2081, or email Vch1970@currently.com.",
+ "address": "4397 Mt. Alban Rd., Vicksburg, MS 39183",
+ "phone": "(601) 636-3193",
+ "email": "Vch1970@currently.com",
+ "map_query": "4397 Mt. Alban Rd., Vicksburg, MS 39183",
+ "photos": {
+  "hero": "electrical/1635335874521-7987db781153-1600.jpg"
+ }
+}

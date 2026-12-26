@@ -1,0 +1,62 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "sewer-ratz-plumbing-wichita",
+ "lang": "en",
+ "business_name": "Sewer Ratz Plumbing LLC",
+ "city": "Wichita, KS",
+ "niche": "electrical",
+ "tagline": "Drains, sewers and water heaters in Wichita",
+ "intro": "Sewer Ratz Plumbing LLC handles clogged drains, sewer cleaning, water heaters, sump pumps and more for Wichita customers. Prices are listed up front.",
+ "highlights": [
+  "Drain cleaning",
+  "Sewer cleaning",
+  "Water heaters",
+  "Prices listed"
+ ],
+ "services_title": "Services and prices",
+ "services_intro": "Starting prices as listed by Sewer Ratz Plumbing.",
+ "services": [
+  {
+   "title": "Drain cleaning",
+   "text": "Drains 2 inches and below.",
+   "price": "$90"
+  },
+  {
+   "title": "Sewer cleaning",
+   "text": "Cleaning for clogged sewer lines.",
+   "price": "$125-$150"
+  },
+  {
+   "title": "Water heaters",
+   "text": "Water heater replacement and repair.",
+   "price": "$775+"
+  },
+  {
+   "title": "Sump pumps",
+   "text": "Sump pump installation and service.",
+   "price": "$300+"
+  },
+  {
+   "title": "Garbage disposals",
+   "text": "Garbage disposal installation.",
+   "price": "$250+"
+  },
+  {
+   "title": "Faucets and ejectors",
+   "text": "Outside faucets from $175, sewage ejectors from $580, Delta faucets priced per job."
+  }
+ ],
+ "about_title": "About Sewer Ratz Plumbing",
+ "about": "Sewer Ratz Plumbing LLC is a plumbing company in Wichita, Kansas. It lists its prices for common jobs and a labor rate of $90 per hour.",
+ "about_points": [
+  "Based in Wichita, KS",
+  "Labor rate $90/hr",
+  "Prices listed for common jobs"
+ ],
+ "closing_title": "Need a plumber in Wichita?",
+ "closing_text": "Call (316) 200-9588 or (620) 899-8838, or email sewerratzplumbingllc@gmail.com.",
+ "phone": "(316) 200-9588",
+ "email": "sewerratzplumbingllc@gmail.com",
+ "map_query": "Wichita, KS 67203 plumbing"
+}

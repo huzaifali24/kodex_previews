@@ -1,0 +1,54 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "manuels-auto-repair-fredericksburg",
+ "lang": "en",
+ "business_name": "Manuel's Auto Repair",
+ "city": "Fredericksburg, VA",
+ "niche": "auto",
+ "tagline": "Body work and car care in Fredericksburg",
+ "intro": "Manuel's Auto Repair does body work repair, vehicle customization and preventative maintenance in Fredericksburg, Virginia.",
+ "highlights": [
+  "Body work repair",
+  "Vehicle customization",
+  "Preventative maintenance"
+ ],
+ "services_title": "What we do",
+ "services": [
+  {
+   "title": "Body work repair",
+   "text": "Repair for body damage on your vehicle."
+  },
+  {
+   "title": "Vehicle customization",
+   "text": "Custom work to make a vehicle your own."
+  },
+  {
+   "title": "Preventative maintenance",
+   "text": "Regular upkeep to catch problems early."
+  }
+ ],
+ "about_title": "About Manuel's Auto Repair",
+ "about": "Manuel's Auto Repair is an auto shop on Potomac Creek Drive in Fredericksburg, Virginia. It is open Monday to Saturday.",
+ "about_points": [
+  "37 Potomac Creek Dr #107",
+  "Open Monday to Saturday",
+  "Two phone lines"
+ ],
+ "closing_title": "Visit or call the shop",
+ "closing_text": "Call (540) 602-7516 or (540) 602-7532, or email manuelsautorepairllc@gmail.com.",
+ "hours": [
+  [
+   "Mon-Fri",
+   "9:00am - 5:00pm"
+  ],
+  [
+   "Sat",
+   "9:00am - 3:00pm"
+  ]
+ ],
+ "address": "37 Potomac Creek Dr #107, Fredericksburg, VA 22405",
+ "phone": "(540) 602-7516",
+ "email": "manuelsautorepairllc@gmail.com",
+ "map_query": "37 Potomac Creek Dr #107, Fredericksburg, VA 22405"
+}

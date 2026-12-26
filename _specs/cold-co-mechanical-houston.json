@@ -1,0 +1,49 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "cold-co-mechanical-houston",
+ "lang": "en",
+ "business_name": "Cold-co Mechanical Services",
+ "city": "Houston, TX",
+ "niche": "electrical",
+ "tagline": "AC and heating service in Houston",
+ "intro": "Cold-co Mechanical Services installs, maintains and repairs air conditioning and heating systems in Houston, Texas. Call or text to book an appointment.",
+ "highlights": [
+  "AC installation",
+  "AC repair",
+  "Heating",
+  "By appointment"
+ ],
+ "services_title": "Services",
+ "services_intro": "Service, installation and maintenance.",
+ "services": [
+  {
+   "title": "AC installation",
+   "text": "New air conditioning systems installed."
+  },
+  {
+   "title": "AC maintenance",
+   "text": "Regular maintenance to keep a system running."
+  },
+  {
+   "title": "AC repair",
+   "text": "Repairs for air conditioning that has stopped working."
+  },
+  {
+   "title": "Heating services",
+   "text": "Heating service, installation and maintenance."
+  }
+ ],
+ "about_title": "About Cold-co Mechanical",
+ "about": "Cold-co Mechanical Services is an AC and heating company in Houston, Texas. Visits are by appointment, and you can call or text to arrange one.",
+ "about_points": [
+  "Houston, TX",
+  "Call or text",
+  "Visits by appointment"
+ ],
+ "closing_title": "Book an appointment",
+ "closing_text": "Call or text 346-636-9714, or email Coldcomech@yahoo.com.",
+ "phone": "346-636-9714",
+ "email": "Coldcomech@yahoo.com",
+ "map_query": "Houston, TX"
+}
