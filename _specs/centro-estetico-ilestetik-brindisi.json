@@ -1,0 +1,75 @@
+{
+ "anchor": "organic",
+ "accent": "clay",
+ "slug": "centro-estetico-ilestetik-brindisi",
+ "lang": "it",
+ "business_name": "Centro estetico ilestetik",
+ "city": "Brindisi",
+ "eyebrow": "Centro estetico a Brindisi",
+ "niche": "beauty centre",
+ "tagline": "Estetica viso e corpo a Brindisi",
+ "intro": "Trattamenti per il viso e per il corpo, estetica di base e apparecchiature in Via Asinio Pollione 16, a Brindisi.",
+ "highlights": [
+  "Viso",
+  "Corpo",
+  "Epilazione",
+  "Manicure e pedicure"
+ ],
+ "services_title": "Trattamenti",
+ "services": [
+  {
+   "title": "Trattamenti viso",
+   "text": "Pulizia del viso e trattamenti per pelle grassa, matura e sensibile, anche per il contorno occhi."
+  },
+  {
+   "title": "Trattamenti corpo",
+   "text": "Massaggi rilassanti, decontratturanti e drenanti, scrub con idratazione, fangoterapia e bendaggi."
+  },
+  {
+   "title": "Estetica di base",
+   "text": "Epilazione per donna e uomo, manicure, manicure californiana e pedicure."
+  },
+  {
+   "title": "Apparecchiature",
+   "text": "Lipolaser, radiofrequenza, ultrasuoni, infrarossi, pressoterapia e laser a diodo."
+  },
+  {
+   "title": "Ciglia e sopracciglia",
+   "text": "Laminazione delle ciglia e microblading."
+  },
+  {
+   "title": "Make-up e solarium",
+   "text": "Consulenza make-up e solarium."
+  }
+ ],
+ "about": "Il centro estetico ilestetik si trova in Via Asinio Pollione 16, a Brindisi. Propone trattamenti per il viso e per il corpo, estetica di base e trattamenti con apparecchiature.",
+ "about_points": [
+  "Via Asinio Pollione 16, Brindisi",
+  "Martedì-sabato 9:00-18:00",
+  "Chiuso domenica e lunedì"
+ ],
+ "closing_title": "Vuole prenotare un trattamento?",
+ "closing_text": "Chiami o scriva al centro estetico ilestetik per fissare un appuntamento.",
+ "hours": [
+  [
+   "Martedì - Sabato",
+   "9:00 - 18:00"
+  ],
+  [
+   "Domenica e lunedì",
+   "Chiuso"
+  ]
+ ],
+ "address": "Via Asinio Pollione 16, 72100 Brindisi (BR)",
+ "phone": "320 788 5974",
+ "email": "ilestetik@gmail.com",
+ "photos": {
+  "hero": "physio/1758063800058-473d9071937a-1600.jpg",
+  "about": "physio/1519823551278-64ac92734fb1-1600.jpg",
+  "closing": "physio/1768507423533-b87b62769758-1600.jpg",
+  "gallery": [
+   "physio/1519823551278-64ac92734fb1-1600.jpg",
+   "physio/1768507423533-b87b62769758-1600.jpg"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "ali-gomme-ali-meccanica-guamo",
+ "lang": "it",
+ "business_name": "Ali Gomme e Ali Meccanica",
+ "city": "Guamo (LU)",
+ "eyebrow": "Officina e gommista a Guamo",
+ "niche": "auto",
+ "tagline": "Meccanica generale e gomme a Guamo",
+ "intro": "Meccanica generale, tagliandi, cambio gomme e servizio carro attrezzi in Via San Pieretto 6, a Guamo.",
+ "highlights": [
+  "Meccanica generale",
+  "Tagliandi",
+  "Cambio gomme",
+  "Carro attrezzi"
+ ],
+ "services_title": "Servizi",
+ "services": [
+  {
+   "title": "Meccanica generale",
+   "text": "Interventi di meccanica generale sulla sua auto."
+  },
+  {
+   "title": "Check up",
+   "text": "Controllo del veicolo prima di un viaggio o di una revisione."
+  },
+  {
+   "title": "Tagliandi",
+   "text": "Tagliandi di manutenzione periodica."
+  },
+  {
+   "title": "Carro attrezzi",
+   "text": "Servizio di carro attrezzi."
+  },
+  {
+   "title": "Cambio gomme",
+   "text": "Cambio gomme stagionale e in caso di necessità."
+  },
+  {
+   "title": "Cambio batterie",
+   "text": "Sostituzione della batteria dell'auto."
+  }
+ ],
+ "about": "Ali Gomme e Ali Meccanica ha sede in Via San Pieretto 6, a Guamo, in provincia di Lucca. Offre meccanica generale, tagliandi, cambio gomme, cambio batterie e servizio carro attrezzi.",
+ "about_points": [
+  "Via San Pieretto 6, Guamo (LU)",
+  "P.IVA 01752970465",
+  "Tel. 0583 947424"
+ ],
+ "closing_title": "Ha bisogno di un controllo o di un cambio gomme?",
+ "closing_text": "Chiami Ali Gomme e Ali Meccanica per fissare un intervento.",
+ "address": "Via San Pieretto 6, 55060 Guamo (LU)",
+ "phone": "0583 947424",
+ "email": "aligommesas@libero.it"
+}
