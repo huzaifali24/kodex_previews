@@ -1,0 +1,64 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "chev-tech-automotive-cairns",
+ "lang": "en",
+ "business_name": "Chev Tech Automotive",
+ "city": "Cairns",
+ "niche": "auto",
+ "eyebrow": "Mobile auto electrical · Cairns QLD",
+ "tagline": "General Motors specialists in Cairns",
+ "intro": "Air conditioning, electrical and EFI work, diagnostics, and module and key programming, as a mobile service.",
+ "highlights": [
+  "Mobile service",
+  "Diagnostics",
+  "Key programming"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Call with the vehicle and the problem.",
+ "services": [
+  {
+   "title": "Air conditioning",
+   "text": "Vehicle air conditioning work."
+  },
+  {
+   "title": "Electrical and EFI",
+   "text": "Electrical and EFI faults."
+  },
+  {
+   "title": "Diagnostics",
+   "text": "Fault finding and diagnostics."
+  },
+  {
+   "title": "Module and key programming",
+   "text": "Modules and keys programmed."
+  }
+ ],
+ "about_title": "About",
+ "about": "Chev Tech Automotive is a mobile service in Cairns that specialises in General Motors vehicles, including Holden, Chevrolet, GMC and HSV.",
+ "about_points": [
+  "Cairns, Queensland",
+  "General Motors specialist",
+  "Mobile service"
+ ],
+ "hours": [
+  [
+   "Mon-Fri",
+   "8am-5pm"
+  ],
+  [
+   "Sat",
+   "By appointment"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "closing_title": "Need it looked at?",
+ "closing_text": "Call or email with the vehicle and the problem.",
+ "address": "Cairns QLD",
+ "phone": "0417 078 492",
+ "email": "chevtechcairns@outlook.com",
+ "map_query": "Cairns QLD"
+}

@@ -1,0 +1,54 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "mpa-painting-geelong",
+ "lang": "en",
+ "business_name": "MPA Painting Pty Ltd",
+ "city": "Geelong",
+ "niche": "painting",
+ "eyebrow": "Painters · Geelong VIC",
+ "tagline": "Interior and exterior painting from Geelong",
+ "intro": "Residential, commercial and industrial painting, with colour consultation, across Central Victoria.",
+ "highlights": [
+  "Interior and exterior",
+  "Residential and commercial",
+  "Colour consultation"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Send the job details and your suburb.",
+ "services": [
+  {
+   "title": "Interior and exterior painting",
+   "text": "Residential, commercial and industrial work."
+  },
+  {
+   "title": "Colour consultation",
+   "text": "Help choosing colours for the job."
+  },
+  {
+   "title": "High pressure cleaning",
+   "text": "Surfaces cleaned before they are painted."
+  },
+  {
+   "title": "Protective coatings",
+   "text": "Protective coatings and 2K applications."
+  },
+  {
+   "title": "Timber staircases",
+   "text": "Sanding and polishing of timber staircases."
+  }
+ ],
+ "about_title": "About",
+ "about": "MPA Painting Pty Ltd is a painting company in Geelong, Victoria, working across Central Victoria on residential, commercial and industrial jobs.",
+ "about_points": [
+  "Geelong, Victoria",
+  "Service area: Central Victoria",
+  "Residential, commercial and industrial"
+ ],
+ "closing_title": "Planning a paint job?",
+ "closing_text": "Call or email with the details.",
+ "address": "Geelong VIC",
+ "phone": "0401 953 558",
+ "email": "mpapainting@hotmail.com.au",
+ "map_query": "Geelong VIC"
+}

@@ -1,0 +1,58 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "thomsons-lawn-and-garden-care-toowoomba",
+ "lang": "en",
+ "business_name": "Thomson's Lawn & Garden Care",
+ "city": "Toowoomba",
+ "niche": "garden",
+ "eyebrow": "Lawn and garden care · Toowoomba QLD",
+ "tagline": "Lawn and garden care in Toowoomba",
+ "intro": "Mowing, weeding, watering, pruning and hedging, or a full lawn and garden service, for homes in Toowoomba.",
+ "highlights": [
+  "Lawn mowing",
+  "Pruning and hedging",
+  "Garden clearance"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Tell us the job and the suburb.",
+ "services": [
+  {
+   "title": "Full lawn and garden service",
+   "text": "Regular care for the whole yard."
+  },
+  {
+   "title": "Lawn mowing",
+   "text": "Neat, even lawns, kept on top of."
+  },
+  {
+   "title": "Weeding",
+   "text": "Beds and borders cleared of weeds."
+  },
+  {
+   "title": "Watering",
+   "text": "Keeping lawns and plants watered."
+  },
+  {
+   "title": "Garden clearance",
+   "text": "Overgrown areas cleared and tidied."
+  },
+  {
+   "title": "Pruning and hedging",
+   "text": "Shrubs and hedges cut back and shaped."
+  }
+ ],
+ "about_title": "About",
+ "about": "Thomson's Lawn & Garden Care looks after lawns and gardens in Toowoomba, from a single mow to a full lawn and garden service.",
+ "about_points": [
+  "Toowoomba, Queensland",
+  "Lawn and garden service",
+  "Call or email with the job"
+ ],
+ "closing_title": "Need the lawn done?",
+ "closing_text": "Call or email with the job and your suburb.",
+ "address": "Toowoomba QLD 4350",
+ "phone": "0431 413 068",
+ "email": "thomsonslawnandgardencare@gmail.com",
+ "map_query": "Toowoomba QLD 4350"
+}

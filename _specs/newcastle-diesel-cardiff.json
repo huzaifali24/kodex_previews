@@ -1,0 +1,68 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "newcastle-diesel-cardiff",
+ "lang": "en",
+ "business_name": "Newcastle Diesel",
+ "city": "Cardiff",
+ "niche": "auto",
+ "eyebrow": "Diesel specialists · Cardiff NSW",
+ "tagline": "Diesel engine and turbo work in Cardiff",
+ "intro": "Engine building, injector and pump work, turbo kits, gearboxes and upgrades, servicing the Newcastle and Hunter region.",
+ "highlights": [
+  "Engine building",
+  "Turbo kits",
+  "Gearbox rebuilds"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Call with the vehicle and the job.",
+ "services": [
+  {
+   "title": "Engine building",
+   "text": "Diesel engine builds."
+  },
+  {
+   "title": "Injectors and pumps",
+   "text": "Injector repair and pump rebuilds."
+  },
+  {
+   "title": "Turbo kit installs",
+   "text": "Turbo kits fitted."
+  },
+  {
+   "title": "Gearbox rebuilds",
+   "text": "Gearbox rebuilds and repairs."
+  },
+  {
+   "title": "Intercooler installs",
+   "text": "Intercoolers fitted."
+  },
+  {
+   "title": "Suspension and brakes",
+   "text": "Suspension and brake upgrades."
+  }
+ ],
+ "about_title": "About",
+ "about": "Newcastle Diesel is a diesel workshop in Cardiff, NSW, servicing Newcastle and the Hunter region.",
+ "about_points": [
+  "Cardiff NSW 2285",
+  "Newcastle and the Hunter region",
+  "Mon-Fri 8am-5pm"
+ ],
+ "hours": [
+  [
+   "Mon-Fri",
+   "8am-5pm"
+  ],
+  [
+   "Sat-Sun",
+   "Closed"
+  ]
+ ],
+ "closing_title": "Got a diesel job?",
+ "closing_text": "Call or email with the vehicle and the work you need.",
+ "address": "Cardiff NSW 2285",
+ "phone": "(02) 4954 9182",
+ "email": "newcastlediesel@hotmail.com",
+ "map_query": "Cardiff NSW 2285"
+}

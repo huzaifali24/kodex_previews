@@ -1,0 +1,54 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "fleetwash-adelaide",
+ "lang": "en",
+ "business_name": "Fleetwash",
+ "city": "Adelaide",
+ "niche": "auto",
+ "eyebrow": "Mobile car detailing \u00b7 Adelaide SA",
+ "tagline": "Mobile car detailing across Adelaide",
+ "intro": "Full car detailing and headlight restoration, brought to you.",
+ "highlights": [
+  "Mobile",
+  "Full detailing",
+  "Headlight restoration"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Message with the car and the suburb.",
+ "services": [
+  {
+   "title": "Mobile car detailing",
+   "text": "Detailing at your location."
+  },
+  {
+   "title": "Full car detailing",
+   "text": "A full detail inside and out."
+  },
+  {
+   "title": "Headlight restoration",
+   "text": "Cloudy headlights restored."
+  }
+ ],
+ "about_title": "About",
+ "about": "Fleetwash is a mobile car detailing business in Adelaide, South Australia.",
+ "about_points": [
+  "Adelaide, South Australia",
+  "Mobile service",
+  "Headlight restoration"
+ ],
+ "closing_title": "Want your car detailed?",
+ "closing_text": "Call or email with the car and your suburb.",
+ "address": "Adelaide SA",
+ "phone": "0433 065 017",
+ "email": "fleetwash_sa@outlook.com",
+ "map_query": "Adelaide SA",
+ "photos": {
+  "hero": "auto/1613214149922-f1809c99b414-1600.jpg",
+  "about": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "closing": "auto/1613214149922-f1809c99b414-1600.jpg",
+  "gallery": [
+   "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+  ]
+ }
+}
