@@ -92,3 +92,20 @@ same spec and build, plus two optional fields that the build ignores:
 Everything else is unchanged: write the copy yourself, never copy their logo, photos, reviews or long
 text, keep the concept-preview banner and the `noindex` tags, and email only an address the business
 published itself.
+
+## LEAD SELECTION AND SAFETY RULES (set by Huzaifa/Claude on 2026-12-28; they OVERRIDE the daily-volume wording in any campaign prompt)
+
+Why: over about 216 emails, about 6 percent bounced (12 percent in the week to 26 Dec, mostly Gmail "no such user"), and the replies so far came from shops with real walk-in or online customers. Quality beats volume.
+
+Volume: send 3 new-lead emails a day. 2 is acceptable if a third does not pass every check below. This replaces the "at least 3, target 5" floor. Never send a lead that fails a check just to reach 3. Follow-ups are unchanged.
+
+Email address checks (all required, for every new lead):
+1. Copy the address character by character from a page you loaded in THIS run (the business's own site, Google profile, active Facebook/Instagram page, or a chamber/directory page). Never guess, build or infer an address (no info@ or first-name guesses). Re-read the source once to confirm the spelling.
+2. Add two fields to the spec (the build ignores them): `"email_source"` (the page URL) and `"activity_signal"` (one short factual line proving the business is active, e.g. "Facebook post 3 Dec 2026" or "Google reviews dated Nov 2026").
+3. Skip the lead if there is NO activity signal in the last 6 months (recent post, recent review, recently updated listing), if the page says closed, moved or "no longer monitored", or if the address comes only from a directory page that is more than 12 months old.
+4. Before building, search INBOX for the address and its domain (a Returned mail or auto-reply naming it) and search INBOX.Sent for it. Skip anything that bounced, auto-replied "not monitored", opted out, or was already emailed.
+5. Bounce breaker: in the replies step, count today's Returned-mail messages that name addresses emailed by YOUR region in the last 24 hours. If 2 or more, send at most 2 new emails today and double-check each source page; say so in the summary.
+
+Lead preference (when choosing among qualifying leads): businesses that sell to the public or win jobs from local search and where one customer is worth a lot (trades such as plumbing, electrical, heating, roofing, landscaping, painting, cleaning, removals, auto repair and detailing; photographers, tutors, bookkeepers, shops with a real product range). Hobby-scale or seasonal sellers and businesses with no sign of recent customers come last. The evidence for niches is thin (2 interested replies in 216 emails), so keep a mix and record `niche` honestly.
+
+Data minimisation for `_specs` (this repo is public): put only what the preview site itself shows from the business's own published details. No staff or owner names beyond what the business itself puts on its public page, no home addresses of sole traders (use the town only), no notes, no personal phone number unless the business publishes it as its business number, no reply text, no outreach status. On a decline, opt-out or closure, delete `<slug>/` and `_specs/<slug>.json` the same day (already required above).
