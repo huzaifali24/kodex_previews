@@ -1,0 +1,72 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "willow-tree-services-and-landscaping-middlesbrough",
+ "lang": "en",
+ "business_name": "Willow Tree Services And Landscaping",
+ "city": "Middlesbrough",
+ "niche": "garden",
+ "eyebrow": "Tree services and landscaping · Middlesbrough",
+ "tagline": "Tree work and landscaping in Middlesbrough",
+ "intro": "Stump removal, tree work, hedge cutting, patios and pressure washing in Middlesbrough and across North Yorkshire.",
+ "highlights": [
+  "Stump removal",
+  "Tree work",
+  "Hedge cutting",
+  "Pressure washing"
+ ],
+ "services_title": "Tree and garden services",
+ "services": [
+  {
+   "title": "Stump removal",
+   "text": "Old stumps taken out so the space can be used again."
+  },
+  {
+   "title": "Tree work",
+   "text": "Trees reshaped and resized, planted, or felled when they are dangerous."
+  },
+  {
+   "title": "Hedge cutting",
+   "text": "Hedges cut back and tidied."
+  },
+  {
+   "title": "High pressure washing",
+   "text": "Patios and hard surfaces cleaned."
+  },
+  {
+   "title": "Patios",
+   "text": "Patios laid and resanded."
+  },
+  {
+   "title": "Roof cleaning",
+   "text": "Roofs cleaned of moss and dirt."
+  }
+ ],
+ "about_title": "Based near Middlesbrough",
+ "about": "Willow Tree Services And Landscaping is based at Carolina Farm and covers Middlesbrough and North Yorkshire. It also clears fallen branches and helps with garden design.",
+ "about_points": [
+  "Middlesbrough and North Yorkshire",
+  "Fallen branches cleared",
+  "Garden design"
+ ],
+ "hours": [
+  [
+   "Monday to Friday",
+   "9am to 6pm"
+  ],
+  [
+   "Saturday",
+   "9am to 5pm"
+  ],
+  [
+   "Sunday",
+   "9am to 5pm"
+  ]
+ ],
+ "address": "Carolina Farm, Middlesbrough, TS9 5LD",
+ "closing_title": "Get in touch",
+ "closing_text": "Call or email with a short description of the job.",
+ "phone": "07727 665396",
+ "email": "beardj8410@gmail.com",
+ "map_query": "Carolina Farm, Middlesbrough TS9 5LD"
+}

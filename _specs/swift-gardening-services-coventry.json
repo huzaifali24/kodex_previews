@@ -1,0 +1,58 @@
+{
+ "anchor": "lofi",
+ "accent": "riso",
+ "slug": "swift-gardening-services-coventry",
+ "lang": "en",
+ "business_name": "Swift Gardening Services",
+ "city": "Coventry",
+ "niche": "garden",
+ "eyebrow": "Gardening · Coventry",
+ "tagline": "Gardening and landscaping across Coventry",
+ "intro": "Garden clearance, patios, fencing, decking, lawns and tree work in Coventry, Warwickshire and the West Midlands.",
+ "highlights": [
+  "Garden clearance",
+  "Patios and paving",
+  "Fencing and decking",
+  "Lawns"
+ ],
+ "services_title": "Garden jobs",
+ "services": [
+  {
+   "title": "Garden clearance and restoration",
+   "text": "Overgrown gardens cleared and brought back into use."
+  },
+  {
+   "title": "Patios and paving",
+   "text": "Patios and paved areas laid."
+  },
+  {
+   "title": "Fencing and decking",
+   "text": "Fences and decking built to suit the garden."
+  },
+  {
+   "title": "Lawns and turf",
+   "text": "Lawn mowing, new turf and artificial grass."
+  },
+  {
+   "title": "Hedges and trees",
+   "text": "Hedge trimming, tree pruning and tree work."
+  },
+  {
+   "title": "Carpentry",
+   "text": "Outside and finish carpentry."
+  }
+ ],
+ "about_title": "Gardening from Tile Hill",
+ "about": "Swift Gardening Services is based on Tile Hill Lane in Coventry. It covers Coventry, Warwickshire, the West Midlands and the west of Leicestershire, including Leamington Spa, Rugby and Hinckley.",
+ "about_points": [
+  "Coventry and Warwickshire",
+  "Leamington Spa, Rugby, Hinckley",
+  "West Leicestershire"
+ ],
+ "address": "194 Tile Hill Lane, Coventry, CV4 9DE",
+ "closing_title": "Ask about your garden",
+ "closing_text": "Call or email with a short description of the job.",
+ "phone": "07732 814851",
+ "email": "swiftgardeningservices194@gmail.com",
+ "map_query": "194 Tile Hill Lane, Coventry CV4 9DE"
+}

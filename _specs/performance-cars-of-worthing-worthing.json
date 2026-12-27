@@ -1,0 +1,60 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "performance-cars-of-worthing-worthing",
+ "lang": "en",
+ "business_name": "Performance Cars Of Worthing",
+ "city": "Worthing",
+ "niche": "auto",
+ "eyebrow": "Car repairs · Worthing",
+ "tagline": "Car repairs, BMW servicing and valeting in Worthing",
+ "intro": "Car repairs, BMW diagnostics and servicing, engine diagnostics and valeting in Worthing, with a mobile service available.",
+ "highlights": [
+  "BMW diagnostics from £60",
+  "BMW service from £89.99",
+  "Valeting from £49.99",
+  "Mobile service"
+ ],
+ "services_title": "Services and prices",
+ "services": [
+  {
+   "title": "Car repairs",
+   "text": "Repairs and engine diagnostics for your car."
+  },
+  {
+   "title": "BMW diagnostics",
+   "text": "Fault finding on BMWs.",
+   "price": "From £60"
+  },
+  {
+   "title": "BMW service",
+   "text": "Servicing for your BMW.",
+   "price": "From £89.99"
+  },
+  {
+   "title": "Valeting",
+   "text": "A basic valet to freshen up the car.",
+   "price": "From £49.99"
+  },
+  {
+   "title": "Mobile service",
+   "text": "Ask about work that comes to you."
+  },
+  {
+   "title": "BMW car sales",
+   "text": "Ask what BMWs are in stock."
+  }
+ ],
+ "about_title": "Car care in Worthing",
+ "about": "Performance Cars Of Worthing handles car repairs, BMW diagnostics and servicing, valeting and BMW sales for customers in Worthing.",
+ "about_points": [
+  "Based in Worthing",
+  "BMW specialist work",
+  "Mobile service available"
+ ],
+ "closing_title": "Book your car in",
+ "closing_text": "Call or email with your car and what it needs.",
+ "phone": "07413 218983",
+ "email": "intykhan@aol.com",
+ "map_query": "Worthing"
+}

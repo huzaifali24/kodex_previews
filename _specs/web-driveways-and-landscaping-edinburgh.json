@@ -1,0 +1,57 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "web-driveways-and-landscaping-edinburgh",
+ "lang": "en",
+ "business_name": "Web Driveways & Landscaping",
+ "city": "Edinburgh",
+ "niche": "garden",
+ "eyebrow": "Landscaping · Edinburgh",
+ "tagline": "Driveways, patios and lawns in Edinburgh",
+ "intro": "Web Driveways & Landscaping lays driveways, patios, lawns and fencing across Edinburgh, and also does garden design and maintenance.",
+ "highlights": [
+  "Driveways",
+  "Patios",
+  "Lawns",
+  "Fencing"
+ ],
+ "services_title": "What we do",
+ "services": [
+  {
+   "title": "Driveways",
+   "text": "New driveways for homes in Edinburgh."
+  },
+  {
+   "title": "Patios",
+   "text": "Patios laid to suit your garden."
+  },
+  {
+   "title": "Lawns",
+   "text": "New lawns, and care for existing ones."
+  },
+  {
+   "title": "Artificial lawns",
+   "text": "Artificial grass for a lawn that needs no mowing."
+  },
+  {
+   "title": "Fencing",
+   "text": "Garden fencing supplied and fitted."
+  },
+  {
+   "title": "Garden design and maintenance",
+   "text": "Help planning a garden, and keeping it tidy."
+  }
+ ],
+ "about_title": "Landscaping in Edinburgh",
+ "about": "Web Driveways & Landscaping is based in Edinburgh and works on driveways, patios, lawns and fencing, as well as garden design and maintenance.",
+ "about_points": [
+  "Based in Edinburgh",
+  "Driveways and patios",
+  "Natural and artificial lawns"
+ ],
+ "closing_title": "Ask about your garden",
+ "closing_text": "Call or email with a short description of the job.",
+ "phone": "07535 863725",
+ "email": "douglastierney1@gmail.com",
+ "map_query": "Edinburgh"
+}

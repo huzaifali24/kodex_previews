@@ -1,0 +1,59 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "aj-custom-autos-and-signs-dundee",
+ "lang": "en",
+ "business_name": "AJ Custom Autos & Signs",
+ "city": "Dundee",
+ "niche": "auto",
+ "eyebrow": "Garage and valeting · Dundee",
+ "tagline": "Servicing, MOT prep and valeting in Dundee",
+ "intro": "AJ Custom Autos & Signs on Broughty Ferry Road in Dundee: car washing, valeting, bodywork repair, mechanical work and full services from £50.",
+ "highlights": [
+  "Pre-MOT £20",
+  "Full service from £50",
+  "Valeting",
+  "Bodywork"
+ ],
+ "services_title": "Garage services",
+ "services": [
+  {
+   "title": "Full service",
+   "text": "A full service for your car.",
+   "price": "From £50"
+  },
+  {
+   "title": "Pre-MOT check",
+   "text": "A check before the MOT.",
+   "price": "£20"
+  },
+  {
+   "title": "Mechanical work",
+   "text": "Auto mechanic repairs."
+  },
+  {
+   "title": "Bodywork repair",
+   "text": "Bodywork repairs for your car."
+  },
+  {
+   "title": "Car washing",
+   "text": "A range of car washing services."
+  },
+  {
+   "title": "Valeting and detailing",
+   "text": "Valeting and detailing inside and out."
+  }
+ ],
+ "about_title": "A Dundee garage",
+ "about": "AJ Custom Autos & Signs is at Unit C, 326 Broughty Ferry Road, Dundee. It covers mechanical work, bodywork, servicing, MOT preparation, car washing and valeting.",
+ "about_points": [
+  "Broughty Ferry Road, Dundee",
+  "Servicing and MOT preparation",
+  "Valeting and detailing"
+ ],
+ "address": "Unit C, 326 Broughty Ferry Road, Dundee",
+ "closing_title": "Book your car in",
+ "closing_text": "Email with your car and what it needs.",
+ "email": "Ajcustomautos@gmail.com",
+ "map_query": "326 Broughty Ferry Road, Dundee"
+}
