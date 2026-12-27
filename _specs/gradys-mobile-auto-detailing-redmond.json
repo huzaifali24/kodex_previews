@@ -1,0 +1,49 @@
+{
+ "anchor": "industrial",
+ "accent": "green",
+ "slug": "gradys-mobile-auto-detailing-redmond",
+ "lang": "en",
+ "business_name": "Grady's Mobile Auto Detailing LLC",
+ "city": "Redmond, OR",
+ "niche": "auto",
+ "tagline": "Mobile auto detailing in Redmond and Bend",
+ "intro": "Grady's Mobile Auto Detailing LLC details cars, trucks, motorcycles, semis and farm equipment, and comes to you.",
+ "highlights": [
+  "Mobile service",
+  "Cars and trucks",
+  "Semis",
+  "Farm equipment"
+ ],
+ "services_title": "What gets detailed",
+ "services_intro": "Detailing for many kinds of vehicles.",
+ "services": [
+  {
+   "title": "Cars and trucks",
+   "text": "Detailing for everyday cars and trucks."
+  },
+  {
+   "title": "Motorcycles",
+   "text": "Detailing for motorcycles."
+  },
+  {
+   "title": "Semis",
+   "text": "Detailing for semi trucks."
+  },
+  {
+   "title": "Farm equipment",
+   "text": "Detailing for farm equipment."
+  }
+ ],
+ "about_title": "About Grady's",
+ "about": "Grady's Mobile Auto Detailing LLC is based in Redmond, Oregon, and also serves Bend and the surrounding areas.",
+ "about_points": [
+  "Based in Redmond, OR",
+  "Serves Bend and nearby areas",
+  "Mobile service"
+ ],
+ "closing_title": "Want your vehicle detailed?",
+ "closing_text": "Call 541-980-7314 or email gradysdetailing1@gmail.com.",
+ "phone": "541-980-7314",
+ "email": "gradysdetailing1@gmail.com",
+ "map_query": "Redmond, OR auto detailing"
+}

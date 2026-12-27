@@ -1,0 +1,57 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "walters-electrical-easley",
+ "lang": "en",
+ "business_name": "Walters Electrical, LLC",
+ "city": "Easley, SC",
+ "niche": "electrical",
+ "tagline": "Electrical repairs and upgrades in Easley, SC",
+ "intro": "Walters Electrical, LLC handles repairs, panel upgrades, rewires and EV chargers for homes in Easley and nearby Upstate towns.",
+ "highlights": [
+  "Repairs and upgrades",
+  "Rewires",
+  "EV chargers",
+  "Real estate repairs"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Electrical work for homes, from a dead outlet to a full rewire.",
+ "services": [
+  {
+   "title": "Repairs, safety and upgrades",
+   "text": "Electrical repairs, panel upgrades, meter replacements, outlets, switches, GFCIs and grounding."
+  },
+  {
+   "title": "Detectors and permits",
+   "text": "Smoke and CO detectors, generator plugs, permits and utility coordination."
+  },
+  {
+   "title": "Wiring and remodels",
+   "text": "Complete rewires and remodeling electrical, plus shed and dock wiring and hot tubs."
+  },
+  {
+   "title": "Outdoor power and lighting",
+   "text": "Outdoor power and lighting, ceiling fans and security systems."
+  },
+  {
+   "title": "EV charger installation",
+   "text": "Level-ready wiring and installation of EV chargers at home."
+  },
+  {
+   "title": "Real estate repairs",
+   "text": "Repair quotes, inspection findings, repair addendums and pre-closing punch lists."
+  }
+ ],
+ "about_title": "About Walters Electrical",
+ "about": "Walters Electrical, LLC is an electrical contractor in Easley, South Carolina. It also serves Powdersville, Piedmont, Greenville and Anderson. Send a message through the contact form and they reply within a couple of business days.",
+ "about_points": [
+  "Based in Easley, SC",
+  "Serves Powdersville, Piedmont, Greenville and Anderson",
+  "Home inspection repair work"
+ ],
+ "closing_title": "Need an electrician in Easley?",
+ "closing_text": "Call 864-965-8581 or email walterselectrical22@gmail.com.",
+ "phone": "864-965-8581",
+ "email": "walterselectrical22@gmail.com",
+ "map_query": "Easley, SC electrician"
+}

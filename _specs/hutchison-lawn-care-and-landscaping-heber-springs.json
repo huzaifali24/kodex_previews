@@ -1,0 +1,45 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "hutchison-lawn-care-and-landscaping-heber-springs",
+ "lang": "en",
+ "business_name": "Hutchison Lawn Care & Landscaping LLC",
+ "city": "Heber Springs, AR",
+ "niche": "garden",
+ "tagline": "Lawn care and landscaping in Heber Springs",
+ "intro": "Hutchison Lawn Care & Landscaping LLC mows lawns and designs and maintains landscaping across Cleburne County, Arkansas.",
+ "highlights": [
+  "Weekly mowing",
+  "Landscape design",
+  "Flower beds",
+  "Cleburne County"
+ ],
+ "services_title": "Services",
+ "services_intro": "Lawn and landscape work, one-time or on a recurring plan.",
+ "services": [
+  {
+   "title": "Lawn mowing",
+   "text": "Weekly or bi-weekly mowing, with monthly, yearly or multi-year contracts."
+  },
+  {
+   "title": "Maintenance-free landscaping",
+   "text": "New installs and flower bed cleanup."
+  },
+  {
+   "title": "Landscape design and maintenance",
+   "text": "Design for your yard and upkeep to keep it looking right."
+  }
+ ],
+ "about_title": "About Hutchison Lawn Care",
+ "about": "Hutchison Lawn Care & Landscaping LLC is based at Ridgefield Drive in Heber Springs, Arkansas, and serves Cleburne County.",
+ "about_points": [
+  "Based in Heber Springs, AR",
+  "Serves Cleburne County",
+  "Contract options for mowing"
+ ],
+ "address": "1512 Ridgefield Dr, Heber Springs, AR 72543",
+ "closing_title": "Need your lawn looked after?",
+ "closing_text": "Call (815) 735-1396 or email hutchisonlawnandlandscapes@gmail.com.",
+ "phone": "(815) 735-1396",
+ "email": "hutchisonlawnandlandscapes@gmail.com"
+}

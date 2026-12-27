@@ -1,0 +1,57 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "schneider-cleaning-langhorne",
+ "lang": "en",
+ "business_name": "Schneider Cleaning, LLC",
+ "city": "Langhorne, PA",
+ "niche": "domestic cleaning",
+ "tagline": "Home and office cleaning in Langhorne, PA",
+ "intro": "Schneider Cleaning, LLC cleans homes, offices, and salons and barber shops, on a weekly, biweekly or monthly schedule.",
+ "highlights": [
+  "Residential",
+  "Office",
+  "Move-in/move-out",
+  "Green cleaning"
+ ],
+ "services_title": "Services",
+ "services_intro": "One-time and recurring cleaning.",
+ "services": [
+  {
+   "title": "Residential cleaning",
+   "text": "Regular cleaning for homes, weekly, biweekly or monthly."
+  },
+  {
+   "title": "Office cleaning",
+   "text": "Cleaning for offices and small offices."
+  },
+  {
+   "title": "Salon and barber shop cleaning",
+   "text": "Cleaning for salons and barber shops."
+  },
+  {
+   "title": "Move-in and move-out",
+   "text": "Cleaning before or after a move."
+  },
+  {
+   "title": "Deep cleaning",
+   "text": "A deeper clean for homes that need it."
+  },
+  {
+   "title": "Green cleaning",
+   "text": "Cleaning with green products."
+  }
+ ],
+ "about_title": "About Schneider Cleaning",
+ "about": "Schneider Cleaning, LLC is a cleaning company in Langhorne, Pennsylvania. It offers customized cleanings, and discounts for fire, police, military and senior customers.",
+ "about_points": [
+  "Based in Langhorne, PA",
+  "Customized cleanings",
+  "Discounts for fire, police, military and seniors"
+ ],
+ "closing_title": "Need a cleaner in Langhorne?",
+ "closing_text": "Call 267-778-7870 or email schneidercleaning@gmail.com.",
+ "phone": "267-778-7870",
+ "email": "schneidercleaning@gmail.com",
+ "map_query": "Langhorne, PA 19047 cleaning"
+}

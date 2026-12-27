@@ -1,0 +1,71 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "say-watt-electric-schuylerville",
+ "lang": "en",
+ "business_name": "Say Watt Electric & General Contracting LLC",
+ "city": "Schuylerville, NY",
+ "niche": "electrical",
+ "tagline": "Electrical and remodeling in Schuylerville, NY",
+ "intro": "Say Watt Electric & General Contracting LLC does electrical work, decks and remodels, with 24-hour emergency service.",
+ "highlights": [
+  "24-hour emergencies",
+  "Electrical",
+  "Decks",
+  "Remodels"
+ ],
+ "services_title": "Services",
+ "services_intro": "Electrical, deck and remodel work from one contractor.",
+ "services": [
+  {
+   "title": "Electrical",
+   "text": "New service, service upgrades, wiring, outlets and switches, lighting and ceiling fans."
+  },
+  {
+   "title": "Emergencies",
+   "text": "Power outages and fallen power lines, with 24-hour emergency service."
+  },
+  {
+   "title": "Older homes",
+   "text": "Electrical work for older homes."
+  },
+  {
+   "title": "Decks",
+   "text": "Decks, including large wrap-around pool decks."
+  },
+  {
+   "title": "Remodels",
+   "text": "Bathrooms, kitchens, drywall, tile, plank and wood flooring, and siding."
+  },
+  {
+   "title": "Custom builds",
+   "text": "Pool deck and patio roofs, porch rebuilds, and a barn-to-house conversion."
+  }
+ ],
+ "about_title": "About Say Watt",
+ "about": "Say Watt Electric & General Contracting LLC is based in Schuylerville, New York. It combines electrical work with decks and home remodels, and has a specialty in knotty pine and rough cut lumber.",
+ "about_points": [
+  "Based in Schuylerville, NY",
+  "Specialty in knotty pine and rough cut lumber",
+  "24-hour emergency service"
+ ],
+ "hours": [
+  [
+   "Mon-Fri",
+   "7am-7pm"
+  ],
+  [
+   "Sat",
+   "10am-2pm"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "closing_title": "Need an electrician in Schuylerville?",
+ "closing_text": "Call (518) 858-4459 or email saywattelectric@yahoo.com.",
+ "phone": "(518) 858-4459",
+ "email": "saywattelectric@yahoo.com",
+ "map_query": "Schuylerville, NY 12871 electrician"
+}
