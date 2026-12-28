@@ -1,0 +1,75 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "northside-roofing-harrogate",
+ "lang": "en",
+ "business_name": "Northside Roofing",
+ "city": "Harrogate",
+ "niche": "roofing",
+ "eyebrow": "Roofing · Harrogate",
+ "tagline": "Roof repairs and re-roofing in Harrogate",
+ "intro": "Re-roofing, roof repairs, roof maintenance, fascias and soffits for homes in Harrogate.",
+ "highlights": [
+  "Re-roofing",
+  "Roof repairs",
+  "Maintenance",
+  "Fascias and soffits"
+ ],
+ "services_title": "Roofing services",
+ "services_intro": "Call to ask about your roof.",
+ "services": [
+  {
+   "title": "Re-roofing",
+   "text": "A full new roof when the old one has reached the end."
+  },
+  {
+   "title": "Roof repairs",
+   "text": "Leaks, slipped tiles and damaged areas put right."
+  },
+  {
+   "title": "Roof maintenance",
+   "text": "Regular upkeep to keep a roof in good order."
+  },
+  {
+   "title": "Fascias and soffits",
+   "text": "Fascias and soffits replaced or repaired."
+  },
+  {
+   "title": "Windows and gutters",
+   "text": "Window and gutter installation."
+  }
+ ],
+ "about_title": "Roofers in Harrogate",
+ "about": "Northside Roofing is based in Harrogate and carries out re-roofing, roof repairs, roof maintenance, and fascia and soffit work.",
+ "about_points": [
+  "Based in Harrogate",
+  "Re-roofing and repairs",
+  "Fascias and soffits"
+ ],
+ "hours": [
+  [
+   "Monday to Friday",
+   "7am to 5pm"
+  ],
+  [
+   "Saturday",
+   "8:30am to 4pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "closing_title": "Ask about a roofing job",
+ "closing_text": "Call or email with a short description of the work.",
+ "phone": "07587 752784",
+ "email": "northsideroofing@yahoo.com",
+ "map_query": "Harrogate",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "painting/1562259949-e8e7689d7828-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ },
+ "email_source": "https://northside-roofing.ueniweb.com/ (page meta data, spelling re-read)",
+ "activity_signal": "UENI page updated 14 Dec 2026"
+}

@@ -1,0 +1,65 @@
+{
+ "anchor": "organic",
+ "accent": "ochre",
+ "slug": "ra-installations-bristol",
+ "lang": "en",
+ "business_name": "Ra Installations",
+ "city": "Bristol",
+ "niche": "electrical",
+ "eyebrow": "Home installations · Bristol",
+ "tagline": "Kitchens, bathrooms and extensions in Bristol",
+ "intro": "Extensions, plastering, kitchen and bathroom installation, electrical contracting and plumbing leak repairs in Bristol.",
+ "highlights": [
+  "Extensions",
+  "Kitchens",
+  "Bathrooms",
+  "Electrical"
+ ],
+ "services_title": "Installation services",
+ "services_intro": "Call for a free consultation.",
+ "services": [
+  {
+   "title": "Extensions",
+   "text": "Home extensions to add space."
+  },
+  {
+   "title": "Plastering",
+   "text": "Plastering for new and existing walls."
+  },
+  {
+   "title": "Kitchen installation",
+   "text": "New kitchens fitted."
+  },
+  {
+   "title": "Bathroom installation",
+   "text": "New bathrooms fitted."
+  },
+  {
+   "title": "Electrical contractor services",
+   "text": "Electrical work for homes and building jobs."
+  },
+  {
+   "title": "Plumbing leaks",
+   "text": "Leaks traced and repaired."
+  }
+ ],
+ "about_title": "Installations in Bristol",
+ "about": "Ra Installations covers extensions, plastering, kitchen and bathroom installation, electrical contractor services and plumbing leak repairs in Bristol. A free consultation is offered.",
+ "about_points": [
+  "Based in Bristol",
+  "Free consultation",
+  "Kitchens, bathrooms and extensions"
+ ],
+ "closing_title": "Ask about your project",
+ "closing_text": "Call or email with a short description of the work.",
+ "phone": "07517 341103",
+ "email": "installationsra@gmail.com",
+ "map_query": "Bristol",
+ "photos": {
+  "hero": "electrical/1507494924047-60b8ee826ca9-1600.jpg",
+  "about": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "closing": "electrical/1635335874521-7987db781153-1600.jpg"
+ },
+ "email_source": "https://ra-installations.ueniweb.com/ (page meta data, spelling re-read)",
+ "activity_signal": "UENI page updated 14 Nov 2026"
+}

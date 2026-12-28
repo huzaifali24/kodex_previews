@@ -1,0 +1,61 @@
+{
+ "anchor": "industrial",
+ "accent": "red",
+ "slug": "anniwell-plumbing-and-heating-wellingborough",
+ "lang": "en",
+ "business_name": "Anniwell Plumbing And Heating",
+ "city": "Wellingborough",
+ "niche": "plumbing and heating engineer",
+ "eyebrow": "Plumbing and heating · Wellingborough",
+ "tagline": "Boilers and heating in Wellingborough",
+ "intro": "Boiler replacements, heating upgrades, underfloor heating, gas installations and servicing. Emergency call-outs answered.",
+ "highlights": [
+  "Boiler replacements",
+  "Underfloor heating",
+  "Gas installations",
+  "Servicing"
+ ],
+ "services_title": "Heating and gas services",
+ "services_intro": "Call to ask about your job. Free consultation.",
+ "services": [
+  {
+   "title": "Boiler replacements",
+   "text": "Old boilers taken out and a new one fitted."
+  },
+  {
+   "title": "Heating upgrades",
+   "text": "Upgrades to an existing central heating system."
+  },
+  {
+   "title": "Underfloor heating",
+   "text": "Underfloor heating installed for a warm, even floor."
+  },
+  {
+   "title": "Gas installations",
+   "text": "Gas pipework and appliances installed."
+  },
+  {
+   "title": "Servicing",
+   "text": "Boiler and heating servicing to keep things running."
+  }
+ ],
+ "about_title": "Plumbing and heating in Wellingborough",
+ "about": "Anniwell Plumbing And Heating covers boiler replacements, heating upgrades, underfloor heating, gas installations and servicing in Wellingborough. Emergency call-outs are answered, and a free consultation is offered.",
+ "about_points": [
+  "Based in Wellingborough",
+  "Free consultation",
+  "Emergency call-outs answered"
+ ],
+ "closing_title": "Ask about a heating job",
+ "closing_text": "Call or email with a short description of the work.",
+ "phone": "07825 999198",
+ "email": "neilanniwell1970@yahoo.co.uk",
+ "map_query": "Wellingborough",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "electrical/1507494924047-60b8ee826ca9-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ },
+ "email_source": "https://anniwell-plumbing-and-heating.ueniweb.com/ (page meta data, spelling re-read)",
+ "activity_signal": "UENI page updated 10 Dec 2026"
+}
