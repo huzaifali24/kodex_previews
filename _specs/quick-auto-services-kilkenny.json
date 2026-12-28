@@ -1,0 +1,63 @@
+{
+ "anchor": "industrial",
+ "accent": "red",
+ "slug": "quick-auto-services-kilkenny",
+ "lang": "en",
+ "business_name": "Quick Auto Services",
+ "city": "Kilkenny",
+ "niche": "auto",
+ "eyebrow": "Car repair and servicing · Kilkenny SA",
+ "tagline": "Any car, any repair, on Torrens Road",
+ "intro": "Tyres, logbook servicing, auto electrical, mechanical repairs and air conditioning for cars in Adelaide's north-west.",
+ "highlights": [
+  "Logbook servicing",
+  "Auto electrical",
+  "Air conditioning re-gas",
+  "Tyres"
+ ],
+ "services_title": "Our services",
+ "services_intro": "Call or drop in with the car and the problem.",
+ "services": [
+  {
+   "title": "Tyres",
+   "text": "New or second-hand tyres supplied and fitted."
+  },
+  {
+   "title": "Mechanical repairs and servicing",
+   "text": "Minor and major servicing and repairs, from $69.99.",
+   "price": "from $69.99"
+  },
+  {
+   "title": "Logbook servicing",
+   "text": "Servicing done to the logbook schedule."
+  },
+  {
+   "title": "Auto electrical",
+   "text": "Electrical faults found and fixed."
+  },
+  {
+   "title": "Air conditioning",
+   "text": "A/C repairs and re-gassing to keep the cabin cool."
+  }
+ ],
+ "about_title": "Doing it our way",
+ "about": "Quick Auto Services is a car repair business at 379 Torrens Road, Kilkenny. It offers servicing and repairs at affordable prices, with advice on saving time and money and no obligation.",
+ "about_points": [
+  "379 Torrens Road, Kilkenny",
+  "Open Monday to Saturday",
+  "Advice with no obligation"
+ ],
+ "hours": [
+  ["Mon-Fri", "8:00am-5:00pm"],
+  ["Sat", "8:30am-4:00pm"],
+  ["Sun", "Closed"]
+ ],
+ "closing_title": "Need the car looked at?",
+ "closing_text": "Call or email with the make, model and the problem.",
+ "address": "379 Torrens Rd, Kilkenny SA 5009",
+ "phone": "(08) 8244 4393",
+ "email": "Quickauto.services5009@gmail.com",
+ "map_query": "379 Torrens Rd Kilkenny SA 5009",
+ "email_source": "https://quickautoservices5.wixsite.com/quickauto",
+ "activity_signal": "Google reviews: 50 reviews, 4.5 average; newest about a month old in the Birdeye listing snapshot of 1 Oct 2026 (reviews.birdeye.com/quick-auto-services-167806106006077)"
+}
