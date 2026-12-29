@@ -1,0 +1,57 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "pleasants-plumbing-cambridge",
+ "lang": "en",
+ "business_name": "Pleasants Plumbing",
+ "city": "Cambridge",
+ "niche": "electrical",
+ "eyebrow": "Plumbing and heating · Cambridge",
+ "tagline": "Plumbing and heating for Cambridge homes",
+ "intro": "Bathroom installation, heating systems and underfloor heating for domestic and commercial customers across Cambridgeshire.",
+ "highlights": [
+  "Bathrooms",
+  "Heating",
+  "Underfloor heating",
+  "24/7 availability"
+ ],
+ "services_title": "Plumbing services",
+ "services_intro": "Domestic and commercial work across Cambridgeshire.",
+ "services": [
+  {
+   "title": "Bathroom installation",
+   "text": "New bathrooms planned and fitted."
+  },
+  {
+   "title": "Heating systems",
+   "text": "Central heating installed and repaired."
+  },
+  {
+   "title": "Underfloor heating",
+   "text": "Underfloor heating for warm, even floors."
+  },
+  {
+   "title": "Drainage",
+   "text": "Drainage work for homes and commercial premises."
+  }
+ ],
+ "about_title": "Plumbing in Cambridge",
+ "about": "Pleasants Plumbing is a local plumbing business in Cambridge, covering Cambridgeshire. It offers domestic and commercial plumbing, heating, installation and repair, with reliable service and competitive pricing.",
+ "about_points": [
+  "Based in Cambridge",
+  "Domestic and commercial",
+  "Covers Cambridgeshire"
+ ],
+ "closing_title": "Ask about your plumbing job",
+ "closing_text": "Call or email with a short description of the work.",
+ "phone": "07747 111566",
+ "email": "pleasantsplumbing1@gmail.com",
+ "map_query": "Cambridge",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "electrical/1635335874521-7987db781153-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ },
+ "email_source": "https://pleasants-plumbing.ueniweb.com/ (page meta data, fetched twice and spelling re-read)",
+ "activity_signal": "UENI page updated 17 Nov 2026"
+}

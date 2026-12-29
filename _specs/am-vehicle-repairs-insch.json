@@ -1,0 +1,66 @@
+{
+ "anchor": "industrial",
+ "accent": "lime",
+ "slug": "am-vehicle-repairs-insch",
+ "lang": "en",
+ "business_name": "Am Vehicle Repairs",
+ "city": "Insch",
+ "niche": "auto",
+ "eyebrow": "Garage · Insch, Aberdeenshire",
+ "tagline": "Honest servicing and repairs in Insch",
+ "intro": "Vehicle servicing, MOTs, repairs, bodywork and restoration, with faults explained and fixed at a fair price.",
+ "highlights": [
+  "Servicing",
+  "MOTs",
+  "Bodywork",
+  "Restoration"
+ ],
+ "services_title": "Garage services",
+ "services_intro": "Major work never starts without talking to you first.",
+ "services": [
+  {
+   "title": "Vehicle servicing",
+   "text": "Routine servicing and oil changes."
+  },
+  {
+   "title": "Vehicle repairs",
+   "text": "Faults found with modern diagnostic equipment, then explained."
+  },
+  {
+   "title": "MOTs",
+   "text": "MOT testing and the repairs that follow."
+  },
+  {
+   "title": "Resprays and bodywork",
+   "text": "Bodywork repairs and resprays."
+  },
+  {
+   "title": "Restoration",
+   "text": "Full vehicle restorations."
+  }
+ ],
+ "about_title": "A garage in Insch",
+ "about": "Am Vehicle Repairs is an auto repair business in Insch. It explains the fault, fixes it at a fair price and does not start major work without consulting you first.",
+ "about_points": [
+  "Based in Insch",
+  "Honest, clear advice",
+  "Modern diagnostic equipment"
+ ],
+ "hours": [
+  [
+   "Monday to Friday",
+   "8:00 - 17:00"
+  ],
+  [
+   "Saturday and Sunday",
+   "Closed"
+  ]
+ ],
+ "closing_title": "Book your vehicle in",
+ "closing_text": "Call or email with your vehicle and what it needs.",
+ "phone": "01464 820876",
+ "email": "am_vehiclerepairs@outlook.com",
+ "map_query": "Insch AB52",
+ "email_source": "https://am-vehicle-repairs.ueniweb.com/ (page meta data, fetched twice and spelling re-read)",
+ "activity_signal": "UENI page updated 9 Dec 2026; reviews dated 1 May 2026 and 13 Aug 2026"
+}

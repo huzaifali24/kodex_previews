@@ -1,0 +1,77 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "harrison-garage-hull",
+ "lang": "en",
+ "business_name": "Harrison Garage",
+ "city": "Hull",
+ "niche": "auto",
+ "eyebrow": "Garage · Hull",
+ "tagline": "MOT repairs, servicing and diagnostics in Hull",
+ "intro": "A friendly team of experienced mechanics serving Hull, Beverley, Hessle, Anlaby, Kirk Ella and Willerby.",
+ "highlights": [
+  "Servicing",
+  "MOT repairs",
+  "Diagnostics",
+  "Air conditioning"
+ ],
+ "services_title": "Garage services",
+ "services_intro": "Prices as published by the garage.",
+ "services": [
+  {
+   "title": "Full and interim servicing",
+   "text": "Servicing for a wide range of vehicles.",
+   "price": "From £90"
+  },
+  {
+   "title": "MOT repairs",
+   "text": "Repairs to get your vehicle through its MOT."
+  },
+  {
+   "title": "Engine and ECU diagnostics",
+   "text": "Faults traced with diagnostic equipment."
+  },
+  {
+   "title": "Air conditioning",
+   "text": "Service, re-gas and repair.",
+   "price": "From £40"
+  },
+  {
+   "title": "Engine carbon cleaning",
+   "text": "Carbon cleaning to restore engine performance.",
+   "price": "From £50"
+  },
+  {
+   "title": "Clutches and timing belts",
+   "text": "Clutch and timing belt replacement."
+  }
+ ],
+ "about_title": "A garage in Hull",
+ "about": "Harrison Garage repairs and refurbishes a wide range of vehicles in Hull, with a focus on engine and ECU diagnostics and customer satisfaction. It also covers valeting, welding and electrical work.",
+ "about_points": [
+  "Based in Hull",
+  "Experienced mechanics",
+  "Covers Beverley, Hessle and Anlaby"
+ ],
+ "hours": [
+  [
+   "Monday to Friday",
+   "8:30 - 17:30"
+  ],
+  [
+   "Saturday",
+   "9:00 - 15:00"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "closing_title": "Book your vehicle in",
+ "closing_text": "Call or email with your vehicle and what it needs.",
+ "phone": "01482 352161",
+ "email": "Harrisongarage@outlook.com",
+ "map_query": "Hull HU3",
+ "email_source": "https://harrison-garage.ueniweb.com/ (page meta data, fetched twice and spelling re-read)",
+ "activity_signal": "UENI page updated 27 Dec 2026"
+}
