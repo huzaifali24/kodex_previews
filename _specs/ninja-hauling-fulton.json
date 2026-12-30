@@ -1,0 +1,81 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "ninja-hauling-fulton",
+ "lang": "en",
+ "business_name": "Ninja Hauling LLC",
+ "city": "Fulton, MO",
+ "niche": "generic",
+ "tagline": "Junk removal and dumpster rental in Fulton, MO",
+ "intro": "Ninja Hauling LLC handles dumpster rental, junk and debris removal, cleanouts and light excavator work in Fulton, Missouri.",
+ "highlights": [
+  "Dumpster rental",
+  "Junk removal",
+  "Cleanouts",
+  "Mini excavator"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Hauling, cleanouts and yard work, from one call.",
+ "services": [
+  {
+   "title": "Dumpster rental",
+   "text": "Dumpsters for cleanups, renovations and construction jobs."
+  },
+  {
+   "title": "Junk and debris removal",
+   "text": "Junk removal, construction debris, appliance and furniture removal."
+  },
+  {
+   "title": "Cleanouts",
+   "text": "Eviction, rental and real estate cleanouts."
+  },
+  {
+   "title": "Gravel, mulch and dirt",
+   "text": "Gravel, mulch, dirt and brush for the yard."
+  },
+  {
+   "title": "Light grading and driveway repair",
+   "text": "Light grading and driveway repairs."
+  },
+  {
+   "title": "Mini excavator work",
+   "text": "Stump removal, water and electric lines, tree installation, downspouts and yard hydrants."
+  }
+ ],
+ "about_title": "About Ninja Hauling",
+ "about": "Ninja Hauling LLC is a hauling business in Fulton, Missouri. It is open Monday to Friday 7 am to 7 pm and Saturday 8 am to 5 pm.",
+ "about_points": [
+  "Based in Fulton, MO",
+  "Mon-Fri 7 am-7 pm, Sat 8 am-5 pm"
+ ],
+ "closing_title": "Need something hauled in Fulton?",
+ "closing_text": "Call 573-220-2144 or email NinjaHauling@gmail.com.",
+ "hours": [
+  [
+   "Mon-Fri",
+   "7:00 am - 7:00 pm"
+  ],
+  [
+   "Sat",
+   "8:00 am - 5:00 pm"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "phone": "573-220-2144",
+ "email": "NinjaHauling@gmail.com",
+ "map_query": "Fulton, MO hauling",
+ "email_source": "https://ninjahaulingllc.godaddysites.com/",
+ "activity_signal": "Own free GoDaddy page shows Copyright 2026 (fetched 2026-12-30, tool stored copy of 2026-12-29)",
+ "photos": {
+  "hero": "garden/1416879595882-3373a0480b5b-1600.jpg",
+  "about": "garden/1558904541-efa843a96f01-1600.jpg",
+  "closing": "garden/1416879595882-3373a0480b5b-1600.jpg",
+  "gallery": [
+   "garden/1558904541-efa843a96f01-1600.jpg",
+   "garden/1585320806297-9794b3e4eeae-1600.jpg"
+  ]
+ }
+}

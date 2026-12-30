@@ -1,0 +1,53 @@
+{
+ "anchor": "organic",
+ "accent": "moss",
+ "slug": "valley-tree-care-lompoc",
+ "lang": "en",
+ "business_name": "Valley Tree Care LLC",
+ "city": "Lompoc, CA",
+ "niche": "garden",
+ "tagline": "Tree trimming and tree care in Lompoc, CA",
+ "intro": "Valley Tree Care LLC offers tree trimming and a wide range of tree services for homes in Lompoc, California.",
+ "highlights": [
+  "Tree trimming",
+  "Tree care",
+  "Lompoc, CA"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Tree services for homes and properties in Lompoc.",
+ "services": [
+  {
+   "title": "Tree trimming",
+   "text": "Trimming for healthier trees."
+  },
+  {
+   "title": "Tree services",
+   "text": "A wide range of tree services for homes and properties."
+  },
+  {
+   "title": "Get a quote",
+   "text": "Call or email to describe the job."
+  }
+ ],
+ "about_title": "About Valley Tree Care",
+ "about": "Valley Tree Care LLC is a tree service in Lompoc, California. Call or email to talk through your trees.",
+ "about_points": [
+  "Based in Lompoc, CA"
+ ],
+ "closing_title": "Trees that need attention in Lompoc?",
+ "closing_text": "Call (805) 363-6859 or email valleytreecare805@gmail.com.",
+ "phone": "(805) 363-6859",
+ "email": "valleytreecare805@gmail.com",
+ "map_query": "Lompoc, CA tree service",
+ "email_source": "https://valleytreecarellc.godaddysites.com/",
+ "activity_signal": "Own free GoDaddy page shows Copyright 2026 (loaded 2026-12-30)",
+ "photos": {
+  "hero": "garden/1585320806297-9794b3e4eeae-1600.jpg",
+  "about": "garden/1558904541-efa843a96f01-1600.jpg",
+  "closing": "garden/1585320806297-9794b3e4eeae-1600.jpg",
+  "gallery": [
+   "garden/1558904541-efa843a96f01-1600.jpg",
+   "garden/1416879595882-3373a0480b5b-1600.jpg"
+  ]
+ }
+}

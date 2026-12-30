@@ -1,0 +1,73 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "lr-concrete-des-moines",
+ "lang": "en",
+ "business_name": "LR Concrete",
+ "city": "Des Moines, IA",
+ "niche": "generic",
+ "tagline": "Driveways, patios and concrete work in Des Moines",
+ "intro": "LR Concrete pours and repairs driveways, patios, sidewalks and steps for homes in Des Moines, Iowa.",
+ "highlights": [
+  "Driveways",
+  "Patios",
+  "Sidewalks",
+  "Repairs"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Concrete work for the outside of your home.",
+ "services": [
+  {
+   "title": "Driveways",
+   "text": "New concrete driveways for homes in Des Moines."
+  },
+  {
+   "title": "Patios",
+   "text": "Concrete patios for outdoor space at home."
+  },
+  {
+   "title": "Sidewalks",
+   "text": "Concrete sidewalks and walkways."
+  },
+  {
+   "title": "Concrete repair",
+   "text": "Repairs to worn or damaged concrete."
+  },
+  {
+   "title": "Concrete steps",
+   "text": "Concrete steps built for entrances and yards."
+  }
+ ],
+ "about_title": "About LR Concrete",
+ "about": "LR Concrete is a concrete contractor in Des Moines, Iowa. The team works Monday to Friday, 9 am to 5 pm. Call or email to talk through your job.",
+ "about_points": [
+  "Based in Des Moines, IA",
+  "Open Mon-Fri 9 am-5 pm"
+ ],
+ "closing_title": "Planning concrete work in Des Moines?",
+ "closing_text": "Call 515-414-5863 or email lrconcrete9@gmail.com.",
+ "hours": [
+  [
+   "Mon-Fri",
+   "9:00 am - 5:00 pm"
+  ],
+  [
+   "Sat-Sun",
+   "Closed"
+  ]
+ ],
+ "phone": "515-414-5863",
+ "email": "lrconcrete9@gmail.com",
+ "map_query": "Des Moines, IA concrete contractor",
+ "email_source": "https://lrconcretedesmoines.godaddysites.com/contact-us",
+ "activity_signal": "Own free GoDaddy page shows Copyright 2026 (loaded 2026-12-30)",
+ "photos": {
+  "hero": "garden/1558904541-efa843a96f01-1600.jpg",
+  "about": "garden/1585320806297-9794b3e4eeae-1600.jpg",
+  "closing": "garden/1558904541-efa843a96f01-1600.jpg",
+  "gallery": [
+   "garden/1416879595882-3373a0480b5b-1600.jpg",
+   "garden/1585320806297-9794b3e4eeae-1600.jpg"
+  ]
+ }
+}
