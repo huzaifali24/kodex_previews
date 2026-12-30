@@ -1,0 +1,66 @@
+{
+ "anchor": "industrial",
+ "accent": "amber",
+ "slug": "graham-hill-electrics-nottingham",
+ "lang": "en",
+ "business_name": "Graham Hill Electrics",
+ "city": "Nottingham",
+ "niche": "electrical",
+ "eyebrow": "Electrician · Nottingham",
+ "tagline": "A friendly, qualified electrician in Nottingham",
+ "intro": "Rewiring, fuse board upgrades, NICEIC reports, PAT testing and fault finding, with emergency call-outs.",
+ "highlights": [
+  "Rewiring",
+  "Fuse boards",
+  "PAT testing",
+  "Emergency call-outs"
+ ],
+ "services_title": "Electrical work",
+ "services_intro": "Call to ask about your job. Free consultation.",
+ "services": [
+  {
+   "title": "Rewiring",
+   "text": "Rewiring for homes across Nottingham."
+  },
+  {
+   "title": "Fuse board upgrade",
+   "text": "Old fuse boards replaced with a new consumer unit."
+  },
+  {
+   "title": "NICEIC report",
+   "text": "An electrical safety report on an installation."
+  },
+  {
+   "title": "PAT testing",
+   "text": "Testing of portable electrical appliances."
+  },
+  {
+   "title": "Fault finding",
+   "text": "Faults and fuse box repairs tracked down and fixed."
+  }
+ ],
+ "about_title": "Electrical work in Nottingham",
+ "about": "Graham Hill Electrics is a fully qualified electrician working across Nottingham. The page describes the service as friendly and professional, with customer satisfaction at the centre, and emergency call-outs are offered.",
+ "about_points": [
+  "Based in Nottingham",
+  "Fully qualified",
+  "Emergency call-outs"
+ ],
+ "closing_title": "Ask about an electrical job",
+ "closing_text": "Call or email with a short description of the work.",
+ "hours": [
+  [
+   "Monday to Friday",
+   "9:00 to 18:00"
+  ],
+  [
+   "Saturday and Sunday",
+   "Closed"
+  ]
+ ],
+ "phone": "07583 758747",
+ "email": "graham_hill_electrics@yahoo.co.uk",
+ "map_query": "Nottingham",
+ "email_source": "https://graham-hill-electrics.ueniweb.com/ (page meta data, spelled out and matched on a second fetch)",
+ "activity_signal": "UENI page updated 17 Dec 2026"
+}

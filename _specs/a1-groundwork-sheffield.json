@@ -1,0 +1,60 @@
+{
+ "anchor": "organic",
+ "accent": "terracotta",
+ "slug": "a1-groundwork-sheffield",
+ "lang": "en",
+ "business_name": "A1 Groundwork Sheffield",
+ "city": "Sheffield",
+ "niche": "garden",
+ "eyebrow": "Groundwork and landscaping · Sheffield",
+ "tagline": "Groundwork, paving and fencing across South Yorkshire",
+ "intro": "Fencing, paving, patios, decking, drives and garden design for homes in Sheffield and South Yorkshire.",
+ "highlights": [
+  "Fencing",
+  "Paving and patios",
+  "Decking",
+  "Drives"
+ ],
+ "services_title": "What we do",
+ "services_intro": "Call to ask about your job.",
+ "services": [
+  {
+   "title": "Fencing",
+   "text": "Fencing put up around your garden."
+  },
+  {
+   "title": "Paving and patios",
+   "text": "Paving, patios and paths laid for a clean finish."
+  },
+  {
+   "title": "Decking",
+   "text": "Decking built to suit your garden."
+  },
+  {
+   "title": "Drives",
+   "text": "Drives laid for your home."
+  },
+  {
+   "title": "Turf and walls",
+   "text": "Turf laid and garden walls built."
+  },
+  {
+   "title": "Garden design",
+   "text": "A garden planned around how you use it."
+  }
+ ],
+ "about_title": "Landscaping with experience",
+ "about": "A1 Groundwork Sheffield does all kinds of landscaping work, from groundworks to garden design, across South Yorkshire. The business states it has years of experience and is available around the clock.",
+ "about_points": [
+  "Sheffield and South Yorkshire",
+  "Years of experience",
+  "24/7 availability"
+ ],
+ "closing_title": "Ask about a landscaping job",
+ "closing_text": "Call or email with a short description of the work.",
+ "phone": "07399 693355",
+ "email": "james56martin@icloud.com",
+ "map_query": "Sheffield",
+ "email_source": "https://a1-groundwork-sheffield.ueniweb.com/ (page meta data, spelled out and matched on a second fetch)",
+ "activity_signal": "UENI page updated 28 Dec 2026"
+}

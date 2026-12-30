@@ -1,0 +1,72 @@
+{
+ "anchor": "swiss",
+ "accent": "orange",
+ "slug": "shafick-electrical-solutions-wolverhampton",
+ "lang": "en",
+ "business_name": "Shafick Electrical Solutions",
+ "city": "Wolverhampton",
+ "niche": "electrical",
+ "eyebrow": "Electrician · Wolverhampton and Birmingham",
+ "tagline": "Electrician for Wolverhampton and Birmingham homes",
+ "intro": "Rewiring, consumer unit upgrades, landlord certificates and fault finding, carried out to the current wiring regulations.",
+ "highlights": [
+  "Rewiring",
+  "Consumer units",
+  "Landlord EICR",
+  "Fault finding"
+ ],
+ "services_title": "Electrical services",
+ "services_intro": "Published prices are shown. Call to ask about any other job.",
+ "services": [
+  {
+   "title": "Rewiring",
+   "text": "Full or partial home rewiring to current British Standards."
+  },
+  {
+   "title": "Consumer unit upgrade or relocate",
+   "text": "An upgrade to a metal-clad fuse board with surge protection.",
+   "price": "From £550"
+  },
+  {
+   "title": "Landlord certificate (EICR)",
+   "text": "An electrical safety check for rental properties.",
+   "price": "£150"
+  },
+  {
+   "title": "Fault finding and testing",
+   "text": "Inspection of fittings and fixtures, plus cable testing."
+  },
+  {
+   "title": "Garden and summer house wiring",
+   "text": "Wiring for garden buildings and summer houses."
+  }
+ ],
+ "about_title": "Quality work to the regulations",
+ "about": "Shafick Electrical Solutions is an electrician based in Wolverhampton and covering Birmingham. The owner states that the work meets the current electrical wiring regulations, is 18th Edition qualified and is an NICEIC member.",
+ "about_points": [
+  "Wolverhampton and Birmingham",
+  "18th Edition qualified",
+  "NICEIC member"
+ ],
+ "closing_title": "Ask about an electrical job",
+ "closing_text": "Call or email with a short description of the work.",
+ "hours": [
+  [
+   "Monday to Friday",
+   "8:00 to 18:00"
+  ],
+  [
+   "Saturday",
+   "8:30 to 14:30"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "phone": "07894 310454",
+ "email": "shafickelectricalsolutions@gmail.com",
+ "map_query": "Wolverhampton",
+ "email_source": "https://shafick-electrical-solutions.ueniweb.com/ (page meta data, re-read letter by letter on a second fetch)",
+ "activity_signal": "UENI page updated 17 Nov 2026"
+}

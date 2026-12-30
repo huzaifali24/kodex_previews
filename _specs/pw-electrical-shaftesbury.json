@@ -1,0 +1,70 @@
+{
+ "anchor": "industrial",
+ "accent": "green",
+ "slug": "pw-electrical-shaftesbury",
+ "lang": "en",
+ "business_name": "Pw Electrical",
+ "city": "Shaftesbury",
+ "niche": "electrical",
+ "eyebrow": "Electrician · Shaftesbury",
+ "tagline": "Electrical installations and repairs in Shaftesbury",
+ "intro": "Rewiring, fuse boards, electric heating, security systems and CCTV, from large commercial installs to domestic repairs.",
+ "highlights": [
+  "Rewiring",
+  "Fuse boards",
+  "Electric heating",
+  "CCTV"
+ ],
+ "services_title": "Electrical services",
+ "services_intro": "Call to ask about your job.",
+ "services": [
+  {
+   "title": "Rewiring and replacements",
+   "text": "Rewiring and replacement electrical fittings."
+  },
+  {
+   "title": "Fuse boards",
+   "text": "Domestic fuse box repairs and fuse board work."
+  },
+  {
+   "title": "Electric central heating",
+   "text": "Electric central heating installed."
+  },
+  {
+   "title": "Electric underfloor heating",
+   "text": "Electric underfloor heating installed."
+  },
+  {
+   "title": "Security systems and CCTV",
+   "text": "Security systems and CCTV installed."
+  },
+  {
+   "title": "Commercial and data cabling",
+   "text": "Large commercial installations and data cabling."
+  }
+ ],
+ "about_title": "Electrical work done to your requirements",
+ "about": "Pw Electrical installs, repairs and maintains electrical systems according to your requirements, from large commercial installations and data cabling to domestic fuse box repairs. It is based in Shaftesbury and answers emergency repairs.",
+ "about_points": [
+  "Based in Shaftesbury",
+  "Domestic and commercial",
+  "Emergency repairs"
+ ],
+ "closing_title": "Ask about an electrical job",
+ "closing_text": "Call or email with a short description of the work.",
+ "hours": [
+  [
+   "Monday to Friday",
+   "8:30 to 17:00"
+  ],
+  [
+   "Saturday and Sunday",
+   "Closed"
+  ]
+ ],
+ "phone": "07969 673831",
+ "email": "paulwitcher@hotmail.co.uk",
+ "map_query": "Shaftesbury",
+ "email_source": "https://pw-electrical-shaftesbury.ueniweb.com/ (page meta data and decoded footer link, spelled out and matched on a second fetch)",
+ "activity_signal": "UENI page updated 15 Dec 2026"
+}

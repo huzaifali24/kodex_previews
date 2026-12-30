@@ -1,0 +1,79 @@
+{
+ "anchor": "swiss",
+ "accent": "blue",
+ "slug": "lrj-heating-pontypridd",
+ "lang": "en",
+ "business_name": "LRJ Heating",
+ "city": "Pontypridd",
+ "niche": "plumbing and heating engineer",
+ "eyebrow": "Heating and plumbing · Pontypridd",
+ "tagline": "Boilers, heating and plumbing in Pontypridd",
+ "intro": "Gas central heating installation, boiler installs, servicing and repairs, plumbing and emergency call-outs.",
+ "highlights": [
+  "Boiler installs",
+  "Servicing",
+  "Plumbing",
+  "Emergency call-outs"
+ ],
+ "services_title": "Heating and plumbing services",
+ "services_intro": "Call to ask about your job.",
+ "services": [
+  {
+   "title": "Gas central heating installation",
+   "text": "Central heating installed and connected."
+  },
+  {
+   "title": "Boilers",
+   "text": "New boiler installs, servicing and repairs."
+  },
+  {
+   "title": "Plumbing",
+   "text": "Plumbing work, including emergency water leaks."
+  },
+  {
+   "title": "Drainage",
+   "text": "Drainage problems and blocked toilets dealt with."
+  },
+  {
+   "title": "Water softeners and filters",
+   "text": "Water softeners and filters supplied and fitted."
+  },
+  {
+   "title": "Maintenance plans",
+   "text": "A maintenance plan designed to suit you."
+  }
+ ],
+ "about_title": "Heating and plumbing in Pontypridd",
+ "about": "LRJ Heating covers gas central heating, boilers and plumbing in Pontypridd. The business answers emergency call-outs and designs maintenance plans, and describes its work as quality and skilled.",
+ "about_points": [
+  "Based in Pontypridd",
+  "Emergency call-outs",
+  "Maintenance plans"
+ ],
+ "closing_title": "Ask about a heating job",
+ "closing_text": "Call or email with a short description of the work.",
+ "hours": [
+  [
+   "Monday to Friday",
+   "9:00 to 17:00"
+  ],
+  [
+   "Saturday",
+   "9:30 to 14:30"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "phone": "07741 287088",
+ "email": "lrjheatingandplumbing@gmail.com",
+ "map_query": "Pontypridd",
+ "photos": {
+  "hero": "auto/1530046339160-ce3e530c7d2f-1600.jpg",
+  "about": "electrical/1507494924047-60b8ee826ca9-1600.jpg",
+  "closing": "auto/1530046339160-ce3e530c7d2f-1600.jpg"
+ },
+ "email_source": "https://lrj-heating.ueniweb.com/ (page meta data, spelled out and matched on a second fetch)",
+ "activity_signal": "UENI page updated 8 Nov 2026"
+}
