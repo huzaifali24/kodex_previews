@@ -1,0 +1,31 @@
+{
+  "anchor": "swiss",
+  "accent": "blue",
+  "slug": "trevisani-snc-casale-litta",
+  "lang": "it",
+  "business_name": "Trevisani snc",
+  "city": "Casale Litta",
+  "eyebrow": "Imbiancature e finiture a Casale Litta",
+  "niche": "painting",
+  "tagline": "Imbiancature e finiture per l'edilizia, da 40 anni",
+  "intro": "Tinteggiature, verniciature, cartongesso, pavimenti in resina e servizi di pulizia e sanificazione, a Casale Litta e dintorni.",
+  "highlights": ["Da 40 anni", "Tinteggiature", "Pavimenti in resina", "Sanificazioni"],
+  "services_title": "Lavori",
+  "services": [
+    {"title": "Tinteggiature e verniciature", "text": "Tinteggiature interne e verniciature di superfici e manufatti."},
+    {"title": "Rivestimenti esterni", "text": "Finiture e rivestimenti per le facciate degli edifici."},
+    {"title": "Cartongesso", "text": "Pareti e contropareti in cartongesso."},
+    {"title": "Risanamento delle murature", "text": "Idrosabbiatura, malte deumidificanti e trattamenti idrofobici."},
+    {"title": "Pavimenti in resina", "text": "Pavimentazioni continue in resina per interni."},
+    {"title": "Pulizie e sanificazioni", "text": "Servizi di pulizia e sanificazione degli ambienti."}
+  ],
+  "about": "Trevisani snc di Trevisani Eugenio & C. ha sede a Casale Litta, in provincia di Varese. Si occupa di imbiancature, verniciature, resine, sanificazioni e pulizie.",
+  "about_points": ["Da 40 anni al vostro fianco", "Via Don Carlo Murena 9, Casale Litta (VA)", "Imbiancature, resine e sanificazioni"],
+  "closing_title": "Dovete imbiancare o rifinire?",
+  "closing_text": "Chiamate o scrivete a Trevisani snc per descrivere il lavoro da fare.",
+  "address": "Via Don Carlo Murena 9, 21020 Casale Litta (VA)",
+  "phone": "348 564 4842",
+  "email": "info@trevisanisnc.it",
+  "email_source": "https://trevisanisnc.wixsite.com/trevisanisnc",
+  "activity_signal": "Copyright 2025 in the footer of its own Wix page (Trevisani Eugenio & c Snc)"
+}
